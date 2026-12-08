@@ -331,10 +331,10 @@ pagina = ("<!DOCTYPE html><html lang=\"it\"><head><meta charset=\"utf-8\">"
           + blocco("it") + blocco("es") + f"</div><script>{JS}</script></body></html>")
 
 DOCS.mkdir(parents=True, exist_ok=True)
-(DOCS / "index.html").write_text(pagina, encoding="utf-8")
+(DOCS / "index.html").write_text(pagina, encoding="utf-8", newline=chr(10))
 json.dump({"ultima_lettura": ora_lettura or ultima.isoformat(), "prima_fotografia": inizio.isoformat(),
            "periodo": {"dal": base.isoformat() if base else None, "al": ultima.isoformat(), "giorni": giorni},
            "canali": risultati, "ricostruzione": ricostruzione},
-          open(DOCS / "dati.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          open(DOCS / "dati.json", "w", encoding="utf-8", newline=chr(10)), ensure_ascii=False, indent=1)
 print(f"Pagina generata: {len(risultati)} canali, fotografie {len(date_cont)}, periodo "
       f"{giorni if giorni is not None else 'non ancora'} giorni, canali senza dati: {len(anomalie)} {anomalie}")
