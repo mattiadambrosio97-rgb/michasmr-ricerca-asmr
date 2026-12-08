@@ -67,6 +67,7 @@ T = {
         "col_periodo": "Todo el canal, últimos {g} días",
         "col_usciti": "Videos publicados en los últimos 30 días",
         "video": "{n} videos",
+        "video1": "{n} video",
         "meta": "{isc} suscriptores · {tot} videos: {lu} largos, {sh} shorts, {li} directos",
         "approfondito": " · análisis a fondo en camino",
         "fuori_scala": "Videos largos fuera de lo común en los últimos 12 meses: {n}. El más fuerte: <a href=\"{url}\">«{titolo}»</a>, {x} veces la mediana del canal.",
@@ -227,7 +228,8 @@ def card(x, lang, mich=False):
         corpo += f"<tr><th scope=\"row\">{t['formati'][f]}</th>"
         if x["periodo"] is not None:
             corpo += f"<td>{num(x['periodo'][f])}</td>"
-        corpo += f"<td>{num(u['views'])}<span class=\"n\">{t['video'].format(n=u['video'])}</span></td></tr>"
+        etichetta = t.get("video1", t["video"]) if u["video"] == 1 else t["video"]
+        corpo += f"<td>{num(u['views'])}<span class=\"n\">{etichetta.format(n=u['video'])}</span></td></tr>"
     extra = ""
     fs = x["fuori_scala"]
     if fs is not None:
