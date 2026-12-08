@@ -2032,23 +2032,23 @@
   },
   {
    "mercato": "Spagna",
-   "basso": "1.52",
-   "medio": "3.03",
-   "alto": "4.55",
-   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: Spagna 4,91 $ contro Italia 5,67 $",
-   "affidabilità": "bassa",
-   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: España 4,91 $ frente a Italia 5,67 $",
-   "affidabilita_es": "baja"
+   "basso": "1.75",
+   "medio": "3.50",
+   "alto": "5.25",
+   "fonte": "Stima da un canale ASMR italiano: entrate per ora guardata del pubblico della Spagna rispetto a quello italiano, arrotondata a 0,5 €; il rapporto fra i CPM di Dynamoi dava 3,03 €",
+   "affidabilità": "media",
+   "fonte_es": "Estimación a partir de un canal ASMR italiano: ingresos por hora vista del público de España frente al italiano, redondeada a 0,5 €; la relación entre los CPM de Dynamoi daba 3,03 €",
+   "affidabilita_es": "media"
   },
   {
    "mercato": "LATAM",
-   "basso": "0.43",
-   "medio": "0.86",
-   "alto": "1.30",
-   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: LATAM 1,40 $ (mediana di 5 paesi) contro Italia 5,67 $",
-   "affidabilità": "bassa",
-   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: LATAM 1,40 $ (mediana de 5 países) frente a Italia 5,67 $",
-   "affidabilita_es": "baja"
+   "basso": "0.50",
+   "medio": "1.00",
+   "alto": "1.50",
+   "fonte": "Stima da un canale ASMR italiano: entrate per ora guardata del pubblico di Messico, Perù, Colombia, Argentina e Cile rispetto a quello italiano, arrotondata a 0,5 €; il rapporto fra i CPM di Dynamoi dava 0,86 €",
+   "affidabilità": "media",
+   "fonte_es": "Estimación a partir de un canal ASMR italiano: ingresos por hora vista del público de México, Perú, Colombia, Argentina y Chile frente al italiano, redondeada a 0,5 €; la relación entre los CPM de Dynamoi daba 0,86 €",
+   "affidabilita_es": "media"
   }
  ],
  "fattori_durata": [
