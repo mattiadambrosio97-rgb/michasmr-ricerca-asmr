@@ -1989,7 +1989,68 @@
   }
  ],
  "ricostruzione": {},
- "rpm": [],
+ "rpm": [
+  {
+   "mercato": "Italia",
+   "basso": "1.75",
+   "medio": "3.50",
+   "alto": "5.25",
+   "fonte": "Stima per l’Italia, arrotondata a 0,5 €",
+   "affidabilità": "media",
+   "fonte_es": "Estimación para Italia, redondeada a 0,5 €",
+   "affidabilita_es": "media"
+  },
+  {
+   "mercato": "USA",
+   "basso": "3.83",
+   "medio": "7.65",
+   "alto": "11.48",
+   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: USA 12,40 $ contro Italia 5,67 $; il modello di vidIQ per l’ASMR negli USA dà 1,38-3,69 €",
+   "affidabilità": "bassa",
+   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: EE. UU. 12,40 $ frente a Italia 5,67 $; el modelo de vidIQ para el ASMR en EE. UU. da 1,38-3,69 €",
+   "affidabilita_es": "baja"
+  },
+  {
+   "mercato": "Regno Unito",
+   "basso": "3.40",
+   "medio": "6.79",
+   "alto": "10.19",
+   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: Regno Unito 11,00 $ contro Italia 5,67 $",
+   "affidabilità": "bassa",
+   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: Reino Unido 11,00 $ frente a Italia 5,67 $",
+   "affidabilita_es": "baja"
+  },
+  {
+   "mercato": "Germania",
+   "basso": "2.73",
+   "medio": "5.45",
+   "alto": "8.18",
+   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: Germania 8,83 $ contro Italia 5,67 $",
+   "affidabilità": "bassa",
+   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: Alemania 8,83 $ frente a Italia 5,67 $",
+   "affidabilita_es": "baja"
+  },
+  {
+   "mercato": "Spagna",
+   "basso": "1.52",
+   "medio": "3.03",
+   "alto": "4.55",
+   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: Spagna 4,91 $ contro Italia 5,67 $",
+   "affidabilità": "bassa",
+   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: España 4,91 $ frente a Italia 5,67 $",
+   "affidabilita_es": "baja"
+  },
+  {
+   "mercato": "LATAM",
+   "basso": "0.43",
+   "medio": "0.86",
+   "alto": "1.30",
+   "fonte": "Stima derivata dall’RPM italiano e dal rapporto fra i CPM di Dynamoi: LATAM 1,40 $ (mediana di 5 paesi) contro Italia 5,67 $",
+   "affidabilità": "bassa",
+   "fonte_es": "Estimación derivada del RPM italiano y de la relación entre los CPM de Dynamoi: LATAM 1,40 $ (mediana de 5 países) frente a Italia 5,67 $",
+   "affidabilita_es": "baja"
+  }
+ ],
  "fattori_durata": [
   {
    "fascia": "3-10 min",

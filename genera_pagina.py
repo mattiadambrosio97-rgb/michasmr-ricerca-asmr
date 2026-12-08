@@ -78,6 +78,8 @@ T = {
         "rpm_aff": "Affidabilità",
         "rpm_fattori": "Fattori per la durata del video, ricavati dagli RPM per fascia di durata di un canale ASMR italiano: {fasce}. I video più corti di 3 minuti o senza durata hanno fattore 1.",
         "oltre": "oltre",
+        "rpm_metodo": "Per l’Italia il medio è una stima ricavata dai dati di YouTube Studio di un canale ASMR italiano negli ultimi 12 mesi, arrotondata a 0,5 €. Per gli altri mercati il medio è 3,5 € moltiplicato per il rapporto fra il CPM del mercato e quello italiano: sono i CPM per riproduzione monetizzata che Dynamoi ha misurato su canali musicali dal 6/12/2025 al 5/12/2026; per LATAM è la mediana di Messico, Colombia, Argentina, Perù e Cile. In tutti i mercati basso e alto sono la metà e una volta e mezzo il medio.",
+        "rpm_attesa": "Le stime compaiono nelle tabelle dei mercati dalla prossima lettura, quando c’è un periodo da misurare.",
         "guadagni_attivi": "<strong>Guadagni:</strong> sono stime fatte con le views pubbliche dei video lunghi nel periodo, con l’RPM di ogni mercato in tre scenari (basso, medio e alto) e con un fattore per la durata del video. Non sono ricavi dichiarati dai creator. Le fonti degli RPM sono nella sezione «Guadagni stimati».",
         "an": {
             "nav_analisi": "Analisi",
@@ -178,6 +180,8 @@ T = {
         "rpm_aff": "Fiabilidad",
         "rpm_fattori": "Factores según la duración del video, obtenidos de los RPM por franja de duración de un canal ASMR italiano: {fasce}. Los videos de menos de 3 minutos o sin duración tienen factor 1.",
         "oltre": "más de",
+        "rpm_metodo": "Para Italia el medio es una estimación obtenida de los datos de YouTube Studio de un canal ASMR italiano en los últimos 12 meses, redondeada a 0,5 €. Para los demás mercados el medio es 3,5 € multiplicado por la relación entre el CPM del mercado y el italiano: son los CPM por reproducción monetizada que Dynamoi midió en canales musicales del 6/12/2025 al 5/12/2026; para LATAM es la mediana de México, Colombia, Argentina, Perú y Chile. En todos los mercados el bajo y el alto son la mitad y una vez y media el medio.",
+        "rpm_attesa": "Las estimaciones aparecen en las tablas de los mercados a partir de la próxima lectura, cuando hay un periodo que medir.",
         "guadagni_attivi": "<strong>Ingresos:</strong> son estimaciones hechas con las vistas públicas de los videos largos en el periodo, con el RPM de cada mercado en tres escenarios (bajo, medio y alto) y con un factor según la duración del video. No son ingresos declarados por los creadores. Las fuentes de los RPM están en la sección «Ingresos estimados».",
         "an": {
             "nav_analisi": "Análisis",
@@ -541,22 +545,23 @@ def sezione_rpm(lang):
     for m in MERCATI:
         r = RPM.get(m)
         if not r:
-            righe += f"<tr><th scope=\"row\" class=\"nome\">{t['mercati'][m]}</th>" + "<td class=\"vuoto\">n.d.</td>" * 3 + "<td class=\"testo\"></td><td class=\"testo\"></td></tr>"
+            righe += f"<tr><th scope=\"row\" class=\"nome\">{t['mercati'][m]}</th>" + "<td class=\"vuoto\">n.d.</td>" * 3 + "<td class=\"testo\"></td><td class=\"sinistra\"></td></tr>"
             continue
         celle = "".join(td(dec(float(r[sc]), 2)) if r.get(sc) else td("n.d.", vuoto=True) for sc in SCENARI)
         fonte = html.escape(r.get(f"fonte_{lang}") or r["fonte"])
         aff = html.escape(r.get(f"affidabilita_{lang}") or r["affidabilità"])
         righe += (f"<tr><th scope=\"row\" class=\"nome\">{t['mercati'][m]}</th>{celle}"
-                  f"<td class=\"testo\">{fonte}</td><td class=\"testo\">{aff}</td></tr>")
+                  f"<td class=\"testo\">{fonte}</td><td class=\"sinistra\">{aff}</td></tr>")
     testa = (f"<tr><th scope=\"col\" class=\"nome\">{t['rpm_mercato']}</th>"
              + "".join(f"<th scope=\"col\">{t['rpm_' + sc]}</th>" for sc in SCENARI)
-             + f"<th scope=\"col\" class=\"testo\">{t['rpm_fonte']}</th><th scope=\"col\" class=\"testo\">{t['rpm_aff']}</th></tr>")
+             + f"<th scope=\"col\" class=\"testo\">{t['rpm_fonte']}</th><th scope=\"col\" class=\"sinistra\">{t['rpm_aff']}</th></tr>")
     fasce = "; ".join(f"{n.replace(' min', '').replace('oltre', t['oltre'])} min ×{dec(f, 2)}" for n, _, _, f in FASCE)
     sid = f"{lang}-guadagni"
     return (f"<section id=\"{sid}\" class=\"analisi\"><h2 id=\"{sid}-t\">{t['rpm_titolo']}</h2>"
-            f"<p>{t['rpm_intro']}</p>"
+            f"<p>{t['rpm_intro']}{'' if MOSTRA_GUADAGNI else ' ' + t['rpm_attesa']}</p>"
             f"<div class=\"tabella an rpm\" tabindex=\"0\" role=\"region\" aria-labelledby=\"{sid}-t\"><table>"
             f"<caption class=\"nascosto\">{t['rpm_titolo']}</caption><thead>{testa}</thead><tbody>{righe}</tbody></table></div>"
+            + f"<p>{t['rpm_metodo']}</p>"
             + (f"<p>{t['rpm_fattori'].format(fasce=fasce)}</p>" if FASCE else "") + "</section>")
 
 
@@ -736,6 +741,7 @@ h3{font-size:1.0625rem;line-height:1.3;font-weight:700;margin:var(--s6) 0 var(--
 .an .n{display:inline;margin-left:var(--s2)}
 @media (min-width:1024px){.an .nome{max-width:18rem}}
 .rpm .testo{text-align:left;white-space:normal;min-width:14rem}
+.rpm .sinistra{text-align:left}
 th.a-capo{white-space:normal;min-width:9rem}
 .analisi .tabella+p{margin-top:var(--s4)}
 tr.mediana th{color:var(--tenue)}
