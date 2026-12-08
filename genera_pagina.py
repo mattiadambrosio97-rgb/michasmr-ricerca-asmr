@@ -29,8 +29,14 @@ T = {
         "mercati": {"Italia": "Italia", "LATAM": "LATAM", "Spagna": "Spagna", "USA": "USA", "Regno Unito": "Regno Unito", "Germania": "Germania"},
         "altri": "Altri canali",
         "formati": {"lungo": "Lunghi", "short": "Short", "live": "Live"},
-        "col_formato": "Formato",
+        "col_canale": "Canale",
+        "col_iscritti": "Iscritti",
+        "col_fuori": "Fuori scala (12 mesi)",
+        "volte": "il più forte ×{x}",
+        "pochi": "pochi video",
         "col_periodo": "Tutto il canale, ultimi {g} giorni",
+        "col_periodo1": "Tutto il canale, ultimo giorno",
+        "con_periodo1": "Le views di tutto il canale coprono l’ultimo giorno{resto}.",
         "col_usciti": "Video usciti negli ultimi 30 giorni",
         "video": "{n} video",
         "meta": "{isc} iscritti · {tot} video: {lu} lunghi, {sh} short, {li} live",
@@ -45,7 +51,7 @@ T = {
             "<strong>Tutto il canale:</strong> le views prese da tutti i video del canale, vecchi e nuovi, nel periodo indicato. Ogni giorno leggiamo le views di ogni video e facciamo la differenza video per video.",
             "<strong>Video usciti negli ultimi 30 giorni:</strong> la somma delle views attuali dei video pubblicati negli ultimi 30 giorni. È esatta da subito, ma non conta le views dei video più vecchi, che per molti canali sono la maggior parte.",
             "<strong>Lunghi, short e live:</strong> il formato di ogni video lo indica YouTube stesso, non la durata.",
-            "<strong>Fuori scala:</strong> un video lungo con almeno tre volte le views della mediana dei lunghi del canale usciti negli ultimi 12 mesi, esclusi quelli usciti da meno di 30 giorni.",
+            "<strong>Fuori scala:</strong> quanti video lunghi degli ultimi 12 mesi hanno almeno tre volte le views della mediana dei lunghi del canale, esclusi quelli usciti da meno di 30 giorni. «×13,8» vuol dire che il più forte ha 13,8 volte quelle views; il link apre il video.",
             "<strong>Guadagni:</strong> saranno stime fatte con le views pubbliche e con l’RPM medio di ogni mercato, non ricavi dichiarati dai creator.",
             "Dal 15 dicembre 2026 si aggiungono le views dal 9 novembre all’8 dicembre, ricostruite con i totali di Social Blade e con la quota dei formati misurata qui.",
         ],
@@ -63,8 +69,14 @@ T = {
         "mercati": {"Italia": "Italia", "LATAM": "LATAM", "Spagna": "España", "USA": "EE. UU.", "Regno Unito": "Reino Unido", "Germania": "Alemania"},
         "altri": "Otros canales",
         "formati": {"lungo": "Largos", "short": "Shorts", "live": "Directos"},
-        "col_formato": "Formato",
+        "col_canale": "Canal",
+        "col_iscritti": "Suscriptores",
+        "col_fuori": "Fuera de lo común (12 meses)",
+        "volte": "el más fuerte ×{x}",
+        "pochi": "pocos videos",
         "col_periodo": "Todo el canal, últimos {g} días",
+        "col_periodo1": "Todo el canal, último día",
+        "con_periodo1": "Las vistas de todo el canal cubren el último día{resto}.",
         "col_usciti": "Videos publicados en los últimos 30 días",
         "video": "{n} videos",
         "video1": "{n} video",
@@ -80,7 +92,7 @@ T = {
             "<strong>Todo el canal:</strong> las vistas de todos los videos del canal, antiguos y nuevos, en el periodo indicado. Cada día leemos las vistas de cada video y calculamos la diferencia video por video.",
             "<strong>Videos publicados en los últimos 30 días:</strong> la suma de las vistas actuales de los videos publicados en los últimos 30 días. Es exacta desde el primer día, pero no cuenta las vistas de los videos más antiguos, que en muchos canales son la mayoría.",
             "<strong>Largos, shorts y directos:</strong> el formato de cada video lo indica el propio YouTube, no la duración.",
-            "<strong>Fuera de lo común:</strong> un video largo con al menos el triple de vistas que la mediana de los largos del canal publicados en los últimos 12 meses, sin contar los que tienen menos de 30 días.",
+            "<strong>Fuera de lo común:</strong> cuántos videos largos de los últimos 12 meses tienen al menos el triple de vistas que la mediana de los largos del canal, sin contar los que tienen menos de 30 días. «×13,8» significa que el más fuerte tiene 13,8 veces esas vistas; el enlace abre el video.",
             "<strong>Ingresos:</strong> serán estimaciones hechas con las vistas públicas y con el RPM medio de cada mercado, no ingresos declarados por los creadores.",
             "A partir del 15 de diciembre de 2026 se añaden las vistas del 9 de noviembre al 8 de diciembre, reconstruidas con los totales de Social Blade y con la proporción de formatos medida aquí.",
         ],
@@ -207,44 +219,61 @@ def data_breve(lang, d):
     return t["data"].format(g=d.day, m=t["mesi"][d.month - 1])
 
 
-def card(x, lang, mich=False):
+def cella_usciti(u, lang):
+    t = T[lang]
+    if u["video"] == 0:
+        return "<td class=\"vuoto\">0</td>"
+    etichetta = t.get("video1", t["video"]) if u["video"] == 1 else t["video"]
+    return f"<td>{num(u['views'])}<span class=\"n\">{etichetta.format(n=u['video'])}</span></td>"
+
+
+def riga(x, lang, mich=False):
     t = T[lang]
     e = html.escape
     vf = x["video_formato"]
-    tot = sum(vf.values())
-    meta = t["meta"].format(isc=num(x["iscritti"]) if x["iscritti"] else "?", tot=num(tot),
-                            lu=num(vf["lungo"]), sh=num(vf["short"]), li=num(vf["live"]))
-    if x["approfondire"] == "sì":
-        meta += t["approfondito"]
-    testa = f"<tr><th scope=\"col\">{t['col_formato']}</th>"
-    if x["periodo"] is not None:
-        testa += f"<th scope=\"col\">{t['col_periodo'].format(g=giorni)}</th>"
-    testa += f"<th scope=\"col\">{t['col_usciti']}</th></tr>"
-    corpo = ""
+    r = (f"<tr{' class=\"mich\"' if mich else ''}><th scope=\"row\" class=\"nome\">"
+         f"<a href=\"https://www.youtube.com/channel/{x['id']}\">{e(x['nome'])}</a></th>"
+         f"<td>{num(x['iscritti']) if x['iscritti'] else 'n.d.'}</td>")
+    if giorni is not None:
+        for f in FORMATI:
+            if x["periodo"] is None:
+                r += "<td class=\"vuoto\">n.d.</td>"
+            elif vf[f] == 0:
+                r += "<td class=\"vuoto\">0</td>"
+            else:
+                r += f"<td>{num(x['periodo'][f])}</td>"
     for f in FORMATI:
-        if f == "live" and vf["live"] == 0:
-            continue
-        u = x["usciti_30"][f]
-        corpo += f"<tr><th scope=\"row\">{t['formati'][f]}</th>"
-        if x["periodo"] is not None:
-            corpo += f"<td>{num(x['periodo'][f])}</td>"
-        etichetta = t.get("video1", t["video"]) if u["video"] == 1 else t["video"]
-        corpo += f"<td>{num(u['views'])}<span class=\"n\">{etichetta.format(n=u['video'])}</span></td></tr>"
-    extra = ""
+        r += cella_usciti(x["usciti_30"][f], lang)
     fs = x["fuori_scala"]
-    if fs is not None:
-        if fs["n"] and fs["top"]:
-            volte = f"{fs['top']['volte']:.1f}".replace(".", ",")
-            extra += "<p class=\"extra\">" + t["fuori_scala"].format(
-                n=fs["n"], url=f"https://www.youtube.com/watch?v={fs['top']['video']}",
-                titolo=e(fs["top"]["titolo"]), x=volte) + "</p>"
-        else:
-            extra += f"<p class=\"extra\">{t['fuori_scala_zero']}</p>"
-    if not mich:
-        extra += f"<p class=\"extra\">{t['guadagni']}</p>"
-    classe = "canale mich" if mich else "canale"
-    return (f"<article class=\"{classe}\" id=\"{lang}-{x['id']}\"><h3><a href=\"https://www.youtube.com/channel/{x['id']}\">{e(x['nome'])}</a></h3>"
-            f"<p class=\"meta\">{meta}</p><div class=\"tabella\"><table><thead>{testa}</thead><tbody>{corpo}</tbody></table></div>{extra}</article>")
+    if fs is None:
+        r += f"<td class=\"vuoto\">{t['pochi']}</td>"
+    elif fs["n"] and fs["top"]:
+        volte = f"{fs['top']['volte']:.1f}".replace(".", ",")
+        r += (f"<td>{fs['n']}<span class=\"n\"><a href=\"https://www.youtube.com/watch?v={fs['top']['video']}\" "
+              f"title=\"{e(fs['top']['titolo'])}\">{t['volte'].format(x=volte)}</a></span></td>")
+    else:
+        r += "<td>0</td>"
+    return r + "</tr>"
+
+
+def tabella(lang, titolo_id, didascalia, righe_mich, princ, ris):
+    t = T[lang]
+    colonne = 2 + (3 if giorni is not None else 0) + 3 + 1
+    sotto = "".join(f"<th scope=\"col\">{t['formati'][f]}</th>" for f in FORMATI)
+    testa = (f"<tr><th scope=\"col\" rowspan=\"2\" class=\"nome\">{t['col_canale']}</th>"
+             f"<th scope=\"col\" rowspan=\"2\">{t['col_iscritti']}</th>")
+    if giorni is not None:
+        testa += f"<th scope=\"colgroup\" colspan=\"3\" class=\"gruppo-col\">{(t['col_periodo1'] if giorni == 1 else t['col_periodo']).format(g=giorni)}</th>"
+    testa += (f"<th scope=\"colgroup\" colspan=\"3\" class=\"gruppo-col\">{t['col_usciti']}</th>"
+              f"<th scope=\"col\" rowspan=\"2\">{t['col_fuori']}</th></tr>")
+    testa += "<tr>" + (sotto if giorni is not None else "") + sotto + "</tr>"
+    corpo = "".join(riga(x, lang, True) for x in righe_mich) + "".join(riga(x, lang) for x in princ)
+    if ris:
+        corpo += (f"<tr class=\"separa\"><th colspan=\"{colonne}\" scope=\"colgroup\"><span>{t['altri']}</span></th></tr>"
+                  + "".join(riga(x, lang) for x in ris))
+    return (f"<div class=\"tabella\" tabindex=\"0\" role=\"region\" aria-labelledby=\"{titolo_id}\"><table>"
+            f"<caption class=\"nascosto\">{didascalia}</caption>"
+            f"<thead>{testa}</thead><tbody>{corpo}</tbody></table></div>")
 
 
 def blocco(lang):
@@ -253,62 +282,61 @@ def blocco(lang):
         stato = t["senza_periodo"].format(inizio=data_breve(lang, inizio))
     else:
         resto = t["mese_dal"].format(data=data_breve(lang, inizio + datetime.timedelta(days=30))) if giorni < 30 else ""
-        stato = t["con_periodo"].format(g=giorni, resto=resto)
+        stato = (t["con_periodo1"] if giorni == 1 else t["con_periodo"]).format(g=giorni, resto=resto)
     nav = "".join(f"<a href=\"#{lang}-{m.lower().replace(' ', '-')}\">{t['mercati'][m]}</a>" for m in MERCATI)
     out = [f"<div class=\"lingua\" lang=\"{lang}\"{' hidden' if lang == 'es' else ''}>",
            f"<header><h1>{t['titolo']}</h1><p>{t['intro'].format(n=len(canali), quando=quando(lang))} {stato}</p>",
            f"<nav aria-label=\"{t['nav']}\" class=\"mercati\">{nav}</nav></header><main>"]
-    mich = [x for x in risultati if x["gruppo"] == "mich"]
-    if mich:
-        out.append(f"<section id=\"{lang}-mich\"><h2>MichASMR</h2>{''.join(card(x, lang, True) for x in mich)}</section>")
     for m in MERCATI:
+        sid = f"{lang}-{m.lower().replace(' ', '-')}"
+        mich = [x for x in risultati if x["mercato"] == m and x["gruppo"] == "mich"]
         princ = sorted([x for x in risultati if x["mercato"] == m and x["gruppo"] == "principale"], key=chiave)
         ris = sorted([x for x in risultati if x["mercato"] == m and x["gruppo"] == "riserva"], key=chiave)
-        s = f"<section id=\"{lang}-{m.lower().replace(' ', '-')}\"><h2>{t['mercati'][m]}</h2>" + "".join(card(x, lang) for x in princ)
-        if ris:
-            s += f"<h3 class=\"sotto\">{t['altri']}</h3>" + "".join(card(x, lang) for x in ris)
-        out.append(s + "</section>")
-    out.append(f"<section id=\"{lang}-come\"><h2>{t['come_titolo']}</h2>" + "".join(f"<p>{p}</p>" for p in t["come"]) + "</section>")
+        out.append(f"<section id=\"{sid}\"><h2 id=\"{sid}-t\">{t['mercati'][m]}</h2>"
+                   + tabella(lang, f"{sid}-t", t['mercati'][m], mich, princ, ris) + "</section>")
+    out.append(f"<section id=\"{lang}-come\" class=\"prosa\"><h2>{t['come_titolo']}</h2>" + "".join(f"<p>{p}</p>" for p in t["come"]) + "</section>")
     out.append(f"</main><footer><p>{t['piede']}</p></footer></div>")
     return "".join(out)
 
 
 CSS = """
-:root{--testo:#1c1a1f;--tenue:#5d5862;--bordo:#e4dee6;--accento:#7a2d5d;--fondo:#fff;
+:root{--testo:#1c1a1f;--tenue:#5d5862;--bordo:#e4dee6;--accento:#7a2d5d;--fondo:#fff;--tinta:#f6edf3;--sopra:#faf7fa;
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--fondo);color:var(--testo);font-family:ui-sans-serif,system-ui,"Segoe UI",sans-serif;font-size:1rem;line-height:1.6}
-.pagina{width:89%;max-width:704px;margin:0 auto;padding:var(--s6) 0 var(--s8)}
-h1{font-size:1.375rem;line-height:1.2;font-weight:700;margin:var(--s4) 0 var(--s4)}
-h2{font-size:1.25rem;line-height:1.2;font-weight:700;margin:var(--s7) 0 var(--s4)}
-h3{font-size:1.125rem;line-height:1.3;font-weight:700;margin:0}
-h3.sotto{margin:var(--s6) 0 var(--s3);color:var(--tenue)}
+.pagina{width:calc(100% - 32px);margin:0 auto;padding:var(--s6) 0 var(--s8)}
+header p,.prosa p,footer p{max-width:75ch}
+h1{font-size:1.375rem;line-height:1.2;font-weight:700;margin:var(--s4) 0 var(--s4);max-width:40ch}
+h2{font-size:1.25rem;line-height:1.2;font-weight:700;margin:var(--s7) 0 var(--s3)}
 p{margin:0 0 var(--s3)}
 a{color:var(--accento);text-underline-offset:2px}
+.nascosto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .barra{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2)}
 .lingue button{min-height:48px;padding:var(--s3) var(--s5);border-radius:999px;border:1px solid var(--bordo);background:#fff;color:var(--testo);font:inherit;font-weight:600;cursor:pointer}
 .lingue button[aria-pressed="true"]{background:var(--accento);border-color:var(--accento);color:#fff}
-.lingue button:focus-visible,.mercati a:focus-visible,a:focus-visible{outline:3px solid var(--accento);outline-offset:2px}
+.lingue button:focus-visible,.mercati a:focus-visible,a:focus-visible,.tabella:focus-visible{outline:3px solid var(--accento);outline-offset:2px}
 .mercati{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s4)}
 .mercati a{display:inline-flex;align-items:center;min-height:44px;padding:0 var(--s4);border:1px solid var(--bordo);border-radius:999px;text-decoration:none;font-weight:600}
-.canale{border:1px solid var(--bordo);border-radius:16px;padding:20px;margin:0 0 var(--s4)}
-.canale.mich{border:2px solid var(--accento)}
-.meta{font-size:.875rem;color:var(--tenue);margin:var(--s1) 0 0}
-.extra{margin:var(--s3) 0 0}
-.tabella{overflow-x:auto;margin-top:var(--s3)}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-th,td{padding:var(--s2) var(--s1);text-align:right;border-bottom:1px solid var(--bordo);vertical-align:top}
-th:first-child{text-align:left;padding-left:0}
-td:last-child,th:last-child{padding-right:0}
-thead th{font-size:.875rem;line-height:1.3;color:var(--tenue);font-weight:600}
-tbody th{font-weight:600}
+.tabella{overflow-x:auto;border:1px solid var(--bordo);border-radius:16px}
+table{width:100%;border-collapse:separate;border-spacing:0;font-variant-numeric:tabular-nums}
+th,td{padding:var(--s3) var(--s3);text-align:right;vertical-align:top;border-bottom:1px solid var(--bordo);white-space:nowrap;background:var(--fondo)}
+thead th{font-size:.875rem;line-height:1.3;color:var(--tenue);font-weight:600;vertical-align:bottom}
+thead th.gruppo-col{text-align:center;color:var(--testo);border-bottom:2px solid var(--accento)}
+.nome{position:sticky;left:0;z-index:1;text-align:left;white-space:normal;min-width:8.5rem;max-width:11rem;box-shadow:1px 0 0 var(--bordo)}
+tbody .nome{font-weight:600}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody tr:hover th,tbody tr:hover td{background:var(--sopra)}
+tr.mich th,tr.mich td{background:var(--tinta)}
+tr.separa th{text-align:left;color:var(--tenue);font-size:.875rem;font-weight:600;background:var(--sopra)}
+tr.separa span{position:sticky;left:var(--s3)}
 .n{display:block;font-size:.875rem;color:var(--tenue)}
+.vuoto{color:var(--tenue)}
 footer{margin-top:var(--s7);font-size:.875rem;color:var(--tenue)}
-@media (min-width:768px){.pagina{width:704px}h1{font-size:1.625rem}h2{font-size:1.3125rem}.canale{padding:28px}}
-@media (min-width:1024px){body{font-size:1.0625rem}h1{font-size:1.8125rem}h2{font-size:1.375rem}}
-@media (min-width:1440px){h1{font-size:1.875rem}h2{font-size:1.4375rem}}
+@media (min-width:768px){.pagina{width:83%}h1{font-size:1.625rem}h2{font-size:1.3125rem}th,td{padding:var(--s3) var(--s4)}}
+@media (min-width:1024px){.pagina{width:87%}body{font-size:1.0625rem}h1{font-size:1.8125rem}h2{font-size:1.375rem}}
+@media (min-width:1440px){.pagina{width:89%}h1{font-size:1.875rem}h2{font-size:1.4375rem}}
 """
 
 JS = """
