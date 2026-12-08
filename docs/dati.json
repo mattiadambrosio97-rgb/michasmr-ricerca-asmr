@@ -1,0 +1,1941 @@
+{
+ "ultima_lettura": "2026-12-08T16:59+0100",
+ "prima_fotografia": "2026-12-08",
+ "periodo": {
+  "dal": null,
+  "al": "2026-12-08",
+  "giorni": null
+ },
+ "canali": [
+  {
+   "id": "UCvJ5OXWBxTL22taal6WS4Lw",
+   "nome": "MichASMR",
+   "handle": "michasmr29",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "mich",
+   "approfondire": "no",
+   "iscritti": "20200",
+   "video_formato": {
+    "lungo": 104,
+    "short": 87,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 58184,
+     "video": 5
+    },
+    "short": {
+     "views": 491865,
+     "video": 6
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 14417,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCo6VVJ2-Tr9xq8luJR5NiVA",
+   "nome": "Chiara ASMR",
+   "handle": "chiaraasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "1290000",
+   "video_formato": {
+    "lungo": 1076,
+    "short": 182,
+    "live": 33
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1016013,
+     "video": 5
+    },
+    "short": {
+     "views": 117689,
+     "video": 1
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 237386,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCsOK8zTbZ3BQyEuA11i19Wg",
+   "nome": "IlaMos ASMR",
+   "handle": "ilamosasmr",
+   "paese": "-",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "220000",
+   "video_formato": {
+    "lungo": 593,
+    "short": 49,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 119131,
+     "video": 8
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 12881.0,
+    "n": 2,
+    "top": {
+     "video": "d5lgtKmozS8",
+     "titolo": "ASMR: KISS SOUND FOR THE NEW YEAR ✨",
+     "volte": 5.0
+    }
+   }
+  },
+  {
+   "id": "UCByQj3S918PcQD3u1gf1nWg",
+   "nome": "DesyMagic",
+   "handle": "desymagicasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "160000",
+   "video_formato": {
+    "lungo": 516,
+    "short": 21,
+    "live": 5
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 36078,
+     "video": 2
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 25325.5,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCsWT3J0Vty55tUcjYzIgJTQ",
+   "nome": "Dark Moonrise ASMR",
+   "handle": "darkmoonriseasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "108000",
+   "video_formato": {
+    "lungo": 747,
+    "short": 365,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 454363,
+     "video": 14
+    },
+    "short": {
+     "views": 153298,
+     "video": 6
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 27961.0,
+    "n": 11,
+    "top": {
+     "video": "X4trgFGt-hM",
+     "titolo": "ASMR The CRISPIEST Hand Sounds Ever",
+     "volte": 5.0
+    }
+   }
+  },
+  {
+   "id": "UC0gnn4kAliPyZ0X2sbkYyZg",
+   "nome": "AppleTingles ASMR",
+   "handle": "appletinglesasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "101000",
+   "video_formato": {
+    "lungo": 664,
+    "short": 30,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 274057,
+     "video": 9
+    },
+    "short": {
+     "views": 36372,
+     "video": 5
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 27643.0,
+    "n": 1,
+    "top": {
+     "video": "bjByXvdx59U",
+     "titolo": "Trattamento alla schiena su persona + grattini | ASMR ITA | Real Person Back Scratching & Brushing",
+     "volte": 3.3
+    }
+   }
+  },
+  {
+   "id": "UC2xnD61K1xgPOep5G-Qa92Q",
+   "nome": "Anastasia ASMR",
+   "handle": "anastasiaasmr03",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "100000",
+   "video_formato": {
+    "lungo": 493,
+    "short": 419,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 33779,
+     "video": 1
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 21447.0,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UC2zVT4y1jtoZBDbZk3k2oeg",
+   "nome": "EL ASMR Ita",
+   "handle": "elasmrita",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "48100",
+   "video_formato": {
+    "lungo": 27,
+    "short": 132,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 73092,
+     "video": 3
+    },
+    "short": {
+     "views": 2887164,
+     "video": 15
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 33501,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UC-2sH7g2CaP6i5Oc-wW-lxw",
+   "nome": "Ale ASMR Therapy",
+   "handle": "aleasmrtherapy",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "38500",
+   "video_formato": {
+    "lungo": 487,
+    "short": 144,
+    "live": 3
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 45086,
+     "video": 9
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 4940,
+    "n": 8,
+    "top": {
+     "video": "ZOgLG8Xzihg",
+     "titolo": "ASMR ITA | Ti leggo dell’Odissea di Ulisse 📖 Storia Sussurrata per Dormire",
+     "volte": 7.8
+    }
+   }
+  },
+  {
+   "id": "UCf1TOv4aU8wdF-83HPbLkbw",
+   "nome": "Carlotta ASMR",
+   "handle": "carlottaasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "67000",
+   "video_formato": {
+    "lungo": 1015,
+    "short": 75,
+    "live": 13
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 92511,
+     "video": 6
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 11042.0,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCTK55_VBBJnrrp2fL7WnSwg",
+   "nome": "Pietro_ ASMR",
+   "handle": "pietroasmrrelax",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "49400",
+   "video_formato": {
+    "lungo": 636,
+    "short": 95,
+    "live": 158
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 71384,
+     "video": 8
+    },
+    "short": {
+     "views": 32111,
+     "video": 4
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 10210.0,
+    "n": 1,
+    "top": {
+     "video": "XmpNS6siJCw",
+     "titolo": "I Miei Amici provano a Rilassarmi | ASMR ITA",
+     "volte": 3.6
+    }
+   }
+  },
+  {
+   "id": "UCY2wjEkSLUGQd1BA4xt71vA",
+   "nome": "Mery Lovely ASMR",
+   "handle": "merylovelyasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "32800",
+   "video_formato": {
+    "lungo": 812,
+    "short": 0,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 62106,
+     "video": 13
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 4664.5,
+    "n": 1,
+    "top": {
+     "video": "ywYdyKd7qoE",
+     "titolo": "ASMR TUTTA LA VERITÀ SULLA MIA RELAZIONE 👩🏻‍❤️‍👨🏻| CAR VLOG",
+     "volte": 3.1
+    }
+   }
+  },
+  {
+   "id": "UCvBjhMWehoO1XZPa7La5q4g",
+   "nome": "Lovia ASMR",
+   "handle": "loviaasmr",
+   "paese": "IT",
+   "mercato": "Italia",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "14100",
+   "video_formato": {
+    "lungo": 169,
+    "short": 119,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 81673,
+     "video": 13
+    },
+    "short": {
+     "views": 42845,
+     "video": 24
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 3529.0,
+    "n": 6,
+    "top": {
+     "video": "bMQVC57mwCY",
+     "titolo": "Esame dei Nervi Cranici e Vista Periferica 🩺❤️‍🩹 Roleplay visita medica ASMR ita",
+     "volte": 4.6
+    }
+   }
+  },
+  {
+   "id": "UC3zdAaknTPGOAKPfymWJn_w",
+   "nome": "Mol ASMR.",
+   "handle": "molasmr",
+   "paese": "CO",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "6740000",
+   "video_formato": {
+    "lungo": 1116,
+    "short": 779,
+    "live": 104
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1441390,
+     "video": 7
+    },
+    "short": {
+     "views": 8880735,
+     "video": 13
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 251450,
+    "n": 7,
+    "top": {
+     "video": "lAGZ9Dmx7F0",
+     "titolo": "ASMR SIN ANUNCIOS PARA DORMIR 😴 MOUTH SOUNDS, MIEL, INAUDIBLE, TAPPING Y MÁS",
+     "volte": 14.2
+    }
+   }
+  },
+  {
+   "id": "UCjyp2TjwAsIxts1N0vbbpSA",
+   "nome": "Ale ASMR",
+   "handle": "aleasmr",
+   "paese": "CO",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "2290000",
+   "video_formato": {
+    "lungo": 761,
+    "short": 558,
+    "live": 181
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 898568,
+     "video": 6
+    },
+    "short": {
+     "views": 2479856,
+     "video": 12
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 155208.5,
+    "n": 1,
+    "top": {
+     "video": "yIwFf8r8pBA",
+     "titolo": "ASMR para DORMIR con MI COLECCIÓN DE SQUISHYS ASMR en español ",
+     "volte": 3.9
+    }
+   }
+  },
+  {
+   "id": "UCBsjRVbGE0ozZkRZYBbgSUQ",
+   "nome": "Anny ASMR",
+   "handle": "annyasmr0",
+   "paese": "PE",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "1840000",
+   "video_formato": {
+    "lungo": 776,
+    "short": 105,
+    "live": 3
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 2603077,
+     "video": 12
+    },
+    "short": {
+     "views": 4559200,
+     "video": 12
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 220618.0,
+    "n": 4,
+    "top": {
+     "video": "FbLDdAJpcXY",
+     "titolo": "ASMR / TE HAGO MASAJE INTENSO EN TODO TU CUERPO POR 2 HORAS - REALISTA",
+     "volte": 4.6
+    }
+   }
+  },
+  {
+   "id": "UCKsOH5NvmnKbGlYtX6VeF2g",
+   "nome": "Ges ASMR",
+   "handle": "gesasmr",
+   "paese": "MX",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "1600000",
+   "video_formato": {
+    "lungo": 949,
+    "short": 903,
+    "live": 19
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 609421,
+     "video": 8
+    },
+    "short": {
+     "views": 1141793,
+     "video": 8
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 60326,
+    "n": 16,
+    "top": {
+     "video": "28X40kDOuKw",
+     "titolo": "ASMR REALISTA 🌙 TU ROOMIE te HACE DE TODO para DORMIR 💗 I Skincare, Cabello, Masaje",
+     "volte": 11.6
+    }
+   }
+  },
+  {
+   "id": "UCZoymfeD-TX-JqeZ_1ksB0A",
+   "nome": "Vivalen ASMR",
+   "handle": "vivalenasmr",
+   "paese": "CO",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "872000",
+   "video_formato": {
+    "lungo": 797,
+    "short": 316,
+    "live": 18
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 250589,
+     "video": 6
+    },
+    "short": {
+     "views": 224406,
+     "video": 5
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 54951.0,
+    "n": 2,
+    "top": {
+     "video": "SzwaGjTKms4",
+     "titolo": "Asmr☕ CAFETERÍA Amable 🤗 Roleplay para Dormir (soft spoken)",
+     "volte": 6.6
+    }
+   }
+  },
+  {
+   "id": "UCLnFYJtpa_-rxW1KqkfJjbQ",
+   "nome": "Noa ASMR",
+   "handle": "noaasmroficial",
+   "paese": "CL",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "793000",
+   "video_formato": {
+    "lungo": 705,
+    "short": 928,
+    "live": 22
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1028989,
+     "video": 6
+    },
+    "short": {
+     "views": 2447258,
+     "video": 15
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 193705.5,
+    "n": 2,
+    "top": {
+     "video": "nByOttx5hIo",
+     "titolo": "⭐ASMR Duerme en mis piernas una noche de lluvia🌙Atención Personal y Mimos para dormir profundamente",
+     "volte": 3.6
+    }
+   }
+  },
+  {
+   "id": "UCttvO09Y3leG167K5DRyf6A",
+   "nome": "Adriana ASMR",
+   "handle": "adrianaasmr",
+   "paese": "-",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "667000",
+   "video_formato": {
+    "lungo": 473,
+    "short": 186,
+    "live": 4
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 573633,
+     "video": 7
+    },
+    "short": {
+     "views": 660893,
+     "video": 7
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 110959.5,
+    "n": 5,
+    "top": {
+     "video": "5GPSeoWguo0",
+     "titolo": "ASMR TEST de ALERGIAS realista 🦠😷 roleplay ",
+     "volte": 3.9
+    }
+   }
+  },
+  {
+   "id": "UCkVnjOAOFmGyA5N8qi4CbYg",
+   "nome": "Luna ASMR",
+   "handle": "asmreclipselunar",
+   "paese": "US",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "343000",
+   "video_formato": {
+    "lungo": 100,
+    "short": 209,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 413562,
+     "video": 4
+    },
+    "short": {
+     "views": 538545,
+     "video": 4
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 139087,
+    "n": 4,
+    "top": {
+     "video": "tU-hZLL61gI",
+     "titolo": "ASMR Examen de Nervios Craneales | Tacto, Olfato, Vista, Gusto y Oído  (2 horas)",
+     "volte": 5.7
+    }
+   }
+  },
+  {
+   "id": "UCWF89oPa8Tl0aIPYDdzwZVg",
+   "nome": "María DL ASMR",
+   "handle": "mariadlasmrll",
+   "paese": "PE",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "227000",
+   "video_formato": {
+    "lungo": 366,
+    "short": 407,
+    "live": 18
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 641309,
+     "video": 11
+    },
+    "short": {
+     "views": 2113239,
+     "video": 17
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 44018.5,
+    "n": 6,
+    "top": {
+     "video": "47Eg--12L4U",
+     "titolo": "LE HAGO MIMOS, MASAJES Y PIOJITOS A ALE ASMR (ASMR REALISTA PARA DORMIR) ",
+     "volte": 6.2
+    }
+   }
+  },
+  {
+   "id": "UCu2u_p4AoqaOdXDxjNU2kLw",
+   "nome": "MARÍA DL ASMR",
+   "handle": "mariadlasmr",
+   "paese": "-",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "170000",
+   "video_formato": {
+    "lungo": 453,
+    "short": 54,
+    "live": 5
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 185876,
+     "video": 2
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 22391,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCPuNWqdl0Uzoqlxkm8fwOpA",
+   "nome": "Watermelowcita ASMR",
+   "handle": "watermelowcitaasmr",
+   "paese": "AR",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "118000",
+   "video_formato": {
+    "lungo": 80,
+    "short": 0,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 82156,
+     "video": 2
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 130653,
+    "n": 5,
+    "top": {
+     "video": "j_FQMl3isoU",
+     "titolo": "⋆˚𝜗𝜚 CHICA GOTICA TE HABLA AL OÍDO COSAS DE AMOR⋆˚𝜗𝜚 ASMR suavecito",
+     "volte": 7.0
+    }
+   }
+  },
+  {
+   "id": "UC4ZNZ5-SlMZAL4GbrEGApww",
+   "nome": "Satelita ASMR",
+   "handle": "satelitaasmr",
+   "paese": "-",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "97200",
+   "video_formato": {
+    "lungo": 25,
+    "short": 15,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 155295,
+     "video": 2
+    },
+    "short": {
+     "views": 178344,
+     "video": 4
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 161421.0,
+    "n": 1,
+    "top": {
+     "video": "nMc30HIcLQQ",
+     "titolo": "¿Podrás mantener los ojos abiertos con esta mímica? 👀",
+     "volte": 4.2
+    }
+   }
+  },
+  {
+   "id": "UCmws4r5KsvK8ouQymoju08Q",
+   "nome": "ASMR con Deisy",
+   "handle": "duosensibleasmr",
+   "paese": "CO",
+   "mercato": "LATAM",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "35200",
+   "video_formato": {
+    "lungo": 114,
+    "short": 61,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 15154,
+     "video": 2
+    },
+    "short": {
+     "views": 703,
+     "video": 1
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 26330,
+    "n": 12,
+    "top": {
+     "video": "z9Gy9S7VNTg",
+     "titolo": "ASMR Mouth Sounds e Inaudible para DORMIR 💤",
+     "volte": 20.9
+    }
+   }
+  },
+  {
+   "id": "UCp7cZOuRwJ_3ZHI-95J_DIw",
+   "nome": "Gisse ASMR",
+   "handle": "gisseasmr",
+   "paese": "CL",
+   "mercato": "LATAM",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "367000",
+   "video_formato": {
+    "lungo": 327,
+    "short": 65,
+    "live": 92
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 62046,
+     "video": 1
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 75450,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCIcLC_5wrOqpM9MS34GasoQ",
+   "nome": "Kitty ASMR",
+   "handle": "kittyasmr1",
+   "paese": "CL",
+   "mercato": "LATAM",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "156000",
+   "video_formato": {
+    "lungo": 156,
+    "short": 0,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 488147,
+     "video": 5
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 128863,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UChELiL9o_Tt5fk5OKFiKJXA",
+   "nome": "Ximena ASMR",
+   "handle": "ximenaasmr",
+   "paese": "-",
+   "mercato": "LATAM",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "135000",
+   "video_formato": {
+    "lungo": 541,
+    "short": 142,
+    "live": 278
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 182947,
+     "video": 8
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 26863,
+     "video": 9
+    }
+   },
+   "fuori_scala": {
+    "mediana": 27355,
+    "n": 17,
+    "top": {
+     "video": "FRjK_0EL1yw",
+     "titolo": "ASMR ROLEPLAY Pov: Chica Obsesionada entra a tu habitación 👁️👄👁️",
+     "volte": 11.2
+    }
+   }
+  },
+  {
+   "id": "UCHcmQNOmaH8Hb2UzM0Vm_FA",
+   "nome": "Santi ASMR",
+   "handle": "santiasmr.",
+   "paese": "CO",
+   "mercato": "LATAM",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "128000",
+   "video_formato": {
+    "lungo": 581,
+    "short": 424,
+    "live": 206
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 103638,
+     "video": 9
+    },
+    "short": {
+     "views": 216371,
+     "video": 19
+    },
+    "live": {
+     "views": 7139,
+     "video": 6
+    }
+   },
+   "fuori_scala": {
+    "mediana": 12145.0,
+    "n": 5,
+    "top": {
+     "video": "Opy4-qfqG7c",
+     "titolo": " BATALLA DE ASMR CON MOL ASMR Y ALE ASMR ",
+     "volte": 8.8
+    }
+   }
+  },
+  {
+   "id": "UCfarMeFbP4n4hKipucqtXGg",
+   "nome": "KazuhikoASMR",
+   "handle": "kazuhiko_asmr",
+   "paese": "PY",
+   "mercato": "LATAM",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "57700",
+   "video_formato": {
+    "lungo": 79,
+    "short": 1,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 94372,
+     "video": 3
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 35339.0,
+    "n": 5,
+    "top": {
+     "video": "dV52Uykme_Q",
+     "titolo": "【ASMR】Tu Amiga Gótica Y Tu Amiga Tomboy Van A Mimarte Luego De Una Mala Semana [F4M]",
+     "volte": 11.9
+    }
+   }
+  },
+  {
+   "id": "UCjKfaVS0EIQJs_prvmJTejA",
+   "nome": "Yarify ASMR",
+   "handle": "yarifyasmr",
+   "paese": "ES",
+   "mercato": "Spagna",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "1180000",
+   "video_formato": {
+    "lungo": 321,
+    "short": 490,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 697167,
+     "video": 4
+    },
+    "short": {
+     "views": 90639,
+     "video": 2
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 256149.0,
+    "n": 1,
+    "top": {
+     "video": "FEcQSb6jwX0",
+     "titolo": "🍂 ASMR SPA OTOÑAL para DORMIR 🍯 Masaje Facial, Capilar y Relajación Profunda 🎶【1H Atención Personal】",
+     "volte": 3.1
+    }
+   }
+  },
+  {
+   "id": "UCysIGZ1SqAaGrjbRqdOA3vw",
+   "nome": "Jack zzZz",
+   "handle": "jackzzzz7777",
+   "paese": "ES",
+   "mercato": "Spagna",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "161000",
+   "video_formato": {
+    "lungo": 38,
+    "short": 46,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 293402,
+     "video": 3
+    },
+    "short": {
+     "views": 641407,
+     "video": 4
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 189048,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCE6acMV3m35znLcf0JGNn7Q",
+   "nome": "Gibi ASMR",
+   "handle": "gibiasmr",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "5220000",
+   "video_formato": {
+    "lungo": 1233,
+    "short": 801,
+    "live": 25
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1564553,
+     "video": 4
+    },
+    "short": {
+     "views": 2566387,
+     "video": 28
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 432094.5,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UC6gLlIAnzg7eJ8VuXDCZ_vg",
+   "nome": "Gentle Whispering ASMR",
+   "handle": "gentlewhisperingasmr",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "2450000",
+   "video_formato": {
+    "lungo": 859,
+    "short": 17,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1828563,
+     "video": 6
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 539647.0,
+    "n": 1,
+    "top": {
+     "video": "MUgbipftcgs",
+     "titolo": "ASMR Spa Whispers • 3 Hours 33 Minutes of Deep Relaxation",
+     "volte": 4.3
+    }
+   }
+  },
+  {
+   "id": "UCm-PWt_mRAB875s2iIHaacw",
+   "nome": "Lyssie ASMR",
+   "handle": "lyssieasmr",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "777000",
+   "video_formato": {
+    "lungo": 229,
+    "short": 102,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 117563,
+     "video": 1
+    },
+    "short": {
+     "views": 128549,
+     "video": 1
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 198929.0,
+    "n": 1,
+    "top": {
+     "video": "19GUNqBsqo0",
+     "titolo": "ASMR In Both Ears For People Who DON'T Get Tingles | Up Close Sounds (For Sleep)",
+     "volte": 4.5
+    }
+   }
+  },
+  {
+   "id": "UCM5z4re0CofPJJTp1Uocb9Q",
+   "nome": "Safe Space ASMR",
+   "handle": "safespaceasmr",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "680000",
+   "video_formato": {
+    "lungo": 782,
+    "short": 671,
+    "live": 1
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1840022,
+     "video": 9
+    },
+    "short": {
+     "views": 2552539,
+     "video": 19
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 225630.5,
+    "n": 4,
+    "top": {
+     "video": "HEB44D2_AG0",
+     "titolo": "ASMR Realistic Spa Treatment For Sleep ☁️✨ (personal attention, skincare)",
+     "volte": 11.7
+    }
+   }
+  },
+  {
+   "id": "UC5P0D81v8P5gl4lEaesRnFA",
+   "nome": "Mona ASMR",
+   "handle": "monaasmr-m2",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "23700",
+   "video_formato": {
+    "lungo": 106,
+    "short": 0,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 834443,
+     "video": 17
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 7441,
+    "n": 21,
+    "top": {
+     "video": "2aw_VgrFvTU",
+     "titolo": "ASMR Intense Ear Eating 😴😘",
+     "volte": 84.1
+    }
+   }
+  },
+  {
+   "id": "UCjyi6by44TTH0j_U3vXEGpA",
+   "nome": "Jojo’s ASMR",
+   "handle": "jojosasmr",
+   "paese": "-",
+   "mercato": "USA",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "5530000",
+   "video_formato": {
+    "lungo": 1470,
+    "short": 429,
+    "live": 2
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 3124253,
+     "video": 5
+    },
+    "short": {
+     "views": 7357078,
+     "video": 11
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 689162,
+    "n": 3,
+    "top": {
+     "video": "M8-IDn7PcaE",
+     "titolo": "99.99% of YOU will sleep to this ASMR ($100,000 microphone)",
+     "volte": 6.0
+    }
+   }
+  },
+  {
+   "id": "UCFmL725KKPx2URVPvH3Gp8w",
+   "nome": "ASMR Glow",
+   "handle": "asmrglow",
+   "paese": "US",
+   "mercato": "USA",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "1910000",
+   "video_formato": {
+    "lungo": 1045,
+    "short": 148,
+    "live": 172
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1698345,
+     "video": 8
+    },
+    "short": {
+     "views": 25364,
+     "video": 1
+    },
+    "live": {
+     "views": 174405,
+     "video": 5
+    }
+   },
+   "fuori_scala": {
+    "mediana": 204584.5,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCFQ6fLW8LloYT7Hy6ZPoV9w",
+   "nome": "Haleigha ASMR",
+   "handle": "haleighaasmr",
+   "paese": "-",
+   "mercato": "USA",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "73900",
+   "video_formato": {
+    "lungo": 84,
+    "short": 4,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1179026,
+     "video": 9
+    },
+    "short": {
+     "views": 15535,
+     "video": 1
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 46264,
+    "n": 17,
+    "top": {
+     "video": "EzQJEArBYMY",
+     "titolo": "ASMR at an abandoned theme park",
+     "volte": 43.2
+    }
+   }
+  },
+  {
+   "id": "UC2nyigZS5YNDrCu_pih809w",
+   "nome": "WhispersRed ASMR",
+   "handle": "whispersredasmr",
+   "paese": "GB",
+   "mercato": "Regno Unito",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "1120000",
+   "video_formato": {
+    "lungo": 881,
+    "short": 54,
+    "live": 3
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 777509,
+     "video": 5
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 129266.0,
+    "n": 1,
+    "top": {
+     "video": "g0cQZMgYA0I",
+     "titolo": "ASMR Snooze Spa 💤 Personal Attention Appointment for Bedtime",
+     "volte": 3.7
+    }
+   }
+  },
+  {
+   "id": "UCLcyg3kjSwlUxjnQhSMqfmg",
+   "nome": "Scottish Murmurs ASMR",
+   "handle": "scottishmurmurs",
+   "paese": "GB",
+   "mercato": "Regno Unito",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "460000",
+   "video_formato": {
+    "lungo": 1101,
+    "short": 18,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 139244,
+     "video": 2
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 49735,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UC_RnbA7Hxr-KNPj8D3ussNw",
+   "nome": "Real Person ASMR by August",
+   "handle": "realpersonasmrbyaugust",
+   "paese": "GB",
+   "mercato": "Regno Unito",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "368000",
+   "video_formato": {
+    "lungo": 247,
+    "short": 212,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 1688203,
+     "video": 7
+    },
+    "short": {
+     "views": 1011490,
+     "video": 23
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 353038.0,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCcFiT_9izwFXc-8kLj3Hy1Q",
+   "nome": "Sirimiri ASMR",
+   "handle": "sirimiriasmr",
+   "paese": "GB",
+   "mercato": "Regno Unito",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "146000",
+   "video_formato": {
+    "lungo": 410,
+    "short": 0,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 171341,
+     "video": 4
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 42829,
+    "n": 3,
+    "top": {
+     "video": "-VGZx4WndWs",
+     "titolo": "Obsession ASMR: The One Wish Willow Hotline",
+     "volte": 5.4
+    }
+   }
+  },
+  {
+   "id": "UCcwvupSsVqePOy0dZFfXPkg",
+   "nome": "Quiet Side ASMR",
+   "handle": "asmrquietside",
+   "paese": "IE",
+   "mercato": "Regno Unito",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "64300",
+   "video_formato": {
+    "lungo": 250,
+    "short": 43,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 696676,
+     "video": 13
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 24339,
+    "n": 26,
+    "top": {
+     "video": "CNpKDa4EWxY",
+     "titolo": "Sometimes ASMR Is Better With Your Eyes Closed (Irish Accent)",
+     "volte": 25.8
+    }
+   }
+  },
+  {
+   "id": "UCvic7Z9jlneXXsk8L9TqKMQ",
+   "nome": "Whispered Worlds",
+   "handle": "missriversasmr",
+   "paese": "-",
+   "mercato": "Regno Unito",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "40500",
+   "video_formato": {
+    "lungo": 59,
+    "short": 44,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 136264,
+     "video": 1
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 38521.5,
+    "n": 4,
+    "top": {
+     "video": "-XICz_QSWIg",
+     "titolo": "British ASMR | POV: Your Girlfriend Conditions You to Sleep with Gentle Kisses 💋",
+     "volte": 4.1
+    }
+   }
+  },
+  {
+   "id": "UCh8lKtfQkN4s0idh8mTcP-Q",
+   "nome": "Phasmid ASMR",
+   "handle": "phasmidasmr",
+   "paese": "GB",
+   "mercato": "Regno Unito",
+   "gruppo": "riserva",
+   "approfondire": "no",
+   "iscritti": "71700",
+   "video_formato": {
+    "lungo": 185,
+    "short": 0,
+    "live": 0
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 24658,
+     "video": 1
+    },
+    "short": {
+     "views": 0,
+     "video": 0
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 23183,
+    "n": 3,
+    "top": {
+     "video": "pN-DGqZA5Ww",
+     "titolo": "Possessive Prince Won't Let His Cinderella Run [M4F ASMR][strangers to lovers][deep british voice]",
+     "volte": 9.4
+    }
+   }
+  },
+  {
+   "id": "UC-raV7aGwCCh7cxtL8bl5eQ",
+   "nome": "ASMR Janina",
+   "handle": "asmrjanina",
+   "paese": "DE",
+   "mercato": "Germania",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "556000",
+   "video_formato": {
+    "lungo": 425,
+    "short": 77,
+    "live": 19
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 246759,
+     "video": 2
+    },
+    "short": {
+     "views": 422253,
+     "video": 5
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 160681.5,
+    "n": 0,
+    "top": null
+   }
+  },
+  {
+   "id": "UCym2X7bZG9yVfSOfTjeeipQ",
+   "nome": "Mana ASMR",
+   "handle": "manaasmr",
+   "paese": "DE",
+   "mercato": "Germania",
+   "gruppo": "principale",
+   "approfondire": "sì",
+   "iscritti": "310000",
+   "video_formato": {
+    "lungo": 188,
+    "short": 196,
+    "live": 177
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 656328,
+     "video": 8
+    },
+    "short": {
+     "views": 3201138,
+     "video": 12
+    },
+    "live": {
+     "views": 684058,
+     "video": 3
+    }
+   },
+   "fuori_scala": {
+    "mediana": 110633.5,
+    "n": 2,
+    "top": {
+     "video": "jf2WO5tVccw",
+     "titolo": "ASMR - SPA Behandlung zum Einschlafen 💤 (Massage, Skincare...)",
+     "volte": 5.0
+    }
+   }
+  },
+  {
+   "id": "UCwE9TkHK4a9OY8q2_VZCgHQ",
+   "nome": "ASMR Justin",
+   "handle": "asmrjustin",
+   "paese": "DE",
+   "mercato": "Germania",
+   "gruppo": "principale",
+   "approfondire": "no",
+   "iscritti": "259000",
+   "video_formato": {
+    "lungo": 462,
+    "short": 246,
+    "live": 37
+   },
+   "periodo": null,
+   "usciti_30": {
+    "lungo": {
+     "views": 168519,
+     "video": 4
+    },
+    "short": {
+     "views": 2158650,
+     "video": 7
+    },
+    "live": {
+     "views": 0,
+     "video": 0
+    }
+   },
+   "fuori_scala": {
+    "mediana": 48590,
+    "n": 5,
+    "top": {
+     "video": "FuPYenGkXco",
+     "titolo": "ASMR Entspannende Spa Behandlung für tiefen Schlaf! 💤",
+     "volte": 5.2
+    }
+   }
+  }
+ ],
+ "ricostruzione": {}
+}
