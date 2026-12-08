@@ -40,6 +40,10 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python fotografia.py
 
+      - name: Analisi degli ultimi 12 mesi
+        continue-on-error: true   # se fallisce, la pagina usa l'analisi precedente e i dati del giorno si salvano lo stesso
+        run: python analisi.py
+
       - name: Pagina
         run: python genera_pagina.py
 
