@@ -1,14 +1,14 @@
 {
- "data": "2026-12-16",
- "dal": "2025-12-16",
- "maturi_fino_al": "2026-11-16",
+ "data": "2026-12-17",
+ "dal": "2025-12-17",
+ "maturi_fino_al": "2026-11-17",
  "conteggi": {
   "canali": 37,
-  "video_letti": 28675,
-  "video_analizzati": 5662,
+  "video_letti": 28691,
+  "video_analizzati": 5664,
   "scartati_senza_contatori": 0,
   "scartati_senza_data": 0,
-  "fuori_12_mesi": 23013
+  "fuori_12_mesi": 23027
  },
  "anomalie": [],
  "canali": [
@@ -25,19 +25,19 @@
    },
    "formati": {
     "lungo": {
-     "video": 57,
-     "durata_mediana_s": 1375,
+     "video": 56,
+     "durata_mediana_s": 1378.5,
      "giorno": {
       "top": 6,
-      "quota": 0.211
+      "quota": 0.214
      },
      "ora": {
       "top": 21,
-      "quota": 0.632
+      "quota": 0.625
      },
      "giorni": [
       8,
-      10,
+      9,
       10,
       7,
       6,
@@ -45,24 +45,24 @@
       12
      ],
      "views": {
-      "mediana": 14129.5,
-      "n": 50,
+      "mediana": 14585,
+      "n": 49,
       "affidabile": true
      },
      "fuori_scala": {
       "n": 0,
       "top": []
      },
-     "like_mille": 43.439575397259134,
-     "commenti_mille": 2.010735922617581,
-     "titolo_car": 72,
+     "like_mille": 43.09969525468002,
+     "commenti_mille": 1.9895433304029981,
+     "titolo_car": 71.5,
      "maiuscole": 1.0,
-     "emoji": 0.86,
+     "emoji": 0.857,
      "hashtag_titolo": 0.0,
-     "hashtag_descr": 0.93,
-     "hashtag_descr_n": 3,
-     "tag_n": 27,
-     "tag_car": 411,
+     "hashtag_descr": 0.929,
+     "hashtag_descr_n": 3.0,
+     "tag_n": 27.0,
+     "tag_car": 411.0,
      "senza_tag": 0.0,
      "capitoli": 0.018,
      "link": 0.982
@@ -88,7 +88,7 @@
       3
      ],
      "views": {
-      "mediana": 36702,
+      "mediana": 37089,
       "n": 29,
       "affidabile": true
      },
@@ -98,13 +98,13 @@
        {
         "video": "WcReCiJIA4c",
         "titolo": "ASMR ITA • TI DEPILO LA PATONGA 👀 ROLEPLAY DEPILAZIONE #shorts #asmritalia #asmr",
-        "views": 164879,
+        "views": 166468,
         "volte": 4.5
        }
       ]
      },
-     "like_mille": 34.04354952001873,
-     "commenti_mille": 0.7507910119590283,
+     "like_mille": 33.933808127356514,
+     "commenti_mille": 0.7450969956624711,
      "titolo_car": 74.5,
      "maiuscole": 0.5,
      "emoji": 1.0,
@@ -186,7 +186,7 @@
       0
      ],
      "views": {
-      "mediana": 244835,
+      "mediana": 245191,
       "n": 47,
       "affidabile": true
      },
@@ -194,8 +194,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 30.83834879821993,
-     "commenti_mille": 1.3048643525340984,
+     "like_mille": 30.824893138053664,
+     "commenti_mille": 1.3042631886314968,
      "titolo_car": 46,
      "maiuscole": 0.7674418604651163,
      "emoji": 0.392,
@@ -229,7 +229,7 @@
       1
      ],
      "views": {
-      "mediana": 406998,
+      "mediana": 407349,
       "n": 11,
       "affidabile": true
      },
@@ -237,8 +237,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 29.47214716729172,
-     "commenti_mille": 0.42303068085674844,
+     "like_mille": 29.456636057150696,
+     "commenti_mille": 0.4211739670154283,
      "titolo_car": 26.5,
      "maiuscole": 0.0,
      "emoji": 0.583,
@@ -300,11 +300,11 @@
    },
    "formati": {
     "lungo": {
-     "video": 105,
-     "durata_mediana_s": 1246,
+     "video": 104,
+     "durata_mediana_s": 1245.5,
      "giorno": {
       "top": 1,
-      "quota": 0.505
+      "quota": 0.5
      },
      "ora": {
       "top": 20,
@@ -312,7 +312,7 @@
      },
      "giorni": [
       0,
-      53,
+      52,
       0,
       0,
       52,
@@ -320,7 +320,7 @@
       0
      ],
      "views": {
-      "mediana": 12816.5,
+      "mediana": 12937.0,
       "n": 96,
       "affidabile": true
      },
@@ -330,27 +330,27 @@
        {
         "video": "d5lgtKmozS8",
         "titolo": "ASMR: KISS SOUND FOR THE NEW YEAR ✨",
-        "views": 64071,
+        "views": 64092,
         "volte": 5.0
        },
        {
         "video": "_sdJCLBL1TE",
         "titolo": "ASMR: Mouth Sounds deep in your ears ✨",
-        "views": 39518,
+        "views": 39536,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 47.569022761579404,
-     "commenti_mille": 3.4264992570130715,
-     "titolo_car": 34,
+     "like_mille": 46.91106469928536,
+     "commenti_mille": 3.380478437222479,
+     "titolo_car": 34.0,
      "maiuscole": 1.0,
-     "emoji": 0.79,
+     "emoji": 0.788,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 0.0,
-     "hashtag_descr_n": 0,
-     "tag_n": 6,
-     "tag_car": 69,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 6.0,
+     "tag_car": 70.5,
      "senza_tag": 0.019,
      "capitoli": 0.0,
      "link": 1.0
@@ -458,7 +458,7 @@
       1
      ],
      "views": {
-      "mediana": 25735.0,
+      "mediana": 25777.0,
       "n": 14,
       "affidabile": true
      },
@@ -466,8 +466,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 38.408234777370865,
-     "commenti_mille": 3.625650441092923,
+     "like_mille": 38.363217079610514,
+     "commenti_mille": 3.620491064821252,
      "titolo_car": 68,
      "maiuscole": 0.4482758620689655,
      "emoji": 0.882,
@@ -501,13 +501,13 @@
       0
      ],
      "views": {
-      "mediana": 32736,
+      "mediana": 32832,
       "n": 3,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 24.776953670858862,
-     "commenti_mille": 0.6986993442975384,
+     "like_mille": 24.77211796246649,
+     "commenti_mille": 0.6970509383378016,
      "titolo_car": 88,
      "maiuscole": 0.36666666666666664,
      "emoji": 1.0,
@@ -563,17 +563,17 @@
    "gruppo": "principale",
    "lingua": "it",
    "totale_formati": {
-    "lungo": 753,
+    "lungo": 754,
     "short": 365,
     "live": 0
    },
    "formati": {
     "lungo": {
      "video": 253,
-     "durata_mediana_s": 1358,
+     "durata_mediana_s": 1368,
      "giorno": {
       "top": 2,
-      "quota": 0.202
+      "quota": 0.206
      },
      "ora": {
       "top": 20,
@@ -581,16 +581,16 @@
      },
      "giorni": [
       46,
-      45,
-      51,
+      44,
+      52,
       45,
       25,
       0,
       41
      ],
      "views": {
-      "mediana": 28592.5,
-      "n": 238,
+      "mediana": 28557,
+      "n": 237,
       "affidabile": true
      },
      "fuori_scala": {
@@ -599,37 +599,37 @@
        {
         "video": "X4trgFGt-hM",
         "titolo": "ASMR The CRISPIEST Hand Sounds Ever",
-        "views": 143402,
+        "views": 143664,
         "volte": 5.0
        },
        {
         "video": "GreRsRWTWrE",
         "titolo": "ASMR L'Esame dei Nervi Cranici Più Completo di SEMPRE",
-        "views": 121509,
-        "volte": 4.2
+        "views": 121694,
+        "volte": 4.3
        },
        {
         "video": "BjGarIosiS8",
         "titolo": "ASMR AGGRESSIVE REIKI SESSIONI FOR 2H",
-        "views": 111805,
+        "views": 111841,
         "volte": 3.9
        },
        {
         "video": "tAMMK3X89jk",
         "titolo": "ASMR I'd Actually Watch ♡ (Cozy LOFI Personal Attention)",
-        "views": 108726,
+        "views": 108923,
         "volte": 3.8
        },
        {
         "video": "lSVYLrg916k",
         "titolo": "ASMR Esame della Vista con Test Daltonismo",
-        "views": 101494,
-        "volte": 3.5
+        "views": 101639,
+        "volte": 3.6
        }
       ]
      },
-     "like_mille": 40.57657510480977,
-     "commenti_mille": 1.7135547678060348,
+     "like_mille": 40.84750265674814,
+     "commenti_mille": 1.7279364119400407,
      "titolo_car": 51,
      "maiuscole": 0.2608695652173913,
      "emoji": 0.447,
@@ -643,19 +643,19 @@
      "link": 0.913
     },
     "short": {
-     "video": 115,
-     "durata_mediana_s": 62,
+     "video": 113,
+     "durata_mediana_s": 64,
      "giorno": {
       "top": 2,
-      "quota": 0.235
+      "quota": 0.239
      },
      "ora": {
       "top": 14,
-      "quota": 0.461
+      "quota": 0.46
      },
      "giorni": [
       13,
-      26,
+      24,
       27,
       21,
       10,
@@ -663,8 +663,8 @@
       7
      ],
      "views": {
-      "mediana": 27749,
-      "n": 111,
+      "mediana": 27876.5,
+      "n": 110,
       "affidabile": true
      },
      "fuori_scala": {
@@ -673,29 +673,29 @@
        {
         "video": "92GlP5jEZsc",
         "titolo": "SHEIN Haul #haul #shein #sheinhaul #shortsfeed #shorts",
-        "views": 136699,
+        "views": 136730,
         "volte": 4.9
        },
        {
         "video": "clzAL2L859Y",
         "titolo": "Segui le mie istruzioni per dormire ASMR #asmrseguilemieistruzioni #asmrita #asmritalia #asmrvideo",
-        "views": 104075,
-        "volte": 3.8
+        "views": 104129,
+        "volte": 3.7
        },
        {
         "video": "GXEG9WvEdmY",
         "titolo": "SPUTO FATTI SULL’ ASMR  #asmr #asmrvideo #shortsfeed #shorts #asmrwhisper #asmrita",
-        "views": 88244,
+        "views": 88274,
         "volte": 3.2
        }
       ]
      },
-     "like_mille": 32.940521480931615,
-     "commenti_mille": 0.5916910492988787,
+     "like_mille": 32.93378537489737,
+     "commenti_mille": 0.5918560606060607,
      "titolo_car": 91,
-     "maiuscole": 0.01639344262295082,
-     "emoji": 0.261,
-     "hashtag_titolo": 0.974,
+     "maiuscole": 0.017857142857142856,
+     "emoji": 0.257,
+     "hashtag_titolo": 0.973,
      "hashtag_descr": 0.0,
      "hashtag_descr_n": 0,
      "tag_n": 0,
@@ -747,17 +747,17 @@
    "gruppo": "principale",
    "lingua": "it",
    "totale_formati": {
-    "lungo": 666,
+    "lungo": 667,
     "short": 30,
     "live": 1
    },
    "formati": {
     "lungo": {
-     "video": 104,
-     "durata_mediana_s": 1864.0,
+     "video": 105,
+     "durata_mediana_s": 1861,
      "giorno": {
       "top": 6,
-      "quota": 0.5
+      "quota": 0.495
      },
      "ora": {
       "top": 22,
@@ -766,14 +766,14 @@
      "giorni": [
       0,
       1,
-      50,
+      51,
       1,
       0,
       0,
       52
      ],
      "views": {
-      "mediana": 28061.5,
+      "mediana": 28097.5,
       "n": 96,
       "affidabile": true
      },
@@ -783,21 +783,21 @@
        {
         "video": "bjByXvdx59U",
         "titolo": "Trattamento alla schiena su persona + grattini | ASMR ITA | Real Person Back Scratching & Brushing",
-        "views": 93162,
+        "views": 93239,
         "volte": 3.3
        }
       ]
      },
-     "like_mille": 31.742629082939693,
-     "commenti_mille": 2.377614674418715,
-     "titolo_car": 80.0,
-     "maiuscole": 0.12331081081081081,
-     "emoji": 0.788,
+     "like_mille": 31.698029293231563,
+     "commenti_mille": 2.376064416307599,
+     "titolo_car": 80,
+     "maiuscole": 0.125,
+     "emoji": 0.781,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 7.0,
-     "tag_n": 8.0,
-     "tag_car": 54.0,
+     "hashtag_descr_n": 7,
+     "tag_n": 8,
+     "tag_car": 54,
      "senza_tag": 0.01,
      "capitoli": 0.0,
      "link": 1.0
@@ -823,13 +823,13 @@
       0
      ],
      "views": {
-      "mediana": 12477,
+      "mediana": 12494,
       "n": 3,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 32.219283481606155,
-     "commenti_mille": 1.2022120702091847,
+     "like_mille": 32.17544421322235,
+     "commenti_mille": 1.200576276612774,
      "titolo_car": 49.0,
      "maiuscole": 0.09583333333333333,
      "emoji": 0.833,
@@ -863,13 +863,13 @@
       0
      ],
      "views": {
-      "mediana": 8958,
+      "mediana": 8963,
       "n": 1,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 58.941728064300065,
-     "commenti_mille": 6.586291582942621,
+     "like_mille": 58.90884748410131,
+     "commenti_mille": 6.582617427200714,
      "titolo_car": 36,
      "maiuscole": 0.15,
      "emoji": 1.0,
@@ -917,7 +917,7 @@
       3
      ],
      "views": {
-      "mediana": 22075.5,
+      "mediana": 22110.0,
       "n": 40,
       "affidabile": true
      },
@@ -925,8 +925,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 33.070894099972435,
-     "commenti_mille": 2.534592527482845,
+     "like_mille": 33.086737182942244,
+     "commenti_mille": 2.5338075123155233,
      "titolo_car": 69,
      "maiuscole": 0.6153846153846154,
      "emoji": 1.0,
@@ -960,7 +960,7 @@
       20
      ],
      "views": {
-      "mediana": 12635,
+      "mediana": 12702,
       "n": 171,
       "affidabile": true
      },
@@ -970,13 +970,13 @@
        {
         "video": "kB-SboBLta0",
         "titolo": "#ASMR classifica del cibo italiano 🇮🇹 #ranking #asmrsounds #asmrvideo #asmrcommunity #asmrfood",
-        "views": 51595,
+        "views": 51609,
         "volte": 4.1
        }
       ]
      },
-     "like_mille": 29.620723576347142,
-     "commenti_mille": 1.1102886750555143,
+     "like_mille": 29.617486338797814,
+     "commenti_mille": 1.1072153533862337,
      "titolo_car": 48,
      "maiuscole": 0.0,
      "emoji": 1.0,
@@ -1033,7 +1033,7 @@
    "lingua": "it",
    "totale_formati": {
     "lungo": 27,
-    "short": 136,
+    "short": 137,
     "live": 0
    },
    "formati": {
@@ -1058,7 +1058,7 @@
       0
      ],
      "views": {
-      "mediana": 33988.0,
+      "mediana": 34097.0,
       "n": 10,
       "affidabile": true
      },
@@ -1066,8 +1066,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 33.612090193666134,
-     "commenti_mille": 4.702749908780897,
+     "like_mille": 33.55817476905972,
+     "commenti_mille": 4.693473693634639,
      "titolo_car": 70.0,
      "maiuscole": 0.4782131661442006,
      "emoji": 1.0,
@@ -1081,11 +1081,11 @@
      "link": 1.0
     },
     "short": {
-     "video": 67,
-     "durata_mediana_s": 45,
+     "video": 68,
+     "durata_mediana_s": 45.0,
      "giorno": {
       "top": 4,
-      "quota": 0.313
+      "quota": 0.309
      },
      "ora": {
       "top": 20,
@@ -1094,14 +1094,14 @@
      "giorni": [
       17,
       2,
-      13,
+      14,
       0,
       21,
       0,
       14
      ],
      "views": {
-      "mediana": 241699,
+      "mediana": 242018,
       "n": 53,
       "affidabile": true
      },
@@ -1111,45 +1111,45 @@
        {
         "video": "VM-wPPYgzJs",
         "titolo": "SE IO INDOVINO, TU VAI A DORMIRE #asmr #asmrita #shorts",
-        "views": 1334461,
+        "views": 1334984,
         "volte": 5.5
        },
        {
         "video": "230t-zv6HuQ",
         "titolo": "MA PERCHÉ MI TRATTI COSÌ? 😢 dici di no a tutto #asmr #asmrita #shorts",
-        "views": 1137408,
+        "views": 1138127,
         "volte": 4.7
        },
        {
         "video": "B-4OwZesobQ",
         "titolo": "POV LA TUA COMPAGNA DI CLASSE TI TOCCA I CAPELLI #asmr #asmrita #pov #scuola",
-        "views": 902977,
+        "views": 905952,
         "volte": 3.7
        },
        {
         "video": "jQLN45G9q_w",
         "titolo": "POV: DOMANI DEVI ANDARE A SCUOLA #asmr #asmrita #shorts #backtoschool",
-        "views": 863852,
+        "views": 864248,
         "volte": 3.6
        },
        {
         "video": "WMR0klq18uA",
         "titolo": "POV: HAI I CAPELLI RICCI #asmr #asmrita #shorts #capelliricci",
-        "views": 733437,
+        "views": 733882,
         "volte": 3.0
        }
       ]
      },
-     "like_mille": 21.185332426635977,
-     "commenti_mille": 0.7346001658453256,
-     "titolo_car": 61,
-     "maiuscole": 0.5555555555555556,
-     "emoji": 0.194,
+     "like_mille": 21.158179023858906,
+     "commenti_mille": 0.7339458671383824,
+     "titolo_car": 61.0,
+     "maiuscole": 0.5672514619883041,
+     "emoji": 0.191,
      "hashtag_titolo": 1.0,
      "hashtag_descr": 0.0,
-     "hashtag_descr_n": 0,
-     "tag_n": 0,
-     "tag_car": 0,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
      "senza_tag": 0.985,
      "capitoli": 0.0,
      "link": 0.0
@@ -1198,7 +1198,7 @@
    "lingua": "it",
    "totale_formati": {
     "lungo": 489,
-    "short": 146,
+    "short": 147,
     "live": 3
    },
    "formati": {
@@ -1223,7 +1223,7 @@
       0
      ],
      "views": {
-      "mediana": 5131,
+      "mediana": 5132,
       "n": 89,
       "affidabile": true
      },
@@ -1233,37 +1233,37 @@
        {
         "video": "ZOgLG8Xzihg",
         "titolo": "ASMR ITA | Ti leggo dell’Odissea di Ulisse 📖 Storia Sussurrata per Dormire",
-        "views": 38570,
+        "views": 38589,
         "volte": 7.5
        },
        {
         "video": "a9U6ZaeDoQ0",
         "titolo": "L’ILIADE in ASMR ITA 🌙 Achille, Ettore e la guerra di Troia | Storia per dormire",
-        "views": 32646,
+        "views": 32678,
         "volte": 6.4
        },
        {
         "video": "yid-pWQP-5k",
         "titolo": "ASMR ITA 🌙 Segui le Mie Istruzioni e Ti Addormenterai Prima della Fine",
-        "views": 21789,
+        "views": 21791,
         "volte": 4.2
        },
        {
         "video": "7OLnOyE-3CI",
         "titolo": "ASMR ITA ROLEPLAY per Dormire 💤 La Clinica del Sonno ti Cura dallo Stress e dall’Insonnia",
-        "views": 19624,
+        "views": 19634,
         "volte": 3.8
        },
        {
         "video": "r3gMlj_bw1U",
         "titolo": "ASMR ITA per Dormire Profondamente 😴 Sussurri e Trigger per Rilassarti",
-        "views": 19612,
+        "views": 19617,
         "volte": 3.8
        }
       ]
      },
-     "like_mille": 41.12952731737262,
-     "commenti_mille": 10.017809439002672,
+     "like_mille": 41.11270198404582,
+     "commenti_mille": 10.015579790785667,
      "titolo_car": 72,
      "maiuscole": 0.18867924528301888,
      "emoji": 0.794,
@@ -1277,27 +1277,27 @@
      "link": 0.969
     },
     "short": {
-     "video": 37,
-     "durata_mediana_s": 68,
+     "video": 38,
+     "durata_mediana_s": 67.0,
      "giorno": {
       "top": 1,
-      "quota": 0.27
+      "quota": 0.263
      },
      "ora": {
       "top": 21,
-      "quota": 0.324
+      "quota": 0.342
      },
      "giorni": [
       0,
       10,
-      9,
+      10,
       0,
       8,
       5,
       5
      ],
      "views": {
-      "mediana": 2975,
+      "mediana": 2976,
       "n": 35,
       "affidabile": true
      },
@@ -1305,19 +1305,19 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 35.32008830022075,
-     "commenti_mille": 7.509881422924901,
-     "titolo_car": 61,
-     "maiuscole": 0.09302325581395349,
-     "emoji": 0.703,
-     "hashtag_titolo": 0.811,
-     "hashtag_descr": 0.054,
-     "hashtag_descr_n": 0,
-     "tag_n": 0,
-     "tag_car": 0,
-     "senza_tag": 0.973,
+     "like_mille": 35.29782540182792,
+     "commenti_mille": 7.5069142631371,
+     "titolo_car": 62.0,
+     "maiuscole": 0.0919661733615222,
+     "emoji": 0.711,
+     "hashtag_titolo": 0.816,
+     "hashtag_descr": 0.053,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
+     "senza_tag": 0.974,
      "capitoli": 0.0,
-     "link": 0.027
+     "link": 0.026
     },
     "live": {
      "video": 0,
@@ -1388,8 +1388,8 @@
       0
      ],
      "views": {
-      "mediana": 255602.0,
-      "n": 82,
+      "mediana": 257800,
+      "n": 83,
       "affidabile": true
      },
      "fuori_scala": {
@@ -1398,37 +1398,37 @@
        {
         "video": "lAGZ9Dmx7F0",
         "titolo": "ASMR SIN ANUNCIOS PARA DORMIR 😴 MOUTH SOUNDS, MIEL, INAUDIBLE, TAPPING Y MÁS",
-        "views": 3758764,
+        "views": 3778319,
         "volte": 14.7
        },
        {
         "video": "Gv_CllgxZKI",
         "titolo": "ASMR EN ESPAÑOL para DORMIR 😴 MASAJE CRANEAL + MOUTH SOUNDS",
-        "views": 1646081,
+        "views": 1648636,
         "volte": 6.4
        },
        {
         "video": "pXIZl4x3u_0",
         "titolo": "ASMR PARA DORMIR EN MINUTOS 😴 TE LO QUITO, MIEL, GUANTES E INAUDIBLE",
-        "views": 1418942,
-        "volte": 5.6
+        "views": 1421910,
+        "volte": 5.5
        },
        {
         "video": "UWNUVL-7hII",
         "titolo": "ASMR para Dormir: MEGA COLABORACIÓN Roleplay SOLO HOMBRES",
-        "views": 1366583,
+        "views": 1369207,
         "volte": 5.3
        },
        {
         "video": "7ld5QcFeMHc",
         "titolo": "ASMR ESPAÑOL 😴 TE HAGO UN SPA CAPILAR para DORMIR 💆‍♂️ | MOUTH SOUNDS y MIMOS",
-        "views": 1028814,
+        "views": 1042920,
         "volte": 4.0
        }
       ]
      },
-     "like_mille": 26.987081169647553,
-     "commenti_mille": 1.1934091144628614,
+     "like_mille": 26.707733330041414,
+     "commenti_mille": 1.1880477909035887,
      "titolo_car": 72,
      "maiuscole": 0.6527777777777778,
      "emoji": 0.719,
@@ -1442,19 +1442,19 @@
      "link": 1.0
     },
     "short": {
-     "video": 138,
-     "durata_mediana_s": 75.0,
+     "video": 137,
+     "durata_mediana_s": 75,
      "giorno": {
       "top": 2,
-      "quota": 0.217
+      "quota": 0.219
      },
      "ora": {
       "top": 3,
-      "quota": 0.406
+      "quota": 0.409
      },
      "giorni": [
       25,
-      13,
+      12,
       30,
       26,
       4,
@@ -1462,8 +1462,8 @@
       23
      ],
      "views": {
-      "mediana": 1271618,
-      "n": 125,
+      "mediana": 1282164.5,
+      "n": 124,
       "affidabile": true
      },
      "fuori_scala": {
@@ -1472,48 +1472,48 @@
        {
         "video": "hIEK3NH1Mn4",
         "titolo": "TU ELIGES EL SONIDO Y YO LO HAGO! #asmr #asmrsounds #satisfying #thisorthat",
-        "views": 12678083,
-        "volte": 10.0
+        "views": 12754645,
+        "volte": 9.9
        },
        {
         "video": "cBpis4NYRz0",
         "titolo": "Tienes un barro! YO TE AYUDO #asmr #comedia #asmrsounds #relax #satisfying",
-        "views": 9286669,
+        "views": 9316133,
         "volte": 7.3
        },
        {
         "video": "U_9M-aNs6Zc",
         "titolo": "VIVIR DE YOUTUBE SÍ ES POSIBLE ❤️ Así cambió mi vida #VeComoTuPasionDaFrutos",
-        "views": 6449840,
-        "volte": 5.1
+        "views": 6451753,
+        "volte": 5.0
        },
        {
         "video": "qgGUFOJBJEQ",
         "titolo": "POV: TE DIBUJO #asmr #relax #asmrsounds #pov #comedia",
-        "views": 5472474,
+        "views": 5499145,
         "volte": 4.3
        },
        {
         "video": "euJqBlChUD4",
         "titolo": "11 CREADORES HACEN TU ASMR FAVORITO #asmr #asmrsounds #asmrhouse #asmrshorts #relax",
-        "views": 3974720,
+        "views": 3990571,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 29.09142744542318,
-     "commenti_mille": 0.6273968204281479,
-     "titolo_car": 73.0,
-     "maiuscole": 0.517948717948718,
-     "emoji": 0.138,
+     "like_mille": 29.054745203671196,
+     "commenti_mille": 0.629721671152272,
+     "titolo_car": 73,
+     "maiuscole": 0.5166666666666667,
+     "emoji": 0.131,
      "hashtag_titolo": 0.993,
      "hashtag_descr": 0.022,
-     "hashtag_descr_n": 0.0,
-     "tag_n": 0.0,
-     "tag_car": 0.0,
+     "hashtag_descr_n": 0,
+     "tag_n": 0,
+     "tag_car": 0,
      "senza_tag": 1.0,
      "capitoli": 0.0,
-     "link": 0.014
+     "link": 0.015
     },
     "live": {
      "video": 11,
@@ -1536,7 +1536,7 @@
       4
      ],
      "views": {
-      "mediana": 83181,
+      "mediana": 83230,
       "n": 11,
       "affidabile": true
      },
@@ -1546,19 +1546,19 @@
        {
         "video": "edJX07HaZwA",
         "titolo": "ASMR para DORMIR EN VIVO: una hora relajante",
-        "views": 262748,
+        "views": 262754,
         "volte": 3.2
        },
        {
         "video": "Ke7004MfYWI",
         "titolo": "ASMR ESPAÑOL EN VIVO",
-        "views": 254613,
+        "views": 254777,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 33.86864682369624,
-     "commenti_mille": 0.9128464786367583,
+     "like_mille": 33.87397137152014,
+     "commenti_mille": 0.9126027533320806,
      "titolo_car": 38,
      "maiuscole": 0.5909090909090909,
      "emoji": 0.0,
@@ -1606,7 +1606,7 @@
       4
      ],
      "views": {
-      "mediana": 157968.0,
+      "mediana": 158332.5,
       "n": 70,
       "affidabile": true
      },
@@ -1616,13 +1616,13 @@
        {
         "video": "yIwFf8r8pBA",
         "titolo": "ASMR para DORMIR con MI COLECCIÓN DE SQUISHYS ASMR en español ",
-        "views": 650457,
+        "views": 653992,
         "volte": 4.1
        }
       ]
      },
-     "like_mille": 23.241323713357126,
-     "commenti_mille": 1.1021072441769735,
+     "like_mille": 23.22948637023932,
+     "commenti_mille": 1.101221461254088,
      "titolo_car": 53.0,
      "maiuscole": 0.7113095238095238,
      "emoji": 0.461,
@@ -1656,7 +1656,7 @@
       20
      ],
      "views": {
-      "mediana": 381723.0,
+      "mediana": 381953.0,
       "n": 138,
       "affidabile": true
      },
@@ -1666,37 +1666,37 @@
        {
         "video": "pNWiZNQeWI8",
         "titolo": "Calificando SQUISHIES VIRALES #asmr #squishies",
-        "views": 4843325,
+        "views": 4848931,
         "volte": 12.7
        },
        {
         "video": "J-Z9mm_ptXw",
         "titolo": "¿No duermes PROFUNDA? Prueba ESTO 💤 #asmr",
-        "views": 2893733,
+        "views": 2894648,
         "volte": 7.6
        },
        {
         "video": "lMfjCt6tl2A",
         "titolo": "Piojito en el estadio 🏟️ #asmr #mundial2026",
-        "views": 1856982,
+        "views": 1867047,
         "volte": 4.9
        },
        {
         "video": "SU-n-fnhAPw",
         "titolo": "Quién debe pagar la cuenta? #asmr #asmrHouse #mundial2026",
-        "views": 1433238,
+        "views": 1433642,
         "volte": 3.8
        },
        {
         "video": "gJtzjRk6_UM",
         "titolo": "Perdiste tus cosquillas? #asmr #tingles #cosquillas",
-        "views": 1352266,
+        "views": 1353284,
         "volte": 3.5
        }
       ]
      },
-     "like_mille": 38.70154713045355,
-     "commenti_mille": 0.6161869653534244,
+     "like_mille": 38.69256578029419,
+     "commenti_mille": 0.6158340192839193,
      "titolo_car": 39.0,
      "maiuscole": 0.23205128205128206,
      "emoji": 0.273,
@@ -1730,7 +1730,7 @@
       0
      ],
      "views": {
-      "mediana": 21296,
+      "mediana": 21299,
       "n": 19,
       "affidabile": true
      },
@@ -1745,7 +1745,7 @@
        }
       ]
      },
-     "like_mille": 46.28372395064643,
+     "like_mille": 46.280991735537185,
      "commenti_mille": 0.9063248527222114,
      "titolo_car": 16,
      "maiuscole": 0.6,
@@ -1768,14 +1768,14 @@
    "gruppo": "principale",
    "lingua": "es",
    "totale_formati": {
-    "lungo": 780,
+    "lungo": 781,
     "short": 107,
     "live": 3
    },
    "formati": {
     "lungo": {
      "video": 127,
-     "durata_mediana_s": 1281,
+     "durata_mediana_s": 1282,
      "giorno": {
       "top": 2,
       "quota": 0.197
@@ -1786,15 +1786,15 @@
      },
      "giorni": [
       23,
-      21,
+      20,
       25,
-      16,
+      17,
       22,
       15,
       5
      ],
      "views": {
-      "mediana": 225697.5,
+      "mediana": 225878.0,
       "n": 116,
       "affidabile": true
      },
@@ -1804,34 +1804,34 @@
        {
         "video": "FbLDdAJpcXY",
         "titolo": "ASMR / TE HAGO MASAJE INTENSO EN TODO TU CUERPO POR 2 HORAS - REALISTA",
-        "views": 1043229,
+        "views": 1045405,
         "volte": 4.6
        },
        {
         "video": "N9Yw0r3yK34",
         "titolo": "ASMR ESPAÑOL / ASMR PARA DORMIR en 4 MINUTOS + DUERME COMO BEBE (100% relajante)",
-        "views": 1009584,
+        "views": 1010996,
         "volte": 4.5
        },
        {
         "video": "MyW5hcIUUEI",
         "titolo": "2 HORAS DE ASMR EN MIS PIERNAS ❤️/ TE HAGO DORMIR EN MI REGAZO con MI ATENCIÓN PERSONAL",
-        "views": 997193,
+        "views": 1000199,
         "volte": 4.4
        },
        {
         "video": "_YkcJ9XCGCA",
         "titolo": "ASMR / 2 HORAS DE SPIT PAINTING intenso Y MOUTH SOUNDS + BABITA EXTREMA (DUERME EN MINUTOS)",
-        "views": 888218,
+        "views": 889053,
         "volte": 3.9
        }
       ]
      },
-     "like_mille": 28.32806858778153,
-     "commenti_mille": 1.37812304980545,
+     "like_mille": 28.3147679623857,
+     "commenti_mille": 1.3782677581009755,
      "titolo_car": 84,
      "maiuscole": 0.8714285714285714,
-     "emoji": 0.173,
+     "emoji": 0.165,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 0.008,
      "hashtag_descr_n": 0,
@@ -1862,8 +1862,8 @@
       0
      ],
      "views": {
-      "mediana": 404679.0,
-      "n": 18,
+      "mediana": 386662,
+      "n": 21,
       "affidabile": true
      },
      "fuori_scala": {
@@ -1872,13 +1872,13 @@
        {
         "video": "Pq-YWtdIt8E",
         "titolo": "ASMR - LIMPIO TUS 👂 OREJAS // sígueme en TikTok para más contenido #asmr #relax #visualtingle",
-        "views": 1617176,
-        "volte": 4.0
+        "views": 1635573,
+        "volte": 4.2
        }
       ]
      },
-     "like_mille": 34.44441811553534,
-     "commenti_mille": 0.8501070944591388,
+     "like_mille": 35.151298891973966,
+     "commenti_mille": 0.8193674085733931,
      "titolo_car": 93.0,
      "maiuscole": 0.04286589099816289,
      "emoji": 0.75,
@@ -1940,19 +1940,19 @@
    },
    "formati": {
     "lungo": {
-     "video": 116,
-     "durata_mediana_s": 1497.5,
+     "video": 115,
+     "durata_mediana_s": 1510,
      "giorno": {
       "top": 5,
-      "quota": 0.397
+      "quota": 0.4
      },
      "ora": {
       "top": 1,
-      "quota": 0.414
+      "quota": 0.417
      },
      "giorni": [
       3,
-      19,
+      18,
       26,
       18,
       2,
@@ -1960,58 +1960,58 @@
       2
      ],
      "views": {
-      "mediana": 60427.5,
-      "n": 108,
+      "mediana": 60427,
+      "n": 107,
       "affidabile": true
      },
      "fuori_scala": {
-      "n": 16,
+      "n": 15,
       "top": [
        {
         "video": "28X40kDOuKw",
         "titolo": "ASMR REALISTA 🌙 TU ROOMIE te HACE DE TODO para DORMIR 💗 I Skincare, Cabello, Masaje",
-        "views": 733421,
-        "volte": 12.1
+        "views": 735680,
+        "volte": 12.2
        },
        {
         "video": "2X8yRr2bKxs",
         "titolo": "ASMR 😱 +1 HORA de videos COMIÉNDOME tu CABELLO para DORMIR 😍 I Ges ASMR",
-        "views": 602543,
+        "views": 603570,
         "volte": 10.0
        },
        {
         "video": "IPeDKhSnG50",
         "titolo": "La chica que se sienta 📚 DETRÁS de ti 😴 TE RASCA la ESPALDA en clase I Ges ASMR",
-        "views": 589567,
+        "views": 591275,
         "volte": 9.8
        },
        {
         "video": "yGP5p_9Ydyk",
         "titolo": "Tu amiga con BRACKETS 🦷😱 se COME tu CABELLO 📚 en clases I Ges ASMR",
-        "views": 389756,
-        "volte": 6.4
+        "views": 390372,
+        "volte": 6.5
        },
        {
         "video": "NhH9HZMOFSk",
         "titolo": "ASMR 4K | Eres la NUEVA del salón… Y TE RASCO la espalda 📚💤 (43 Min)",
-        "views": 335806,
+        "views": 337520,
         "volte": 5.6
        }
       ]
      },
-     "like_mille": 32.81331812095223,
-     "commenti_mille": 3.2415262092038795,
-     "titolo_car": 73.0,
-     "maiuscole": 0.3832167832167832,
+     "like_mille": 33.522145635705996,
+     "commenti_mille": 3.2555809959931308,
+     "titolo_car": 73,
+     "maiuscole": 0.38181818181818183,
      "emoji": 0.983,
      "hashtag_titolo": 0.026,
-     "hashtag_descr": 0.914,
-     "hashtag_descr_n": 1.0,
-     "tag_n": 18.0,
-     "tag_car": 278.0,
+     "hashtag_descr": 0.913,
+     "hashtag_descr_n": 1,
+     "tag_n": 18,
+     "tag_car": 282,
      "senza_tag": 0.017,
      "capitoli": 0.009,
-     "link": 0.94
+     "link": 0.939
     },
     "short": {
      "video": 237,
@@ -2034,8 +2034,8 @@
       24
      ],
      "views": {
-      "mediana": 143709,
-      "n": 227,
+      "mediana": 143535.0,
+      "n": 228,
       "affidabile": true
      },
      "fuori_scala": {
@@ -2044,37 +2044,37 @@
        {
         "video": "Z6aaGieC66k",
         "titolo": "Se me rompió un bracket 😳🤦🏻‍♀️",
-        "views": 2523433,
+        "views": 2531546,
         "volte": 17.6
        },
        {
         "video": "C6OcBB2KtJI",
         "titolo": "Confesiones de ASMRtists 😱 #ASMRHouse #asmrenespañol",
-        "views": 2398247,
+        "views": 2398944,
         "volte": 16.7
        },
        {
         "video": "bY4fulXmH2Y",
         "titolo": "Me reuní con tus ASMRTist favoritos! 🥹🫶🏻  #asmrenespañol",
-        "views": 1399759,
-        "volte": 9.7
+        "views": 1407799,
+        "volte": 9.8
        },
        {
         "video": "1xmE5D_ghXo",
         "titolo": "Piojitos 😱 para Ale ASMR 🤩🤤 @AleASMR",
-        "views": 1272147,
+        "views": 1274583,
         "volte": 8.9
        },
        {
         "video": "8Sz33_bHk58",
         "titolo": "Me como tu pelo en el avión ✈️ 😱",
-        "views": 774192,
-        "volte": 5.4
+        "views": 803219,
+        "volte": 5.6
        }
       ]
      },
-     "like_mille": 29.142568870151162,
-     "commenti_mille": 0.7936829786864257,
+     "like_mille": 29.14490589743462,
+     "commenti_mille": 0.7992437403073374,
      "titolo_car": 33,
      "maiuscole": 0.08333333333333333,
      "emoji": 0.941,
@@ -2108,13 +2108,13 @@
       0
      ],
      "views": {
-      "mediana": 19074,
+      "mediana": 19130,
       "n": 3,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 26.370976197965817,
-     "commenti_mille": 2.201950298836112,
+     "like_mille": 26.24150548876111,
+     "commenti_mille": 2.195504443282802,
      "titolo_car": 36,
      "maiuscole": 0.125,
      "emoji": 1.0,
@@ -2162,7 +2162,7 @@
       5
      ],
      "views": {
-      "mediana": 55818,
+      "mediana": 55829,
       "n": 73,
       "affidabile": true
      },
@@ -2172,13 +2172,13 @@
        {
         "video": "74DZ5wvrc7k",
         "titolo": "Asmr 2 HORAS de🐜 TE SACO LOS PIOJOS mientras TE DUERMES😴 Vivalen ASMR",
-        "views": 185871,
+        "views": 186278,
         "volte": 3.3
        }
       ]
      },
-     "like_mille": 30.33870675602246,
-     "commenti_mille": 0.9271145343032378,
+     "like_mille": 30.321046373365043,
+     "commenti_mille": 0.9267840593141798,
      "titolo_car": 72,
      "maiuscole": 0.47540983606557374,
      "emoji": 0.962,
@@ -2192,19 +2192,19 @@
      "link": 1.0
     },
     "short": {
-     "video": 119,
-     "durata_mediana_s": 125,
+     "video": 118,
+     "durata_mediana_s": 125.5,
      "giorno": {
       "top": 2,
-      "quota": 0.202
+      "quota": 0.203
      },
      "ora": {
       "top": 4,
-      "quota": 0.353
+      "quota": 0.356
      },
      "giorni": [
       12,
-      23,
+      22,
       24,
       19,
       19,
@@ -2212,8 +2212,8 @@
       8
      ],
      "views": {
-      "mediana": 85892.5,
-      "n": 114,
+      "mediana": 85001,
+      "n": 113,
       "affidabile": true
      },
      "fuori_scala": {
@@ -2222,39 +2222,39 @@
        {
         "video": "dRW2ihv3jc4",
         "titolo": "Asmr 💙 elige un color y sobrevive #asmr",
-        "views": 950603,
-        "volte": 11.1
+        "views": 958926,
+        "volte": 11.3
        },
        {
         "video": "PNaEBYmoupk",
         "titolo": "Asmr solo puedes Decir 3 veces NO #asmr #mouthwhisper #dinámica #asmrsounds",
-        "views": 879385,
-        "volte": 10.2
+        "views": 879552,
+        "volte": 10.3
        },
        {
         "video": "Q_Vc90TSGvA",
         "titolo": "Asmr la morra de los plumones #asmr #relax #mouthwhisper #asmrshorts #roleplay #asmrroleplay",
-        "views": 293030,
+        "views": 293153,
         "volte": 3.4
        },
        {
         "video": "olt-q2MFsoo",
         "titolo": "asmr solo puedes decir 3 veces si #asmr #mouthwhisper #dinamica",
-        "views": 293022,
+        "views": 293114,
         "volte": 3.4
        }
       ]
      },
-     "like_mille": 57.580641853048895,
-     "commenti_mille": 1.049494689920425,
-     "titolo_car": 72,
-     "maiuscole": 0.14705882352941177,
-     "emoji": 0.538,
-     "hashtag_titolo": 0.723,
-     "hashtag_descr": 0.227,
-     "hashtag_descr_n": 0,
-     "tag_n": 0,
-     "tag_car": 0,
+     "like_mille": 57.561419213663555,
+     "commenti_mille": 1.0483202496464965,
+     "titolo_car": 72.0,
+     "maiuscole": 0.1462566844919786,
+     "emoji": 0.534,
+     "hashtag_titolo": 0.72,
+     "hashtag_descr": 0.229,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
      "senza_tag": 0.983,
      "capitoli": 0.0,
      "link": 0.017
@@ -2302,33 +2302,33 @@
    "gruppo": "principale",
    "lingua": "es",
    "totale_formati": {
-    "lungo": 707,
+    "lungo": 708,
     "short": 931,
     "live": 22
    },
    "formati": {
     "lungo": {
-     "video": 69,
-     "durata_mediana_s": 2235,
+     "video": 70,
+     "durata_mediana_s": 2213.0,
      "giorno": {
       "top": 0,
-      "quota": 0.754
+      "quota": 0.743
      },
      "ora": {
       "top": 4,
-      "quota": 0.507
+      "quota": 0.5
      },
      "giorni": [
       52,
       0,
       1,
-      14,
+      15,
       0,
       2,
       0
      ],
      "views": {
-      "mediana": 193688,
+      "mediana": 193876,
       "n": 63,
       "affidabile": true
      },
@@ -2338,39 +2338,39 @@
        {
         "video": "p2BtxXA-85I",
         "titolo": "⭐ASMR Examen de NERVIOS CRANEALES con los OJOS CERRADOS🧠 Roleplay medico para dormir",
-        "views": 671109,
+        "views": 672745,
         "volte": 3.5
        }
       ]
      },
-     "like_mille": 30.182561645533024,
-     "commenti_mille": 1.6482939051843821,
-     "titolo_car": 84,
+     "like_mille": 30.15845179393014,
+     "commenti_mille": 1.646336073543711,
+     "titolo_car": 83.0,
      "maiuscole": 0.15151515151515152,
      "emoji": 1.0,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 5,
-     "tag_n": 24,
-     "tag_car": 398,
+     "hashtag_descr_n": 5.0,
+     "tag_n": 24.0,
+     "tag_car": 397.5,
      "senza_tag": 0.0,
-     "capitoli": 0.797,
+     "capitoli": 0.786,
      "link": 1.0
     },
     "short": {
-     "video": 271,
-     "durata_mediana_s": 47,
+     "video": 270,
+     "durata_mediana_s": 47.0,
      "giorno": {
       "top": 1,
-      "quota": 0.196
+      "quota": 0.193
      },
      "ora": {
       "top": 4,
-      "quota": 0.424
+      "quota": 0.426
      },
      "giorni": [
       8,
-      53,
+      52,
       50,
       39,
       45,
@@ -2378,7 +2378,7 @@
       29
      ],
      "views": {
-      "mediana": 91544,
+      "mediana": 93173,
       "n": 257,
       "affidabile": true
      },
@@ -2388,45 +2388,45 @@
        {
         "video": "FN05CsU90BM",
         "titolo": "⭐ASMR | Para los días que no te sientes suficiente 🤍",
-        "views": 1136578,
-        "volte": 12.4
+        "views": 1144150,
+        "volte": 12.3
        },
        {
         "video": "gP3Toy-0DmU",
         "titolo": "⭐¿Me dejas escribir tu NOMBRE? 🖤📓ASMR Misa Amane",
-        "views": 1039983,
-        "volte": 11.4
+        "views": 1042958,
+        "volte": 11.2
        },
        {
         "video": "wNZKpJ2-ZXU",
         "titolo": "⭐ASMR Tienes TDAH?",
-        "views": 626359,
-        "volte": 6.8
+        "views": 626416,
+        "volte": 6.7
        },
        {
         "video": "Rf6ie0tuzZU",
         "titolo": "⭐ASMR Mao Mao te Cura en 5 Segundos 🌿",
-        "views": 584237,
-        "volte": 6.4
+        "views": 585317,
+        "volte": 6.3
        },
        {
         "video": "wfBxolLmJVw",
         "titolo": "⭐La realidad de grabar ASMR parte 1084267",
-        "views": 582755,
-        "volte": 6.4
+        "views": 583076,
+        "volte": 6.3
        }
       ]
      },
-     "like_mille": 47.820991271628166,
-     "commenti_mille": 1.051403788339275,
-     "titolo_car": 53,
-     "maiuscole": 0.0732142857142857,
+     "like_mille": 47.762666741135845,
+     "commenti_mille": 1.0547937600621773,
+     "titolo_car": 53.0,
+     "maiuscole": 0.075,
      "emoji": 1.0,
      "hashtag_titolo": 0.007,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 5,
-     "tag_n": 23,
-     "tag_car": 285,
+     "hashtag_descr_n": 5.0,
+     "tag_n": 23.0,
+     "tag_car": 285.0,
      "senza_tag": 0.0,
      "capitoli": 0.0,
      "link": 1.0
@@ -2452,13 +2452,13 @@
       1
      ],
      "views": {
-      "mediana": 48605,
+      "mediana": 48651,
       "n": 1,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 69.33443061413435,
-     "commenti_mille": 3.477008538216233,
+     "like_mille": 69.28942878871966,
+     "commenti_mille": 3.4737209923742576,
      "titolo_car": 32,
      "maiuscole": 1.0,
      "emoji": 1.0,
@@ -2506,7 +2506,7 @@
       2
      ],
      "views": {
-      "mediana": 112013.0,
+      "mediana": 112109.0,
       "n": 78,
       "affidabile": true
      },
@@ -2516,37 +2516,37 @@
        {
         "video": "5GPSeoWguo0",
         "titolo": "ASMR TEST de ALERGIAS realista 🦠😷 roleplay ",
-        "views": 439771,
+        "views": 440536,
         "volte": 3.9
        },
        {
         "video": "WLUzyjPVFCo",
         "titolo": "ASMR la chica de atras de ti juega con tu cabello en clase ￼🤫🏫❤️",
-        "views": 401663,
+        "views": 402041,
         "volte": 3.6
        },
        {
         "video": "ZQBE1WbtgN4",
         "titolo": "ASMR maquillista profesional de maquilla para tu evento 💄🙌🏻⭐️ ￼",
-        "views": 389787,
+        "views": 390670,
         "volte": 3.5
        },
        {
         "video": "LizRyjuTWJI",
         "titolo": "ASMR tu compañera de oficina se obsesiona contigo 😱💼🤫",
-        "views": 381663,
+        "views": 384007,
         "volte": 3.4
        },
        {
         "video": "N9v5vNMXvsA",
         "titolo": "ASMR peluquería 💇‍♂️ corto tu cabello y barba 💈✂️ roleplay  ",
-        "views": 353055,
+        "views": 354182,
         "volte": 3.2
        }
       ]
      },
-     "like_mille": 28.925225794425295,
-     "commenti_mille": 0.9672157288818247,
+     "like_mille": 28.88542777178528,
+     "commenti_mille": 0.9668902803578155,
      "titolo_car": 57.0,
      "maiuscole": 0.0,
      "emoji": 1.0,
@@ -2580,8 +2580,8 @@
       4
      ],
      "views": {
-      "mediana": 265830,
-      "n": 63,
+      "mediana": 265132.0,
+      "n": 64,
       "affidabile": true
      },
      "fuori_scala": {
@@ -2590,13 +2590,13 @@
        {
         "video": "WB06usxQEkw",
         "titolo": "Maquillaje que no es maquillaje 😳 #asmr #roleplay #pov #makeup #trend",
-        "views": 1073315,
-        "volte": 4.0
+        "views": 1082393,
+        "volte": 4.1
        }
       ]
      },
-     "like_mille": 47.42504608208253,
-     "commenti_mille": 0.9431653649285233,
+     "like_mille": 47.42504533562378,
+     "commenti_mille": 0.9539853899942201,
      "titolo_car": 64,
      "maiuscole": 0.022727272727272728,
      "emoji": 0.884,
@@ -2630,13 +2630,13 @@
       0
      ],
      "views": {
-      "mediana": 15151,
+      "mediana": 15167,
       "n": 1,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 83.88885222097552,
-     "commenti_mille": 6.204210943172068,
+     "like_mille": 83.80035603613108,
+     "commenti_mille": 6.197665985362959,
      "titolo_car": 9,
      "maiuscole": 0.0,
      "emoji": 1.0,
@@ -2658,33 +2658,33 @@
    "gruppo": "principale",
    "lingua": "es",
    "totale_formati": {
-    "lungo": 102,
+    "lungo": 103,
     "short": 209,
     "live": 0
    },
    "formati": {
     "lungo": {
-     "video": 35,
-     "durata_mediana_s": 1694,
+     "video": 36,
+     "durata_mediana_s": 1686.5,
      "giorno": {
       "top": 2,
-      "quota": 0.257
+      "quota": 0.278
      },
      "ora": {
       "top": 22,
-      "quota": 0.2
+      "quota": 0.222
      },
      "giorni": [
       3,
       2,
-      9,
+      10,
       2,
       5,
       7,
       7
      ],
      "views": {
-      "mediana": 140174,
+      "mediana": 140246,
       "n": 29,
       "affidabile": true
      },
@@ -2694,41 +2694,41 @@
        {
         "video": "tU-hZLL61gI",
         "titolo": "ASMR Examen de Nervios Craneales | Tacto, Olfato, Vista, Gusto y Oído  (2 horas)",
-        "views": 835788,
+        "views": 841813,
         "volte": 6.0
        },
        {
         "video": "xT3pms18gGw",
         "titolo": "ASMR Examen y Limpieza de Oídos 🧼 👂 (De lado a lado)",
-        "views": 695262,
+        "views": 696121,
         "volte": 5.0
        },
        {
         "video": "tifx5XqvjXE",
         "titolo": "ASMR Examen de Ojos 👁️🔦 | Sigue la luz, escaneo, ojos abiertos y cerrados ✨",
-        "views": 547661,
+        "views": 549382,
         "volte": 3.9
        },
        {
         "video": "8zZQEzOkO7E",
         "titolo": "ASMR Examen Médico de Simetría Perfecta 🩺 (Binaural)",
-        "views": 490060,
+        "views": 491719,
         "volte": 3.5
        }
       ]
      },
-     "like_mille": 27.080628361893076,
-     "commenti_mille": 0.747473539436704,
-     "titolo_car": 57,
-     "maiuscole": 0.10416666666666667,
-     "emoji": 0.829,
+     "like_mille": 27.066725610712606,
+     "commenti_mille": 0.7463206392485049,
+     "titolo_car": 57.0,
+     "maiuscole": 0.11208333333333334,
+     "emoji": 0.833,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 6,
-     "tag_n": 0,
-     "tag_car": 0,
-     "senza_tag": 0.971,
-     "capitoli": 0.743,
+     "hashtag_descr_n": 5.5,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
+     "senza_tag": 0.972,
+     "capitoli": 0.75,
      "link": 1.0
     },
     "short": {
@@ -2752,7 +2752,7 @@
       8
      ],
      "views": {
-      "mediana": 129261.5,
+      "mediana": 129533.0,
       "n": 98,
       "affidabile": true
      },
@@ -2762,37 +2762,37 @@
        {
         "video": "p-fR2n4GJyk",
         "titolo": "Examen de oídos 🎧 #asmr parte 1 👂🏻✨#nervioscraneales #satisfactorio #examendeoidos",
-        "views": 640957,
+        "views": 642238,
         "volte": 5.0
        },
        {
         "video": "5XIDi2CekYY",
         "titolo": "Examino tus ojos 👁️✨ #asmr #examenmedico #examendelavista",
-        "views": 538861,
+        "views": 539997,
         "volte": 4.2
        },
        {
         "video": "jo8ijjmtozk",
         "titolo": "ASMR Sigue mis instrucciones pero todo es azul 💙 #asmr #relajante #asmrespañol #satisfactorio",
-        "views": 492936,
+        "views": 493328,
         "volte": 3.8
        },
        {
         "video": "0SM9-zVKgQs",
         "titolo": "ASMR Te mido de diferentes maneras 📏 #asmr #midiendote  #relajante #satisfactorio",
-        "views": 435317,
+        "views": 435794,
         "volte": 3.4
        },
        {
         "video": "y-G0HwpyxAk",
         "titolo": "Examino tu sentido del Gusto 👅 #asmr #asmrmedico #dormir #tingles #satisfactorio",
-        "views": 399020,
+        "views": 399863,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 45.54671445357272,
-     "commenti_mille": 0.4652538051724273,
+     "like_mille": 45.52656822640701,
+     "commenti_mille": 0.46461585102747194,
      "titolo_car": 87.0,
      "maiuscole": 0.0238230289279637,
      "emoji": 0.87,
@@ -2854,19 +2854,19 @@
    },
    "formati": {
     "lungo": {
-     "video": 131,
-     "durata_mediana_s": 1166,
+     "video": 130,
+     "durata_mediana_s": 1166.0,
      "giorno": {
       "top": 0,
-      "quota": 0.191
+      "quota": 0.192
      },
      "ora": {
       "top": 3,
-      "quota": 0.527
+      "quota": 0.523
      },
      "giorni": [
       25,
-      19,
+      18,
       17,
       25,
       19,
@@ -2874,8 +2874,8 @@
       5
      ],
      "views": {
-      "mediana": 45206.5,
-      "n": 122,
+      "mediana": 45254,
+      "n": 121,
       "affidabile": true
      },
      "fuori_scala": {
@@ -2884,63 +2884,63 @@
        {
         "video": "47Eg--12L4U",
         "titolo": "LE HAGO MIMOS, MASAJES Y PIOJITOS A ALE ASMR (ASMR REALISTA PARA DORMIR) ",
-        "views": 275944,
+        "views": 276490,
         "volte": 6.1
        },
        {
         "video": "YUTROcAq47I",
         "titolo": "ASMR SESIÓN DE MASAJES REALISTAS PARA DORMIR / PIOJITOS y TOCÓ SU CARITA ",
-        "views": 250073,
-        "volte": 5.5
+        "views": 251343,
+        "volte": 5.6
        },
        {
         "video": "_0VF7CaD6WQ",
         "titolo": "ASMR PARA DORMIR EN 3 MINUTOS con SQUISHYS VIRALES SATISFACTORIOS ",
-        "views": 183013,
-        "volte": 4.0
+        "views": 183790,
+        "volte": 4.1
        },
        {
         "video": "5Ajik4gHDrY",
         "titolo": "ASMR DUERME MIENTRAS TE MAQUILLO CON MADERA y GLITTER / SUSURROS CERCA DE TI",
-        "views": 181689,
-        "volte": 4.0
+        "views": 183398,
+        "volte": 4.1
        },
        {
         "video": "7nAQT5QScGw",
         "titolo": "ASMR EN ESPAÑOL / 2 HORAS DE MASAJES REALISTAS / SPA RELAJANTE + MIMOS",
-        "views": 160890,
+        "views": 161330,
         "volte": 3.6
        }
       ]
      },
-     "like_mille": 38.393165192647956,
-     "commenti_mille": 1.8236562317843537,
-     "titolo_car": 72,
+     "like_mille": 38.29137259032972,
+     "commenti_mille": 1.78894641579324,
+     "titolo_car": 71.5,
      "maiuscole": 1.0,
      "emoji": 0.008,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 3,
-     "tag_n": 14,
-     "tag_car": 176,
-     "senza_tag": 0.13,
+     "hashtag_descr_n": 3.0,
+     "tag_n": 14.0,
+     "tag_car": 176.0,
+     "senza_tag": 0.131,
      "capitoli": 0.0,
      "link": 1.0
     },
     "short": {
-     "video": 152,
-     "durata_mediana_s": 106.5,
+     "video": 151,
+     "durata_mediana_s": 106,
      "giorno": {
-      "top": 1,
-      "quota": 0.197
+      "top": 4,
+      "quota": 0.199
      },
      "ora": {
       "top": 1,
-      "quota": 0.138
+      "quota": 0.139
      },
      "giorni": [
       16,
-      30,
+      29,
       25,
       21,
       30,
@@ -2948,8 +2948,8 @@
       19
      ],
      "views": {
-      "mediana": 73285.0,
-      "n": 136,
+      "mediana": 73224,
+      "n": 135,
       "affidabile": true
      },
      "fuori_scala": {
@@ -2958,45 +2958,45 @@
        {
         "video": "Oqb0A9VpNuE",
         "titolo": "corte de cabello a mi gato #asmr",
-        "views": 3037415,
-        "volte": 41.4
+        "views": 3061318,
+        "volte": 41.8
        },
        {
         "video": "zQv6EbxE1G8",
         "titolo": "Asmr maquillo a mi gatito #asmr",
-        "views": 2029736,
-        "volte": 27.7
-       },
-       {
-        "video": "cKSWJji3Go0",
-        "titolo": "Mi sobrina me retoca el maquillaje #asmr",
-        "views": 726444,
-        "volte": 9.9
+        "views": 2050220,
+        "volte": 28.0
        },
        {
         "video": "p8rV8cm-YcU",
         "titolo": "Le hago asmr a mi gato #asmr",
-        "views": 719457,
-        "volte": 9.8
+        "views": 746143,
+        "volte": 10.2
        },
        {
         "video": "PYUyjUIRyT8",
         "titolo": "Si eliges lo mismo pierdes!! #asmr",
-        "views": 718389,
-        "volte": 9.8
+        "views": 732035,
+        "volte": 10.0
+       },
+       {
+        "video": "cKSWJji3Go0",
+        "titolo": "Mi sobrina me retoca el maquillaje #asmr",
+        "views": 731579,
+        "volte": 10.0
        }
       ]
      },
-     "like_mille": 51.319696552299845,
-     "commenti_mille": 1.1050574305918022,
-     "titolo_car": 34.0,
+     "like_mille": 51.264301760618565,
+     "commenti_mille": 1.0961234856726845,
+     "titolo_car": 34,
      "maiuscole": 0.041666666666666664,
      "emoji": 0.0,
      "hashtag_titolo": 1.0,
-     "hashtag_descr": 0.039,
-     "hashtag_descr_n": 0.0,
-     "tag_n": 0.0,
-     "tag_car": 0.0,
+     "hashtag_descr": 0.04,
+     "hashtag_descr_n": 0,
+     "tag_n": 0,
+     "tag_car": 0,
      "senza_tag": 0.993,
      "capitoli": 0.0,
      "link": 0.0
@@ -3070,7 +3070,7 @@
       4
      ],
      "views": {
-      "mediana": 22635,
+      "mediana": 22646,
       "n": 59,
       "affidabile": true
      },
@@ -3080,13 +3080,13 @@
        {
         "video": "hHzGnKpK_AM",
         "titolo": "2 HORAS DE ASMR PARA DORMIR PROFUNDO AHORA MISMO / (Atención personal extrema)  ",
-        "views": 100850,
+        "views": 102086,
         "volte": 4.5
        }
       ]
      },
-     "like_mille": 39.193157155623645,
-     "commenti_mille": 1.2910693615884605,
+     "like_mille": 39.168817923957036,
+     "commenti_mille": 1.290035587188612,
      "titolo_car": 69,
      "maiuscole": 1.0,
      "emoji": 0.0,
@@ -3120,13 +3120,13 @@
       0
      ],
      "views": {
-      "mediana": 16924,
+      "mediana": 16949,
       "n": 1,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 70.72796029307491,
-     "commenti_mille": 1.6544552115339162,
+     "like_mille": 70.56463508171574,
+     "commenti_mille": 1.6520148681338132,
      "titolo_car": 48,
      "maiuscole": 0.0,
      "emoji": 0.0,
@@ -3208,7 +3208,7 @@
       2
      ],
      "views": {
-      "mediana": 129438,
+      "mediana": 129588,
       "n": 33,
       "affidabile": true
      },
@@ -3218,37 +3218,37 @@
        {
         "video": "j_FQMl3isoU",
         "titolo": "⋆˚𝜗𝜚 CHICA GOTICA TE HABLA AL OÍDO COSAS DE AMOR⋆˚𝜗𝜚 ASMR suavecito",
-        "views": 932378,
+        "views": 933961,
         "volte": 7.2
        },
        {
         "video": "Wl2ymZOq_dY",
         "titolo": "࿔°𖤐 ¿PUEDE ESTA CHICA GOTICA DARTE AMOR EN TU CAMA? 𖤐°࿔  ASMR susurrado",
-        "views": 704534,
-        "volte": 5.4
+        "views": 706421,
+        "volte": 5.5
        },
        {
         "video": "XwwnYIDC34s",
         "titolo": "࿔˚⋅¿TRISTE? ¡CHICA TE QUIERE SUSURRAR COSAS DE AMOR! ASMR 𝝑𝝔˚.",
-        "views": 638317,
+        "views": 639384,
         "volte": 4.9
        },
        {
         "video": "U8A3ywBpDOI",
         "titolo": "❤️  SUSURROS AMOROSOS para dormir ASMR  (super suave y cerca)︵‧ ˚₊",
-        "views": 431135,
+        "views": 431864,
         "volte": 3.3
        },
        {
         "video": "FUlWhIrleuc",
         "titolo": "⋆˚𝜗𝜚 SPIDERGIRL TE HABLA AL OÍDO COSAS DE AMOR⋆˚𝜗𝜚 ASMR suavecito",
-        "views": 395673,
+        "views": 395801,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 33.37664446970928,
-     "commenti_mille": 2.821961845330308,
+     "like_mille": 33.33107971063484,
+     "commenti_mille": 2.817821997893896,
      "titolo_car": 58.5,
      "maiuscole": 0.8693181818181819,
      "emoji": 0.471,
@@ -3364,7 +3364,7 @@
       1
      ],
      "views": {
-      "mediana": 150044,
+      "mediana": 150591,
       "n": 15,
       "affidabile": true
      },
@@ -3374,13 +3374,13 @@
        {
         "video": "nMc30HIcLQQ",
         "titolo": "¿Podrás mantener los ojos abiertos con esta mímica? 👀",
-        "views": 742873,
+        "views": 748321,
         "volte": 5.0
        }
       ]
      },
-     "like_mille": 44.70022126842793,
-     "commenti_mille": 1.699501479565994,
+     "like_mille": 44.584337709424865,
+     "commenti_mille": 1.7066092927200165,
      "titolo_car": 52.0,
      "maiuscole": 0.03612903225806452,
      "emoji": 1.0,
@@ -3414,13 +3414,13 @@
       1
      ],
      "views": {
-      "mediana": 60133.5,
+      "mediana": 60741.5,
       "n": 4,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 65.53085179062066,
-     "commenti_mille": 1.2829900792670315,
+     "like_mille": 65.21977385176783,
+     "commenti_mille": 1.2692840987011018,
      "titolo_car": 32,
      "maiuscole": 0.0,
      "emoji": 1.0,
@@ -3502,7 +3502,7 @@
       5
      ],
      "views": {
-      "mediana": 26704.5,
+      "mediana": 26741.5,
       "n": 94,
       "affidabile": true
      },
@@ -3512,37 +3512,37 @@
        {
         "video": "z9Gy9S7VNTg",
         "titolo": "ASMR Mouth Sounds e Inaudible para DORMIR 💤",
-        "views": 559264,
+        "views": 559779,
         "volte": 20.9
        },
        {
         "video": "H0P-jhOGv8w",
         "titolo": "ASMR Contacto visual intenso para dormir 💤",
-        "views": 295279,
+        "views": 295593,
         "volte": 11.1
        },
        {
         "video": "6OpW4T9YTAY",
         "titolo": "ASMR Contacto Visual conmigo 💛",
-        "views": 283223,
+        "views": 283427,
         "volte": 10.6
        },
        {
         "video": "TRpFmJ_Ayjw",
         "titolo": "ASMR para HOMBRES: Relájate después de un día difícil (Atención personal)",
-        "views": 243192,
+        "views": 243800,
         "volte": 9.1
        },
        {
         "video": "9egLioeQOcg",
         "titolo": "ASMR solo para Hombres❤️ El Secreto para Dormir Mejor",
-        "views": 213639,
+        "views": 214017,
         "volte": 8.0
        }
       ]
      },
-     "like_mille": 26.638557073125725,
-     "commenti_mille": 1.6319966453410526,
+     "like_mille": 26.640918026673567,
+     "commenti_mille": 1.6262380030765857,
      "titolo_car": 57.0,
      "maiuscole": 0.08,
      "emoji": 0.781,
@@ -3586,25 +3586,25 @@
        {
         "video": "1s_aZciimns",
         "titolo": "ASMR challenge: Intenta no parpadear 🤫✨ #asmr #relax #shorts",
-        "views": 17988,
+        "views": 18021,
         "volte": 4.1
        },
        {
         "video": "X1c042KpWFI",
         "titolo": "Pov eres mi ultima papita",
-        "views": 15937,
+        "views": 15941,
         "volte": 3.7
        },
        {
         "video": "qwpTtly7yZQ",
         "titolo": "¡Casi Completo! 😱 Llenando el Álbum Virtual Panini Mundial 2026",
-        "views": 15661,
+        "views": 15666,
         "volte": 3.6
        }
       ]
      },
-     "like_mille": 49.43100995732574,
-     "commenti_mille": 1.762129511287427,
+     "like_mille": 49.41343761109136,
+     "commenti_mille": 1.76083103639589,
      "titolo_car": 48.5,
      "maiuscole": 0.07596153846153847,
      "emoji": 0.7,
@@ -3686,7 +3686,7 @@
       0
      ],
      "views": {
-      "mediana": 272725.0,
+      "mediana": 272851.0,
       "n": 48,
       "affidabile": true
      },
@@ -3696,13 +3696,13 @@
        {
         "video": "FEcQSb6jwX0",
         "titolo": "🍂 ASMR SPA OTOÑAL para DORMIR 🍯 Masaje Facial, Capilar y Relajación Profunda 🎶【1H Atención Personal】",
-        "views": 826927,
-        "volte": 3.0
+        "views": 832398,
+        "volte": 3.1
        }
       ]
      },
-     "like_mille": 28.770708094223053,
-     "commenti_mille": 0.9873356081442598,
+     "like_mille": 28.734134748815244,
+     "commenti_mille": 0.9862870109116091,
      "titolo_car": 78.0,
      "maiuscole": 0.35661057692307696,
      "emoji": 1.0,
@@ -3736,7 +3736,7 @@
       12
      ],
      "views": {
-      "mediana": 190353.0,
+      "mediana": 190406.5,
       "n": 116,
       "affidabile": true
      },
@@ -3746,37 +3746,37 @@
        {
         "video": "YaYsxlxhwXg",
         "titolo": "Tengo las manos de mantequilla 😭😭 #ASMR #FAIL #bloopers",
-        "views": 798697,
+        "views": 798930,
         "volte": 4.2
        },
        {
         "video": "18lVGW-jNdI",
         "titolo": "✨Siempre hago esto cuando tengo antojo 🍫🙊#ASMR #cookingasmr #saludable",
-        "views": 741322,
+        "views": 741637,
         "volte": 3.9
        },
        {
         "video": "My8U0vqsSMU",
         "titolo": "Hola Alteza! ¿No puedes dormir? 🤍 #ASMR",
-        "views": 637445,
-        "volte": 3.3
+        "views": 638938,
+        "volte": 3.4
        },
        {
         "video": "lFPcZQErTZA",
         "titolo": "¿Qué sonido te relaja más? 🌲✨ #ASMR en la Montaña",
-        "views": 633015,
+        "views": 633460,
         "volte": 3.3
        },
        {
         "video": "-B9DZWfN4Ro",
         "titolo": "Esta RECETA… guauu 😱❤️ no me lo esperaba 🤤 #ASMR #cocina",
-        "views": 616513,
+        "views": 617010,
         "volte": 3.2
        }
       ]
      },
-     "like_mille": 41.5215511164739,
-     "commenti_mille": 0.7018468022123094,
+     "like_mille": 41.505043045613256,
+     "commenti_mille": 0.7016349039086647,
      "titolo_car": 49.0,
      "maiuscole": 0.11834733893557423,
      "emoji": 1.0,
@@ -3832,51 +3832,51 @@
    "gruppo": "principale",
    "lingua": "es",
    "totale_formati": {
-    "lungo": 38,
+    "lungo": 39,
     "short": 48,
     "live": 0
    },
    "formati": {
     "lungo": {
-     "video": 38,
-     "durata_mediana_s": 1323.0,
+     "video": 39,
+     "durata_mediana_s": 1353,
      "giorno": {
       "top": 1,
-      "quota": 0.237
+      "quota": 0.231
      },
      "ora": {
       "top": 0,
-      "quota": 0.132
+      "quota": 0.128
      },
      "giorni": [
       8,
       9,
-      2,
+      3,
       3,
       5,
       2,
       9
      ],
      "views": {
-      "mediana": 196135,
-      "n": 35,
+      "mediana": 195254.5,
+      "n": 36,
       "affidabile": true
      },
      "fuori_scala": {
       "n": 0,
       "top": []
      },
-     "like_mille": 28.70318037999757,
-     "commenti_mille": 0.610162597032802,
-     "titolo_car": 64.5,
-     "maiuscole": 0.14724480578139115,
+     "like_mille": 28.55256741825933,
+     "commenti_mille": 0.6088024974205074,
+     "titolo_car": 66,
+     "maiuscole": 0.14814814814814814,
      "emoji": 1.0,
      "hashtag_titolo": 0.0,
-     "hashtag_descr": 0.632,
-     "hashtag_descr_n": 3.0,
-     "tag_n": 25.5,
-     "tag_car": 411.0,
-     "senza_tag": 0.184,
+     "hashtag_descr": 0.641,
+     "hashtag_descr_n": 3,
+     "tag_n": 26,
+     "tag_car": 410,
+     "senza_tag": 0.179,
      "capitoli": 0.0,
      "link": 0.0
     },
@@ -3901,7 +3901,7 @@
       3
      ],
      "views": {
-      "mediana": 384591,
+      "mediana": 390696,
       "n": 43,
       "affidabile": true
      },
@@ -3911,31 +3911,31 @@
        {
         "video": "yxM2fCOctTQ",
         "titolo": "ASMR La Peor Maquilladora... Pero Te Trata Muy Bien 🌸💗",
-        "views": 3553663,
+        "views": 3596560,
         "volte": 9.2
        },
        {
         "video": "gUfMOL2sADY",
         "titolo": "ASMR 💗 Hacemos el GEL DE PRINCESA de los 2000 ✨⭐ #ASMR #Shorts",
-        "views": 3532723,
-        "volte": 9.2
+        "views": 3554416,
+        "volte": 9.1
        },
        {
         "video": "gm5B6VwlRtE",
         "titolo": "ASMR te dibujo para dormir ✏️🎨 #asmr #asmrsounds #drawing #asmrdrawing",
-        "views": 3001218,
+        "views": 3062558,
         "volte": 7.8
        },
        {
         "video": "dnevLKXNcik",
         "titolo": "ASMR 💗 La Popular te prepara para tu FOTO ESCOLAR 📸 | Maquillaje # #asmr #asmrsounds",
-        "views": 2103526,
-        "volte": 5.5
+        "views": 2118531,
+        "volte": 5.4
        }
       ]
      },
-     "like_mille": 34.30870671544689,
-     "commenti_mille": 0.49087446624794484,
+     "like_mille": 34.098269052487204,
+     "commenti_mille": 0.4877905439158414,
      "titolo_car": 75.5,
      "maiuscole": 0.09980237154150198,
      "emoji": 1.0,
@@ -3991,33 +3991,33 @@
    "gruppo": "principale",
    "lingua": "en",
    "totale_formati": {
-    "lungo": 1234,
-    "short": 809,
+    "lungo": 1235,
+    "short": 810,
     "live": 25
    },
    "formati": {
     "lungo": {
-     "video": 54,
-     "durata_mediana_s": 1946.5,
+     "video": 55,
+     "durata_mediana_s": 1993,
      "giorno": {
       "top": 3,
-      "quota": 0.852
+      "quota": 0.855
      },
      "ora": {
       "top": 0,
-      "quota": 0.889
+      "quota": 0.891
      },
      "giorni": [
       1,
       1,
       5,
-      46,
+      47,
       0,
       1,
       0
      ],
      "views": {
-      "mediana": 434715.0,
+      "mediana": 435013.0,
       "n": 50,
       "affidabile": true
      },
@@ -4025,25 +4025,25 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 25.07076006857127,
-     "commenti_mille": 1.1613966906672437,
-     "titolo_car": 62.5,
+     "like_mille": 25.05789307419353,
+     "commenti_mille": 1.16049550112303,
+     "titolo_car": 62,
      "maiuscole": 0.16666666666666666,
-     "emoji": 0.204,
+     "emoji": 0.2,
      "hashtag_titolo": 0.0,
-     "hashtag_descr": 0.944,
-     "hashtag_descr_n": 1.0,
-     "tag_n": 24.0,
-     "tag_car": 212.5,
+     "hashtag_descr": 0.945,
+     "hashtag_descr_n": 1,
+     "tag_n": 24,
+     "tag_car": 211,
      "senza_tag": 0.0,
-     "capitoli": 0.167,
-     "link": 0.963
+     "capitoli": 0.164,
+     "link": 0.964
     },
     "short": {
      "video": 331,
      "durata_mediana_s": 65,
      "giorno": {
-      "top": 4,
+      "top": 3,
       "quota": 0.148
      },
      "ora": {
@@ -4052,15 +4052,15 @@
      },
      "giorni": [
       44,
+      47,
       48,
-      48,
-      48,
+      49,
       49,
       49,
       45
      ],
      "views": {
-      "mediana": 140041,
+      "mediana": 140048,
       "n": 303,
       "affidabile": true
      },
@@ -4070,46 +4070,46 @@
        {
         "video": "D4gsHnf24vg",
         "titolo": "Chalkboard ASMR?!",
-        "views": 2252961,
+        "views": 2253175,
         "volte": 16.1
        },
        {
         "video": "80BCaTEAHQ8",
         "titolo": "ASMR - I have a problem with this sensory book...",
-        "views": 1109146,
+        "views": 1109379,
         "volte": 7.9
        },
        {
         "video": "K3S9ylrmt90",
         "titolo": "ASMR - I rented a Birkin to put you to sleep",
-        "views": 934710,
+        "views": 934868,
         "volte": 6.7
        },
        {
         "video": "sQZO4qC0wkg",
         "titolo": "ASMR - These questions will test your IQ!",
-        "views": 760231,
+        "views": 760367,
         "volte": 5.4
        },
        {
         "video": "yj1sA_AiQl4",
         "titolo": "ASMR - Sensory Objects you Chew?",
-        "views": 666374,
+        "views": 666971,
         "volte": 4.8
        }
       ]
      },
-     "like_mille": 38.71981612760302,
-     "commenti_mille": 0.3392224191404519,
+     "like_mille": 38.73248623685652,
+     "commenti_mille": 0.33912850894191904,
      "titolo_car": 43,
      "maiuscole": 0.09302325581395349,
      "emoji": 0.063,
-     "hashtag_titolo": 0.323,
-     "hashtag_descr": 0.535,
+     "hashtag_titolo": 0.32,
+     "hashtag_descr": 0.538,
      "hashtag_descr_n": 2,
      "tag_n": 0,
      "tag_car": 0,
-     "senza_tag": 0.508,
+     "senza_tag": 0.505,
      "capitoli": 0.0,
      "link": 0.03
     },
@@ -4182,7 +4182,7 @@
       0
      ],
      "views": {
-      "mediana": 546200,
+      "mediana": 547316,
       "n": 51,
       "affidabile": true
      },
@@ -4190,8 +4190,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 19.6286786824957,
-     "commenti_mille": 0.9502662528568298,
+     "like_mille": 19.59656518767636,
+     "commenti_mille": 0.9490846466178646,
      "titolo_car": 53.0,
      "maiuscole": 0.1396103896103896,
      "emoji": 0.107,
@@ -4225,13 +4225,13 @@
       0
      ],
      "views": {
-      "mediana": 65728,
+      "mediana": 65907,
       "n": 1,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 34.155915287244405,
-     "commenti_mille": 0.5477117818889972,
+     "like_mille": 34.18453275069416,
+     "commenti_mille": 0.5462242250443807,
      "titolo_car": 45,
      "maiuscole": 0.18518518518518517,
      "emoji": 0.0,
@@ -4313,7 +4313,7 @@
       1
      ],
      "views": {
-      "mediana": 200221.0,
+      "mediana": 200376.0,
       "n": 16,
       "affidabile": true
      },
@@ -4323,13 +4323,13 @@
        {
         "video": "19GUNqBsqo0",
         "titolo": "ASMR In Both Ears For People Who DON'T Get Tingles | Up Close Sounds (For Sleep)",
-        "views": 901196,
+        "views": 902032,
         "volte": 4.5
        }
       ]
      },
-     "like_mille": 26.929428839348425,
-     "commenti_mille": 1.5147514249275031,
+     "like_mille": 26.922630434874847,
+     "commenti_mille": 1.5128385708546652,
      "titolo_car": 58,
      "maiuscole": 0.2727272727272727,
      "emoji": 0.882,
@@ -4363,7 +4363,7 @@
       0
      ],
      "views": {
-      "mediana": 968484,
+      "mediana": 969765,
       "n": 7,
       "affidabile": true
      },
@@ -4371,8 +4371,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 34.4518839139619,
-     "commenti_mille": 0.4544283679946343,
+     "like_mille": 34.439506832837715,
+     "commenti_mille": 0.45383007097465466,
      "titolo_car": 81.5,
      "maiuscole": 0.1967741935483871,
      "emoji": 0.5,
@@ -4428,33 +4428,33 @@
    "gruppo": "principale",
    "lingua": "en",
    "totale_formati": {
-    "lungo": 784,
+    "lungo": 785,
     "short": 677,
     "live": 1
    },
    "formati": {
     "lungo": {
-     "video": 105,
-     "durata_mediana_s": 2858,
+     "video": 106,
+     "durata_mediana_s": 2857.5,
      "giorno": {
       "top": 3,
-      "quota": 0.467
+      "quota": 0.472
      },
      "ora": {
       "top": 0,
-      "quota": 0.924
+      "quota": 0.925
      },
      "giorni": [
       48,
       0,
       3,
-      49,
+      50,
       0,
       1,
       4
      ],
      "views": {
-      "mediana": 238246,
+      "mediana": 238511,
       "n": 97,
       "affidabile": true
      },
@@ -4464,43 +4464,43 @@
        {
         "video": "HEB44D2_AG0",
         "titolo": "ASMR Realistic Spa Treatment For Sleep ☁️✨ (personal attention, skincare)",
-        "views": 2687324,
+        "views": 2691740,
         "volte": 11.3
        },
        {
         "video": "NfCbfgpc3sY",
         "titolo": "ASMR Almost 2 Hours of Being Completely Taken Care Of 😴 (skincare, hair, massages)",
-        "views": 912551,
+        "views": 914470,
         "volte": 3.8
        },
        {
         "video": "IAkjKREkTUM",
         "titolo": "ASMR I'll Take Care of You Until Morning 💤 3.5 Hours of Personal Attention",
-        "views": 835364,
+        "views": 838005,
         "volte": 3.5
        }
       ]
      },
-     "like_mille": 17.57085502825532,
-     "commenti_mille": 0.5640695962340059,
-     "titolo_car": 66,
-     "maiuscole": 0.16216216216216217,
-     "emoji": 0.867,
+     "like_mille": 17.55448596614569,
+     "commenti_mille": 0.5640181315240517,
+     "titolo_car": 66.5,
+     "maiuscole": 0.16196343402225755,
+     "emoji": 0.868,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 4,
-     "tag_n": 25,
-     "tag_car": 417,
+     "hashtag_descr_n": 4.0,
+     "tag_n": 25.0,
+     "tag_car": 416.5,
      "senza_tag": 0.0,
-     "capitoli": 0.829,
+     "capitoli": 0.83,
      "link": 1.0
     },
     "short": {
-     "video": 236,
-     "durata_mediana_s": 158.0,
+     "video": 235,
+     "durata_mediana_s": 158,
      "giorno": {
       "top": 5,
-      "quota": 0.208
+      "quota": 0.209
      },
      "ora": {
       "top": 0,
@@ -4508,7 +4508,7 @@
      },
      "giorni": [
       6,
-      45,
+      44,
       42,
       6,
       46,
@@ -4516,7 +4516,7 @@
       42
      ],
      "views": {
-      "mediana": 133830.0,
+      "mediana": 133963.5,
       "n": 216,
       "affidabile": true
      },
@@ -4526,28 +4526,28 @@
        {
         "video": "m9k-zuzcy6M",
         "titolo": "$1 ASMR Eye Exam 👀",
-        "views": 706464,
+        "views": 707431,
         "volte": 5.3
        },
        {
         "video": "E1e0JRqiMII",
         "titolo": "Don’t watch if you have misophonia..",
-        "views": 642424,
+        "views": 648274,
         "volte": 4.8
        }
       ]
      },
-     "like_mille": 51.99735572515348,
-     "commenti_mille": 0.46423265055392127,
-     "titolo_car": 30.0,
+     "like_mille": 51.95451400611705,
+     "commenti_mille": 0.46442200792065536,
+     "titolo_car": 30,
      "maiuscole": 0.15,
-     "emoji": 0.559,
-     "hashtag_titolo": 0.212,
-     "hashtag_descr": 0.441,
-     "hashtag_descr_n": 0.0,
-     "tag_n": 3.0,
-     "tag_car": 53.0,
-     "senza_tag": 0.008,
+     "emoji": 0.562,
+     "hashtag_titolo": 0.209,
+     "hashtag_descr": 0.443,
+     "hashtag_descr_n": 0,
+     "tag_n": 3,
+     "tag_car": 53,
+     "senza_tag": 0.009,
      "capitoli": 0.0,
      "link": 0.085
     },
@@ -4594,33 +4594,33 @@
    "gruppo": "principale",
    "lingua": "en",
    "totale_formati": {
-    "lungo": 109,
+    "lungo": 110,
     "short": 0,
     "live": 0
    },
    "formati": {
     "lungo": {
-     "video": 109,
-     "durata_mediana_s": 2742,
+     "video": 110,
+     "durata_mediana_s": 2744.0,
      "giorno": {
-      "top": 1,
-      "quota": 0.211
+      "top": 2,
+      "quota": 0.218
      },
      "ora": {
       "top": 18,
-      "quota": 0.459
+      "quota": 0.455
      },
      "giorni": [
       22,
       23,
-      23,
+      24,
       21,
       19,
       1,
       0
      ],
      "views": {
-      "mediana": 7590,
+      "mediana": 7594,
       "n": 93,
       "affidabile": true
      },
@@ -4630,45 +4630,45 @@
        {
         "video": "2aw_VgrFvTU",
         "titolo": "ASMR Intense Ear Eating 😴😘",
-        "views": 682216,
-        "volte": 89.9
+        "views": 687114,
+        "volte": 90.5
        },
        {
         "video": "vuqfjb1Jr2w",
         "titolo": "Stress Relief ASMR｜Relax Your Brain",
-        "views": 217392,
-        "volte": 28.6
+        "views": 217604,
+        "volte": 28.7
        },
        {
         "video": "gB7zclOfVJQ",
         "titolo": "ASMR Bunny Mouth Sounds & Ear Eating 😘",
-        "views": 167980,
-        "volte": 22.1
+        "views": 168265,
+        "volte": 22.2
        },
        {
         "video": "GGgDPgwzBr8",
         "titolo": "The ASMR That Cures Insomnia",
-        "views": 132955,
-        "volte": 17.5
+        "views": 133322,
+        "volte": 17.6
        },
        {
         "video": "GTx16Ke2e-s",
         "titolo": "ASMR Ear Licking 😴😘",
-        "views": 112034,
-        "volte": 14.8
+        "views": 112961,
+        "volte": 14.9
        }
       ]
      },
-     "like_mille": 18.847487001733104,
-     "commenti_mille": 0.67778229632642,
-     "titolo_car": 34,
+     "like_mille": 18.80674448767834,
+     "commenti_mille": 0.6771397616468039,
+     "titolo_car": 34.0,
      "maiuscole": 0.18181818181818182,
-     "emoji": 0.505,
+     "emoji": 0.5,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 0.0,
-     "hashtag_descr_n": 0,
-     "tag_n": 0,
-     "tag_car": 0,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
      "senza_tag": 1.0,
      "capitoli": 0.0,
      "link": 0.0
@@ -4776,7 +4776,7 @@
       50
      ],
      "views": {
-      "mediana": 131787,
+      "mediana": 132089,
       "n": 55,
       "affidabile": true
      },
@@ -4786,13 +4786,13 @@
        {
         "video": "g0cQZMgYA0I",
         "titolo": "ASMR Snooze Spa 💤 Personal Attention Appointment for Bedtime",
-        "views": 492648,
+        "views": 494614,
         "volte": 3.7
        }
       ]
      },
-     "like_mille": 21.817960666854184,
-     "commenti_mille": 1.0230471554841045,
+     "like_mille": 21.789948238437134,
+     "commenti_mille": 1.0221508339100125,
      "titolo_car": 73,
      "maiuscole": 0.13793103448275862,
      "emoji": 0.898,
@@ -4826,13 +4826,13 @@
       0
      ],
      "views": {
-      "mediana": 26457.0,
+      "mediana": 26497.5,
       "n": 2,
       "affidabile": false
      },
      "fuori_scala": null,
-     "like_mille": 38.77800297330411,
-     "commenti_mille": 0.9302846401396958,
+     "like_mille": 38.71558437524204,
+     "commenti_mille": 0.9288482383367613,
      "titolo_car": 62.0,
      "maiuscole": 0.19355742296918768,
      "emoji": 1.0,
@@ -4914,7 +4914,7 @@
       0
      ],
      "views": {
-      "mediana": 52075,
+      "mediana": 52125,
       "n": 19,
       "affidabile": true
      },
@@ -4922,8 +4922,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 28.71894988312055,
-     "commenti_mille": 1.5720180782078994,
+     "like_mille": 28.70051856035324,
+     "commenti_mille": 1.570923631689814,
      "titolo_car": 61,
      "maiuscole": 0.225,
      "emoji": 0.762,
@@ -4957,7 +4957,7 @@
       0
      ],
      "views": {
-      "mediana": 19441,
+      "mediana": 19447,
       "n": 9,
       "affidabile": true
      },
@@ -4965,8 +4965,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 50.618010594467336,
-     "commenti_mille": 1.1159883937207054,
+     "like_mille": 50.593646379291904,
+     "commenti_mille": 1.115324559446799,
      "titolo_car": 68,
      "maiuscole": 0.2,
      "emoji": 0.778,
@@ -5022,33 +5022,33 @@
    "gruppo": "principale",
    "lingua": "en",
    "totale_formati": {
-    "lungo": 249,
+    "lungo": 250,
     "short": 216,
     "live": 0
    },
    "formati": {
     "lungo": {
-     "video": 54,
-     "durata_mediana_s": 2564.5,
+     "video": 55,
+     "durata_mediana_s": 2539,
      "giorno": {
       "top": 6,
-      "quota": 0.667
+      "quota": 0.655
      },
      "ora": {
       "top": 21,
-      "quota": 0.926
+      "quota": 0.927
      },
      "giorni": [
       0,
       0,
-      18,
+      19,
       0,
       0,
       0,
       36
      ],
      "views": {
-      "mediana": 347338.5,
+      "mediana": 347935.5,
       "n": 48,
       "affidabile": true
      },
@@ -5056,18 +5056,18 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 15.64003803545814,
-     "commenti_mille": 0.5758249713380548,
-     "titolo_car": 94.0,
-     "maiuscole": 0.06536226930963773,
-     "emoji": 0.87,
+     "like_mille": 15.613020766796145,
+     "commenti_mille": 0.5750296789633901,
+     "titolo_car": 94,
+     "maiuscole": 0.06493506493506493,
+     "emoji": 0.873,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 2.0,
-     "tag_n": 11.0,
-     "tag_car": 166.5,
+     "hashtag_descr_n": 2,
+     "tag_n": 11,
+     "tag_car": 166,
      "senza_tag": 0.0,
-     "capitoli": 0.463,
+     "capitoli": 0.473,
      "link": 1.0
     },
     "short": {
@@ -5091,8 +5091,8 @@
       11
      ],
      "views": {
-      "mediana": 53972.5,
-      "n": 96,
+      "mediana": 54243,
+      "n": 97,
       "affidabile": true
      },
      "fuori_scala": {
@@ -5101,25 +5101,25 @@
        {
         "video": "Wd4YZXTX-Co",
         "titolo": "ASMR Face Analysis with Personal Make-up Application with Tousled Hair Styling + Dress Adjustments",
-        "views": 256374,
-        "volte": 4.8
+        "views": 257122,
+        "volte": 4.7
        },
        {
         "video": "TOf9Gi68_CI",
         "titolo": "ASMR Simple 90s Pamela Anderson Style Perfectionist up-do ✨ with micro adjustments, soft speaking",
-        "views": 206390,
+        "views": 206657,
         "volte": 3.8
        },
        {
         "video": "36R5I6B6xTs",
         "titolo": "ASMR clothes adjusting soft spoken and lint rolling for perfectly styled outfits ✨ |",
-        "views": 193035,
+        "views": 193161,
         "volte": 3.6
        }
       ]
      },
-     "like_mille": 25.533392287411175,
-     "commenti_mille": 0.21727841824303507,
+     "like_mille": 25.58122037468964,
+     "commenti_mille": 0.21660426400965435,
      "titolo_car": 93.0,
      "maiuscole": 0.06536226930963773,
      "emoji": 0.851,
@@ -5201,7 +5201,7 @@
       43
      ],
      "views": {
-      "mediana": 42967.0,
+      "mediana": 43023.5,
       "n": 76,
       "affidabile": true
      },
@@ -5211,25 +5211,25 @@
        {
         "video": "-VGZx4WndWs",
         "titolo": "Obsession ASMR: The One Wish Willow Hotline",
-        "views": 231954,
+        "views": 232089,
         "volte": 5.4
        },
        {
         "video": "u_flEJ-cWUs",
         "titolo": "ASMR: No",
-        "views": 168968,
+        "views": 169053,
         "volte": 3.9
        },
        {
         "video": "ueeYqyRNtRA",
         "titolo": "Creepy ASMR: 100 Yes or No Questions",
-        "views": 140965,
+        "views": 141112,
         "volte": 3.3
        }
       ]
      },
-     "like_mille": 46.98125527679299,
-     "commenti_mille": 3.71051650949017,
+     "like_mille": 46.95334796655314,
+     "commenti_mille": 3.7077993657271753,
      "titolo_car": 28.0,
      "maiuscole": 0.16666666666666666,
      "emoji": 0.0,
@@ -5320,7 +5320,7 @@
    "lingua": "en",
    "totale_formati": {
     "lungo": 253,
-    "short": 43,
+    "short": 44,
     "live": 0
    },
    "formati": {
@@ -5345,7 +5345,7 @@
       0
      ],
      "views": {
-      "mediana": 30042,
+      "mediana": 30094,
       "n": 137,
       "affidabile": true
      },
@@ -5355,37 +5355,37 @@
        {
         "video": "CNpKDa4EWxY",
         "titolo": "Sometimes ASMR Is Better With Your Eyes Closed (Irish Accent)",
-        "views": 677911,
-        "volte": 22.6
+        "views": 681722,
+        "volte": 22.7
        },
        {
         "video": "CDKDG8MzwI4",
         "titolo": "Put Your Phone Down, Just Listen | ASMR (Irish Accent)",
-        "views": 578340,
-        "volte": 19.3
+        "views": 583875,
+        "volte": 19.4
        },
        {
         "video": "F4FkO9X4X7E",
         "titolo": "Your Nervous System Needs Rest | ASMR Anxiety Relief (Gentle Irish Accent)",
-        "views": 478959,
-        "volte": 15.9
+        "views": 480091,
+        "volte": 16.0
        },
        {
         "video": "pGEBCqFL8Dk",
         "titolo": "This ASMR Is for Closed Eyes Only (Irish Accent)",
-        "views": 325249,
+        "views": 325403,
         "volte": 10.8
        },
        {
         "video": "56jYap9HDwY",
         "titolo": "I Wish More ASMR Felt Like This (Irish Accent)",
-        "views": 316941,
+        "views": 317035,
         "volte": 10.5
        }
       ]
      },
-     "like_mille": 33.30985915492958,
-     "commenti_mille": 1.6920473773265652,
+     "like_mille": 33.29954098729971,
+     "commenti_mille": 1.6919792128268138,
      "titolo_car": 59,
      "maiuscole": 0.19148936170212766,
      "emoji": 0.174,
@@ -5399,27 +5399,27 @@
      "link": 0.846
     },
     "short": {
-     "video": 11,
-     "durata_mediana_s": 41,
+     "video": 12,
+     "durata_mediana_s": 42.0,
      "giorno": {
       "top": 1,
-      "quota": 0.273
+      "quota": 0.25
      },
      "ora": {
       "top": 21,
-      "quota": 0.727
+      "quota": 0.75
      },
      "giorni": [
       0,
       3,
-      0,
+      1,
       2,
       0,
       3,
       3
      ],
      "views": {
-      "mediana": 9443,
+      "mediana": 9500,
       "n": 11,
       "affidabile": true
      },
@@ -5427,16 +5427,16 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 60.51959753716774,
-     "commenti_mille": 1.4767932489451476,
-     "titolo_car": 29,
+     "like_mille": 60.41573201734709,
+     "commenti_mille": 1.4679668658907412,
+     "titolo_car": 30.5,
      "maiuscole": 0.16666666666666666,
-     "emoji": 0.182,
+     "emoji": 0.167,
      "hashtag_titolo": 0.0,
-     "hashtag_descr": 0.0,
-     "hashtag_descr_n": 0,
-     "tag_n": 0,
-     "tag_car": 0,
+     "hashtag_descr": 0.083,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 0.0,
+     "tag_car": 0.0,
      "senza_tag": 1.0,
      "capitoli": 0.0,
      "link": 0.0
@@ -5510,7 +5510,7 @@
       11
      ],
      "views": {
-      "mediana": 166952,
+      "mediana": 167222,
       "n": 19,
       "affidabile": true
      },
@@ -5518,8 +5518,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 23.692587203934977,
-     "commenti_mille": 1.5695153799642356,
+     "like_mille": 23.66715758468336,
+     "commenti_mille": 1.567639802631579,
      "titolo_car": 65.0,
      "maiuscole": 0.18888888888888888,
      "emoji": 0.909,
@@ -5553,7 +5553,7 @@
       1
      ],
      "views": {
-      "mediana": 256923.0,
+      "mediana": 257225.5,
       "n": 16,
       "affidabile": true
      },
@@ -5561,8 +5561,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 25.135902884438373,
-     "commenti_mille": 0.8434051227359989,
+     "like_mille": 25.116452837939754,
+     "commenti_mille": 0.832243906073928,
      "titolo_car": 86.0,
      "maiuscole": 0.05555555555555555,
      "emoji": 1.0,
@@ -5618,33 +5618,33 @@
    "gruppo": "principale",
    "lingua": "de",
    "totale_formati": {
-    "lungo": 190,
+    "lungo": 191,
     "short": 199,
     "live": 177
    },
    "formati": {
     "lungo": {
-     "video": 91,
-     "durata_mediana_s": 1177,
+     "video": 92,
+     "durata_mediana_s": 1177.0,
      "giorno": {
       "top": 2,
-      "quota": 0.549
+      "quota": 0.554
      },
      "ora": {
       "top": 20,
-      "quota": 0.846
+      "quota": 0.837
      },
      "giorni": [
       0,
       0,
-      50,
+      51,
       2,
       0,
       0,
       39
      ],
      "views": {
-      "mediana": 112551,
+      "mediana": 112741,
       "n": 83,
       "affidabile": true
      },
@@ -5654,33 +5654,33 @@
        {
         "video": "jf2WO5tVccw",
         "titolo": "ASMR - SPA Behandlung zum Einschlafen 💤 (Massage, Skincare...)",
-        "views": 566685,
+        "views": 567562,
         "volte": 5.0
        },
        {
         "video": "V0x6OdZvNcY",
         "titolo": "ASMR aber es ist ILLEGAL 🤫💤",
-        "views": 401991,
+        "views": 402812,
         "volte": 3.6
        },
        {
         "video": "ikou8zab7yI",
         "titolo": "ASMR - Intensive SPA Behandlung 💆‍♀️💤 (Massage, Skincare...)",
-        "views": 340389,
+        "views": 341932,
         "volte": 3.0
        }
       ]
      },
-     "like_mille": 21.872237673285472,
-     "commenti_mille": 0.8472706411897092,
-     "titolo_car": 48,
+     "like_mille": 21.837066027288266,
+     "commenti_mille": 0.8407235646679142,
+     "titolo_car": 48.0,
      "maiuscole": 0.2647058823529412,
      "emoji": 0.978,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 0.0,
-     "hashtag_descr_n": 0,
-     "tag_n": 13,
-     "tag_car": 209,
+     "hashtag_descr_n": 0.0,
+     "tag_n": 13.0,
+     "tag_car": 209.0,
      "senza_tag": 0.011,
      "capitoli": 0.0,
      "link": 0.0
@@ -5706,7 +5706,7 @@
       17
      ],
      "views": {
-      "mediana": 427679.5,
+      "mediana": 427747.0,
       "n": 120,
       "affidabile": true
      },
@@ -5716,37 +5716,37 @@
        {
         "video": "boDLTZQpkqE",
         "titolo": "Ich RETTE deine AUGEN! 😱",
-        "views": 2860499,
+        "views": 2860815,
         "volte": 6.7
        },
        {
         "video": "yIgKZiByUts",
         "titolo": "AUGENARZT 👁️ Ich rette dein Auge 👩‍⚕️ (asmr)",
-        "views": 2536932,
+        "views": 2538261,
         "volte": 5.9
        },
        {
         "video": "J5D8bmola-U",
         "titolo": "ASMR - ich kümmere mich um DEINE HAUTPROBLEME 🥰💛",
-        "views": 1585364,
+        "views": 1585761,
         "volte": 3.7
        },
        {
         "video": "wfK0s8msLdw",
         "titolo": "ASMR - Impfung?💉(geht schief)",
-        "views": 1453569,
+        "views": 1454205,
         "volte": 3.4
        },
        {
         "video": "ezSt2yUrCTY",
         "titolo": "IcH RETTE deine AUGEN 👀👩‍⚕️ (ASMR)",
-        "views": 1315677,
+        "views": 1329165,
         "volte": 3.1
        }
       ]
      },
-     "like_mille": 21.75686285992314,
-     "commenti_mille": 0.21778247478829266,
+     "like_mille": 21.747332389575693,
+     "commenti_mille": 0.21770190962605296,
      "titolo_car": 27,
      "maiuscole": 0.4090909090909091,
      "emoji": 0.962,
@@ -5790,7 +5790,7 @@
        {
         "video": "dQBZRSsmjKE",
         "titolo": "ASMR Wir spielen UNO 🥳",
-        "views": 474204,
+        "views": 474208,
         "volte": 3.8
        },
        {
@@ -5802,13 +5802,13 @@
        {
         "video": "2cyzzXsO9Ws",
         "titolo": "ASMR live - Wir spielen UNO 😍",
-        "views": 376753,
+        "views": 376760,
         "volte": 3.0
        }
       ]
      },
-     "like_mille": 14.45639418048145,
-     "commenti_mille": 0.11229630723778022,
+     "like_mille": 14.456228238944933,
+     "commenti_mille": 0.11229579232737662,
      "titolo_car": 32.0,
      "maiuscole": 0.09523809523809523,
      "emoji": 0.981,
@@ -5830,17 +5830,17 @@
    "gruppo": "principale",
    "lingua": "de",
    "totale_formati": {
-    "lungo": 462,
+    "lungo": 463,
     "short": 247,
     "live": 37
    },
    "formati": {
     "lungo": {
-     "video": 40,
-     "durata_mediana_s": 1675.5,
+     "video": 41,
+     "durata_mediana_s": 1682,
      "giorno": {
       "top": 6,
-      "quota": 0.45
+      "quota": 0.439
      },
      "ora": {
       "top": 21,
@@ -5849,14 +5849,14 @@
      "giorni": [
       8,
       5,
-      6,
+      7,
       1,
       1,
       1,
       18
      ],
      "views": {
-      "mediana": 48829,
+      "mediana": 48853,
       "n": 37,
       "affidabile": true
      },
@@ -5866,45 +5866,45 @@
        {
         "video": "ouQKzaEZqOE",
         "titolo": "ASMR für alle, die HEUTE NACHT wirklich Schlaf brauchen",
-        "views": 255855,
+        "views": 256414,
         "volte": 5.2
        },
        {
         "video": "FuPYenGkXco",
         "titolo": "ASMR Entspannende Spa Behandlung für tiefen Schlaf! 💤",
-        "views": 254934,
+        "views": 255288,
         "volte": 5.2
        },
        {
         "video": "sECuuPR4azg",
         "titolo": "ASMR Der entspannteste Friseurbesuch aller Zeiten! 💈✂️",
-        "views": 230479,
+        "views": 230873,
         "volte": 4.7
        },
        {
         "video": "HcPHACaAe00",
         "titolo": "ASMR für alle, die SOFORT einschlafen wollen!",
-        "views": 204127,
+        "views": 205059,
         "volte": 4.2
        },
        {
         "video": "8j4DzwJzZms",
         "titolo": "ASMR mit meinen Zuschauern...",
-        "views": 156382,
+        "views": 156575,
         "volte": 3.2
        }
       ]
      },
-     "like_mille": 33.673952245143305,
-     "commenti_mille": 2.8677506081167583,
-     "titolo_car": 45.0,
-     "maiuscole": 0.1176923076923077,
-     "emoji": 0.2,
+     "like_mille": 33.65160466230241,
+     "commenti_mille": 2.866429503749392,
+     "titolo_car": 45,
+     "maiuscole": 0.11538461538461539,
+     "emoji": 0.195,
      "hashtag_titolo": 0.0,
      "hashtag_descr": 1.0,
-     "hashtag_descr_n": 3.0,
-     "tag_n": 19.0,
-     "tag_car": 268.5,
+     "hashtag_descr_n": 3,
+     "tag_n": 19,
+     "tag_car": 264,
      "senza_tag": 0.0,
      "capitoli": 0.0,
      "link": 1.0
@@ -5930,7 +5930,7 @@
       5
      ],
      "views": {
-      "mediana": 295009,
+      "mediana": 295355,
       "n": 57,
       "affidabile": true
      },
@@ -5940,37 +5940,37 @@
        {
         "video": "5lsFGXZexAk",
         "titolo": "ASMR in 25 Sekunden einschlafen! #asmr",
-        "views": 2158896,
+        "views": 2159243,
         "volte": 7.3
        },
        {
         "video": "KAA5nAZeeFc",
         "titolo": "ASMR in 20 Sekunden einschlafen! #asmr",
-        "views": 1948068,
+        "views": 1948318,
         "volte": 6.6
        },
        {
         "video": "yzqSKH8ceUI",
         "titolo": "ASMR aber einschlafen in 20 Sekunden! #asmr",
-        "views": 1805240,
+        "views": 1805708,
         "volte": 6.1
        },
        {
         "video": "lqxP8om_M08",
         "titolo": "ASMR in 15 Sekunden einschlafen mit Squishys! #asmr",
-        "views": 1597490,
+        "views": 1599265,
         "volte": 5.4
        },
        {
         "video": "o7g8vsNyivI",
         "titolo": "ASMR aber hast du ADHS?! #asmr",
-        "views": 1169857,
+        "views": 1170117,
         "volte": 4.0
        }
       ]
      },
-     "like_mille": 20.690207215296486,
-     "commenti_mille": 0.7549816263950164,
+     "like_mille": 20.692078357157516,
+     "commenti_mille": 0.75403462126735,
      "titolo_car": 39,
      "maiuscole": 0.05555555555555555,
      "emoji": 0.046,
@@ -6004,7 +6004,7 @@
       2
      ],
      "views": {
-      "mediana": 24608.0,
+      "mediana": 24633.0,
       "n": 6,
       "affidabile": true
      },
@@ -6012,8 +6012,8 @@
       "n": 0,
       "top": []
      },
-     "like_mille": 30.157597768986317,
-     "commenti_mille": 1.1915795048325168,
+     "like_mille": 30.100983946141895,
+     "commenti_mille": 1.1907518274732907,
      "titolo_car": 39.0,
      "maiuscole": 0.17677419354838708,
      "emoji": 0.0,
@@ -6036,25 +6036,25 @@
    "it": "Visite mediche ed esami",
    "es": "Visitas médicas y exámenes",
    "lungo": {
-    "video": 240,
+    "video": 241,
     "canali": 33,
     "rapporto": 1.23,
     "misurati": 224,
     "lingue": {
      "it": {
-      "video": 67,
+      "video": 66,
       "canali": 7,
-      "rapporto": 1.37,
-      "misurati": 64
+      "rapporto": 1.35,
+      "misurati": 63
      },
      "es": {
-      "video": 105,
+      "video": 106,
       "canali": 14,
       "rapporto": 1.15,
-      "misurati": 95
+      "misurati": 96
      },
      "en": {
-      "video": 51,
+      "video": 52,
       "canali": 9,
       "rapporto": 1.08,
       "misurati": 49
@@ -6068,26 +6068,26 @@
     }
    },
    "short": {
-    "video": 176,
-    "canali": 24,
+    "video": 177,
+    "canali": 25,
     "rapporto": 0.99,
     "misurati": 163,
     "lingue": {
      "it": {
       "video": 18,
       "canali": 5,
-      "rapporto": 1.29,
+      "rapporto": 1.28,
       "misurati": 16
      },
      "es": {
       "video": 88,
       "canali": 11,
-      "rapporto": 0.93,
+      "rapporto": 0.92,
       "misurati": 80
      },
      "en": {
-      "video": 57,
-      "canali": 5,
+      "video": 58,
+      "canali": 6,
       "rapporto": 1.0,
       "misurati": 54
      },
@@ -6138,22 +6138,22 @@
    "it": "Esame dei nervi cranici",
    "es": "Examen de nervios craneales",
    "lungo": {
-    "video": 77,
+    "video": 76,
     "canali": 19,
-    "rapporto": 1.37,
+    "rapporto": 1.34,
     "misurati": 72,
     "lingue": {
      "it": {
-      "video": 26,
+      "video": 25,
       "canali": 3,
-      "rapporto": 1.52,
-      "misurati": 25
+      "rapporto": 1.51,
+      "misurati": 24
      },
      "es": {
       "video": 41,
       "canali": 12,
-      "rapporto": 1.4,
-      "misurati": 37
+      "rapporto": 1.36,
+      "misurati": 38
      },
      "en": {
       "video": 10,
@@ -6190,7 +6190,7 @@
      "en": {
       "video": 11,
       "canali": 3,
-      "rapporto": 0.82,
+      "rapporto": 0.81,
       "misurati": 11
      },
      "de": {
@@ -6240,31 +6240,31 @@
    "it": "Spa, skincare e trattamenti viso",
    "es": "Spa, skincare y tratamientos faciales",
    "lungo": {
-    "video": 184,
+    "video": 186,
     "canali": 29,
-    "rapporto": 1.17,
+    "rapporto": 1.18,
     "misurati": 167,
     "lingue": {
      "it": {
       "video": 17,
       "canali": 6,
-      "rapporto": 1.24,
+      "rapporto": 1.22,
       "misurati": 16
      },
      "es": {
       "video": 100,
       "canali": 13,
-      "rapporto": 1.18,
+      "rapporto": 1.24,
       "misurati": 91
      },
      "en": {
-      "video": 55,
+      "video": 56,
       "canali": 8,
-      "rapporto": 1.17,
+      "rapporto": 1.16,
       "misurati": 49
      },
      "de": {
-      "video": 12,
+      "video": 13,
       "canali": 2,
       "rapporto": 1.27,
       "misurati": 11
@@ -6342,7 +6342,7 @@
    "it": "Massaggi e grattini",
    "es": "Masajes y rascado de espalda",
    "lungo": {
-    "video": 205,
+    "video": 206,
     "canali": 27,
     "rapporto": 1.21,
     "misurati": 190,
@@ -6360,7 +6360,7 @@
       "misurati": 116
      },
      "en": {
-      "video": 39,
+      "video": 40,
       "canali": 6,
       "rapporto": 1.07,
       "misurati": 35
@@ -6368,7 +6368,7 @@
      "de": {
       "video": 5,
       "canali": 2,
-      "rapporto": 1.83,
+      "rapporto": 1.85,
       "misurati": 5
      }
     }
@@ -6376,7 +6376,7 @@
    "short": {
     "video": 55,
     "canali": 18,
-    "rapporto": 0.95,
+    "rapporto": 0.96,
     "misurati": 50,
     "lingue": {
      "it": {
@@ -6388,7 +6388,7 @@
      "es": {
       "video": 28,
       "canali": 7,
-      "rapporto": 0.95,
+      "rapporto": 0.96,
       "misurati": 25
      },
      "en": {
@@ -6444,7 +6444,7 @@
    "it": "Capelli, parrucchiere e barbiere",
    "es": "Cabello, peluquería y barbería",
    "lungo": {
-    "video": 287,
+    "video": 286,
     "canali": 30,
     "rapporto": 1.12,
     "misurati": 264,
@@ -6456,7 +6456,7 @@
       "misurati": 22
      },
      "es": {
-      "video": 147,
+      "video": 146,
       "canali": 13,
       "rapporto": 1.16,
       "misurati": 140
@@ -6476,28 +6476,28 @@
     }
    },
    "short": {
-    "video": 255,
+    "video": 254,
     "canali": 25,
     "rapporto": 0.96,
-    "misurati": 211,
+    "misurati": 212,
     "lingue": {
      "it": {
-      "video": 21,
+      "video": 20,
       "canali": 5,
-      "rapporto": 1.2,
-      "misurati": 17
+      "rapporto": 1.31,
+      "misurati": 16
      },
      "es": {
       "video": 118,
       "canali": 13,
-      "rapporto": 0.95,
-      "misurati": 103
+      "rapporto": 0.94,
+      "misurati": 104
      },
      "en": {
       "video": 106,
       "canali": 4,
       "rapporto": 0.91,
-      "misurati": 84
+      "misurati": 85
      },
      "de": {
       "video": 10,
@@ -6546,7 +6546,7 @@
    "it": "Trucco",
    "es": "Maquillaje",
    "lungo": {
-    "video": 166,
+    "video": 167,
     "canali": 25,
     "rapporto": 1.0,
     "misurati": 153,
@@ -6554,11 +6554,11 @@
      "it": {
       "video": 21,
       "canali": 6,
-      "rapporto": 1.06,
+      "rapporto": 1.04,
       "misurati": 18
      },
      "es": {
-      "video": 85,
+      "video": 86,
       "canali": 12,
       "rapporto": 1.0,
       "misurati": 80
@@ -6578,9 +6578,9 @@
     }
    },
    "short": {
-    "video": 189,
+    "video": 188,
     "canali": 23,
-    "rapporto": 1.06,
+    "rapporto": 1.05,
     "misurati": 174,
     "lingue": {
      "it": {
@@ -6592,13 +6592,13 @@
      "es": {
       "video": 105,
       "canali": 12,
-      "rapporto": 1.1,
+      "rapporto": 1.09,
       "misurati": 101
      },
      "en": {
-      "video": 55,
+      "video": 54,
       "canali": 5,
-      "rapporto": 1.02,
+      "rapporto": 1.01,
       "misurati": 46
      },
      "de": {
@@ -6683,7 +6683,7 @@
     "video": 67,
     "canali": 9,
     "rapporto": 1.02,
-    "misurati": 57,
+    "misurati": 58,
     "lingue": {
      "it": {
       "video": 0,
@@ -6700,13 +6700,13 @@
      "en": {
       "video": 57,
       "canali": 3,
-      "rapporto": 1.08,
-      "misurati": 47
+      "rapporto": 1.07,
+      "misurati": 48
      },
      "de": {
       "video": 1,
       "canali": 1,
-      "rapporto": 0.53,
+      "rapporto": 0.54,
       "misurati": 1
      }
     }
@@ -6758,13 +6758,13 @@
      "it": {
       "video": 3,
       "canali": 2,
-      "rapporto": 0.84,
+      "rapporto": 0.82,
       "misurati": 2
      },
      "es": {
       "video": 22,
       "canali": 7,
-      "rapporto": 1.1,
+      "rapporto": 1.11,
       "misurati": 18
      },
      "en": {
@@ -6785,7 +6785,7 @@
     "video": 36,
     "canali": 14,
     "rapporto": 1.04,
-    "misurati": 33,
+    "misurati": 34,
     "lingue": {
      "it": {
       "video": 0,
@@ -6796,14 +6796,14 @@
      "es": {
       "video": 20,
       "canali": 9,
-      "rapporto": 1.1,
+      "rapporto": 1.09,
       "misurati": 20
      },
      "en": {
       "video": 11,
       "canali": 4,
-      "rapporto": 0.89,
-      "misurati": 9
+      "rapporto": 0.91,
+      "misurati": 10
      },
      "de": {
       "video": 5,
@@ -6860,7 +6860,7 @@
      "it": {
       "video": 15,
       "canali": 4,
-      "rapporto": 0.81,
+      "rapporto": 0.8,
       "misurati": 15
      },
      "es": {
@@ -6886,7 +6886,7 @@
    "short": {
     "video": 53,
     "canali": 11,
-    "rapporto": 1.02,
+    "rapporto": 1.01,
     "misurati": 49,
     "lingue": {
      "it": {
@@ -6898,7 +6898,7 @@
      "es": {
       "video": 27,
       "canali": 6,
-      "rapporto": 1.04,
+      "rapporto": 1.03,
       "misurati": 26
      },
      "en": {
@@ -6968,7 +6968,7 @@
      "es": {
       "video": 38,
       "canali": 9,
-      "rapporto": 1.54,
+      "rapporto": 1.55,
       "misurati": 36
      },
      "en": {
@@ -6988,19 +6988,19 @@
    "short": {
     "video": 61,
     "canali": 12,
-    "rapporto": 1.29,
+    "rapporto": 1.28,
     "misurati": 50,
     "lingue": {
      "it": {
       "video": 8,
       "canali": 2,
-      "rapporto": 2.26,
+      "rapporto": 2.27,
       "misurati": 6
      },
      "es": {
       "video": 31,
       "canali": 5,
-      "rapporto": 1.33,
+      "rapporto": 1.34,
       "misurati": 28
      },
      "en": {
@@ -7056,10 +7056,10 @@
    "it": "Negozi, viaggi e altri servizi",
    "es": "Tiendas, viajes y otros servicios",
    "lungo": {
-    "video": 100,
+    "video": 101,
     "canali": 25,
-    "rapporto": 1.08,
-    "misurati": 89,
+    "rapporto": 1.09,
+    "misurati": 90,
     "lingue": {
      "it": {
       "video": 8,
@@ -7070,11 +7070,11 @@
      "es": {
       "video": 55,
       "canali": 11,
-      "rapporto": 1.02,
-      "misurati": 47
+      "rapporto": 1.03,
+      "misurati": 48
      },
      "en": {
-      "video": 32,
+      "video": 33,
       "canali": 7,
       "rapporto": 1.12,
       "misurati": 31
@@ -7192,7 +7192,7 @@
    "short": {
     "video": 84,
     "canali": 16,
-    "rapporto": 1.1,
+    "rapporto": 1.11,
     "misurati": 79,
     "lingue": {
      "it": {
@@ -7204,7 +7204,7 @@
      "es": {
       "video": 76,
       "canali": 13,
-      "rapporto": 1.1,
+      "rapporto": 1.09,
       "misurati": 71
      },
      "en": {
@@ -7260,10 +7260,10 @@
    "it": "Fantasy, horror e fantascienza",
    "es": "Fantasía, terror y ciencia ficción",
    "lungo": {
-    "video": 122,
+    "video": 121,
     "canali": 28,
-    "rapporto": 0.98,
-    "misurati": 118,
+    "rapporto": 0.99,
+    "misurati": 117,
     "lingue": {
      "it": {
       "video": 9,
@@ -7272,10 +7272,10 @@
       "misurati": 9
      },
      "es": {
-      "video": 44,
+      "video": 43,
       "canali": 13,
-      "rapporto": 0.95,
-      "misurati": 43
+      "rapporto": 0.96,
+      "misurati": 42
      },
      "en": {
       "video": 66,
@@ -7306,7 +7306,7 @@
      "es": {
       "video": 68,
       "canali": 8,
-      "rapporto": 0.99,
+      "rapporto": 0.98,
       "misurati": 63
      },
      "en": {
@@ -7364,7 +7364,7 @@
    "lungo": {
     "video": 131,
     "canali": 23,
-    "rapporto": 0.98,
+    "rapporto": 0.99,
     "misurati": 119,
     "lingue": {
      "it": {
@@ -7376,7 +7376,7 @@
      "es": {
       "video": 29,
       "canali": 9,
-      "rapporto": 1.01,
+      "rapporto": 1.02,
       "misurati": 27
      },
      "en": {
@@ -7408,7 +7408,7 @@
      "es": {
       "video": 57,
       "canali": 10,
-      "rapporto": 1.02,
+      "rapporto": 1.01,
       "misurati": 53
      },
      "en": {
@@ -7464,26 +7464,26 @@
    "it": "A occhi chiusi",
    "es": "Con los ojos cerrados",
    "lungo": {
-    "video": 64,
-    "canali": 13,
+    "video": 67,
+    "canali": 14,
     "rapporto": 1.58,
     "misurati": 60,
     "lingue": {
      "it": {
-      "video": 17,
+      "video": 18,
       "canali": 4,
       "rapporto": 1.1,
       "misurati": 16
      },
      "es": {
-      "video": 14,
+      "video": 15,
       "canali": 4,
       "rapporto": 1.87,
       "misurati": 14
      },
      "en": {
-      "video": 32,
-      "canali": 4,
+      "video": 33,
+      "canali": 5,
       "rapporto": 1.66,
       "misurati": 29
      },
@@ -7510,7 +7510,7 @@
      "es": {
       "video": 6,
       "canali": 2,
-      "rapporto": 1.56,
+      "rapporto": 1.55,
       "misurati": 6
      },
      "en": {
@@ -7574,7 +7574,7 @@
      "it": {
       "video": 33,
       "canali": 5,
-      "rapporto": 1.19,
+      "rapporto": 1.18,
       "misurati": 31
      },
      "es": {
@@ -7600,13 +7600,13 @@
    "short": {
     "video": 31,
     "canali": 12,
-    "rapporto": 0.92,
+    "rapporto": 0.91,
     "misurati": 29,
     "lingue": {
      "it": {
       "video": 13,
       "canali": 3,
-      "rapporto": 0.92,
+      "rapporto": 0.91,
       "misurati": 13
      },
      "es": {
@@ -7670,13 +7670,13 @@
    "lungo": {
     "video": 214,
     "canali": 25,
-    "rapporto": 0.99,
+    "rapporto": 0.98,
     "misurati": 202,
     "lingue": {
      "it": {
       "video": 58,
       "canali": 6,
-      "rapporto": 1.0,
+      "rapporto": 0.99,
       "misurati": 53
      },
      "es": {
@@ -7700,22 +7700,22 @@
     }
    },
    "short": {
-    "video": 98,
+    "video": 97,
     "canali": 13,
-    "rapporto": 0.88,
-    "misurati": 94,
+    "rapporto": 0.85,
+    "misurati": 93,
     "lingue": {
      "it": {
       "video": 22,
       "canali": 3,
-      "rapporto": 0.74,
+      "rapporto": 0.73,
       "misurati": 21
      },
      "es": {
-      "video": 72,
+      "video": 71,
       "canali": 8,
-      "rapporto": 0.95,
-      "misurati": 71
+      "rapporto": 0.96,
+      "misurati": 70
      },
      "en": {
       "video": 4,
@@ -7770,25 +7770,25 @@
    "it": "Sussurri, soft spoken e inaudible",
    "es": "Susurros, soft spoken e inaudible",
    "lungo": {
-    "video": 309,
+    "video": 310,
     "canali": 30,
     "rapporto": 0.96,
-    "misurati": 283,
+    "misurati": 282,
     "lingue": {
      "it": {
-      "video": 112,
+      "video": 111,
       "canali": 9,
       "rapporto": 0.96,
-      "misurati": 103
+      "misurati": 102
      },
      "es": {
-      "video": 104,
+      "video": 105,
       "canali": 12,
-      "rapporto": 0.95,
+      "rapporto": 0.96,
       "misurati": 100
      },
      "en": {
-      "video": 93,
+      "video": 94,
       "canali": 9,
       "rapporto": 1.0,
       "misurati": 80
@@ -7804,7 +7804,7 @@
    "short": {
     "video": 110,
     "canali": 15,
-    "rapporto": 0.98,
+    "rapporto": 0.97,
     "misurati": 103,
     "lingue": {
      "it": {
@@ -7816,7 +7816,7 @@
      "es": {
       "video": 56,
       "canali": 8,
-      "rapporto": 1.07,
+      "rapporto": 1.06,
       "misurati": 55
      },
      "en": {
@@ -7872,22 +7872,22 @@
    "it": "Tapping, scratching e suoni di oggetti",
    "es": "Tapping, scratching y sonidos de objetos",
    "lungo": {
-    "video": 235,
+    "video": 234,
     "canali": 32,
     "rapporto": 0.97,
     "misurati": 211,
     "lingue": {
      "it": {
-      "video": 70,
+      "video": 69,
       "canali": 8,
-      "rapporto": 0.86,
-      "misurati": 63
+      "rapporto": 0.87,
+      "misurati": 62
      },
      "es": {
       "video": 91,
       "canali": 13,
-      "rapporto": 0.99,
-      "misurati": 83
+      "rapporto": 1.0,
+      "misurati": 84
      },
      "en": {
       "video": 66,
@@ -7904,10 +7904,10 @@
     }
    },
    "short": {
-    "video": 256,
+    "video": 255,
     "canali": 21,
     "rapporto": 1.01,
-    "misurati": 237,
+    "misurati": 236,
     "lingue": {
      "it": {
       "video": 45,
@@ -7916,10 +7916,10 @@
       "misurati": 45
      },
      "es": {
-      "video": 117,
+      "video": 116,
       "canali": 11,
-      "rapporto": 0.98,
-      "misurati": 106
+      "rapporto": 0.99,
+      "misurati": 105
      },
      "en": {
       "video": 88,
@@ -8014,7 +8014,7 @@
      "it": {
       "video": 14,
       "canali": 3,
-      "rapporto": 0.92,
+      "rapporto": 0.91,
       "misurati": 13
      },
      "es": {
@@ -8026,7 +8026,7 @@
      "en": {
       "video": 8,
       "canali": 4,
-      "rapporto": 0.85,
+      "rapporto": 0.84,
       "misurati": 7
      },
      "de": {
@@ -8110,8 +8110,8 @@
    "short": {
     "video": 25,
     "canali": 9,
-    "rapporto": 0.93,
-    "misurati": 23,
+    "rapporto": 0.9,
+    "misurati": 24,
     "lingue": {
      "it": {
       "video": 11,
@@ -8122,8 +8122,8 @@
      "es": {
       "video": 4,
       "canali": 4,
-      "rapporto": 0.93,
-      "misurati": 3
+      "rapporto": 0.73,
+      "misurati": 4
      },
      "en": {
       "video": 10,
@@ -8178,25 +8178,25 @@
    "it": "Attenzione personale e coccole",
    "es": "Atención personal y mimos",
    "lungo": {
-    "video": 375,
+    "video": 378,
     "canali": 33,
-    "rapporto": 0.95,
+    "rapporto": 0.94,
     "misurati": 343,
     "lingue": {
      "it": {
-      "video": 78,
+      "video": 79,
       "canali": 9,
-      "rapporto": 0.91,
+      "rapporto": 0.89,
       "misurati": 68
      },
      "es": {
-      "video": 198,
+      "video": 199,
       "canali": 14,
       "rapporto": 0.98,
       "misurati": 185
      },
      "en": {
-      "video": 87,
+      "video": 88,
       "canali": 8,
       "rapporto": 1.0,
       "misurati": 79
@@ -8210,10 +8210,10 @@
     }
    },
    "short": {
-    "video": 97,
+    "video": 96,
     "canali": 19,
-    "rapporto": 0.98,
-    "misurati": 93,
+    "rapporto": 0.97,
+    "misurati": 92,
     "lingue": {
      "it": {
       "video": 10,
@@ -8222,10 +8222,10 @@
       "misurati": 8
      },
      "es": {
-      "video": 55,
+      "video": 54,
       "canali": 11,
-      "rapporto": 0.93,
-      "misurati": 54
+      "rapporto": 0.96,
+      "misurati": 53
      },
      "en": {
       "video": 27,
@@ -8288,7 +8288,7 @@
      "it": {
       "video": 12,
       "canali": 4,
-      "rapporto": 1.05,
+      "rapporto": 1.04,
       "misurati": 11
      },
      "es": {
@@ -8326,7 +8326,7 @@
      "es": {
       "video": 5,
       "canali": 2,
-      "rapporto": 1.03,
+      "rapporto": 1.01,
       "misurati": 5
      },
      "en": {
@@ -8384,7 +8384,7 @@
    "lungo": {
     "video": 42,
     "canali": 20,
-    "rapporto": 0.95,
+    "rapporto": 0.94,
     "misurati": 41,
     "lingue": {
      "it": {
@@ -8402,7 +8402,7 @@
      "en": {
       "video": 9,
       "canali": 7,
-      "rapporto": 0.69,
+      "rapporto": 0.68,
       "misurati": 9
      },
      "de": {
@@ -8498,13 +8498,13 @@
      "es": {
       "video": 1,
       "canali": 1,
-      "rapporto": 1.28,
+      "rapporto": 1.29,
       "misurati": 1
      },
      "en": {
       "video": 11,
       "canali": 4,
-      "rapporto": 0.88,
+      "rapporto": 0.87,
       "misurati": 10
      },
      "de": {
@@ -8594,13 +8594,13 @@
      "it": {
       "video": 13,
       "canali": 7,
-      "rapporto": 0.83,
+      "rapporto": 0.81,
       "misurati": 13
      },
      "es": {
       "video": 15,
       "canali": 8,
-      "rapporto": 0.82,
+      "rapporto": 0.83,
       "misurati": 15
      },
      "en": {
@@ -8626,13 +8626,13 @@
      "it": {
       "video": 18,
       "canali": 4,
-      "rapporto": 1.19,
+      "rapporto": 1.18,
       "misurati": 18
      },
      "es": {
       "video": 39,
       "canali": 11,
-      "rapporto": 0.89,
+      "rapporto": 0.87,
       "misurati": 37
      },
      "en": {
@@ -8691,16 +8691,16 @@
     "video": 146,
     "canali": 30,
     "rapporto": 0.87,
-    "misurati": 141,
+    "misurati": 140,
     "lingue": {
      "it": {
-      "video": 65,
+      "video": 64,
       "canali": 8,
-      "rapporto": 0.91,
-      "misurati": 63
+      "rapporto": 0.93,
+      "misurati": 62
      },
      "es": {
-      "video": 53,
+      "video": 54,
       "canali": 12,
       "rapporto": 0.91,
       "misurati": 52
@@ -8722,19 +8722,19 @@
    "short": {
     "video": 64,
     "canali": 17,
-    "rapporto": 1.03,
+    "rapporto": 1.02,
     "misurati": 58,
     "lingue": {
      "it": {
-      "video": 11,
+      "video": 12,
       "canali": 5,
       "rapporto": 1.11,
       "misurati": 10
      },
      "es": {
-      "video": 48,
+      "video": 47,
       "canali": 11,
-      "rapporto": 0.95,
+      "rapporto": 0.93,
       "misurati": 43
      },
      "en": {
@@ -8790,19 +8790,19 @@
    "it": "Promessa di sonno",
    "es": "Promesa de sueño",
    "lungo": {
-    "video": 922,
+    "video": 925,
     "canali": 37,
     "rapporto": 1.01,
     "misurati": 847,
     "lingue": {
      "it": {
-      "video": 254,
+      "video": 255,
       "canali": 9,
       "rapporto": 0.99,
       "misurati": 236
      },
      "es": {
-      "video": 473,
+      "video": 474,
       "canali": 15,
       "rapporto": 1.0,
       "misurati": 433
@@ -8814,7 +8814,7 @@
       "misurati": 138
      },
      "de": {
-      "video": 43,
+      "video": 44,
       "canali": 3,
       "rapporto": 0.91,
       "misurati": 40
@@ -8822,21 +8822,21 @@
     }
    },
    "short": {
-    "video": 272,
+    "video": 271,
     "canali": 26,
-    "rapporto": 1.02,
-    "misurati": 243,
+    "rapporto": 1.0,
+    "misurati": 244,
     "lingue": {
      "it": {
       "video": 60,
       "canali": 5,
       "rapporto": 0.98,
-      "misurati": 52
+      "misurati": 53
      },
      "es": {
-      "video": 129,
+      "video": 128,
       "canali": 13,
-      "rapporto": 1.05,
+      "rapporto": 1.06,
       "misurati": 117
      },
      "en": {
@@ -8892,10 +8892,10 @@
    "it": "Rapidità promessa (in pochi minuti o secondi)",
    "es": "Rapidez prometida (en pocos minutos o segundos)",
    "lungo": {
-    "video": 175,
+    "video": 174,
     "canali": 23,
     "rapporto": 1.09,
-    "misurati": 159,
+    "misurati": 158,
     "lingue": {
      "it": {
       "video": 49,
@@ -8904,10 +8904,10 @@
       "misurati": 47
      },
      "es": {
-      "video": 90,
+      "video": 89,
       "canali": 8,
       "rapporto": 1.09,
-      "misurati": 84
+      "misurati": 83
      },
      "en": {
       "video": 21,
@@ -8938,7 +8938,7 @@
      "es": {
       "video": 26,
       "canali": 5,
-      "rapporto": 1.14,
+      "rapporto": 1.15,
       "misurati": 24
      },
      "en": {
@@ -9008,7 +9008,7 @@
      "es": {
       "video": 73,
       "canali": 11,
-      "rapporto": 1.31,
+      "rapporto": 1.32,
       "misurati": 64
      },
      "en": {
@@ -9098,14 +9098,14 @@
    "lungo": {
     "video": 14,
     "canali": 7,
-    "rapporto": 1.3,
-    "misurati": 13,
+    "rapporto": 1.31,
+    "misurati": 14,
     "lingue": {
      "it": {
       "video": 7,
       "canali": 3,
-      "rapporto": 1.16,
-      "misurati": 6
+      "rapporto": 1.3,
+      "misurati": 7
      },
      "es": {
       "video": 1,
@@ -9130,13 +9130,13 @@
    "short": {
     "video": 2,
     "canali": 1,
-    "rapporto": 0.76,
+    "rapporto": 0.75,
     "misurati": 2,
     "lingue": {
      "it": {
       "video": 2,
       "canali": 1,
-      "rapporto": 0.76,
+      "rapporto": 0.75,
       "misurati": 2
      },
      "es": {
@@ -9212,7 +9212,7 @@
      "es": {
       "video": 14,
       "canali": 8,
-      "rapporto": 1.06,
+      "rapporto": 1.07,
       "misurati": 13
      },
      "en": {
@@ -9232,8 +9232,8 @@
    "short": {
     "video": 61,
     "canali": 17,
-    "rapporto": 1.02,
-    "misurati": 51,
+    "rapporto": 1.03,
+    "misurati": 50,
     "lingue": {
      "it": {
       "video": 11,
@@ -9244,14 +9244,14 @@
      "es": {
       "video": 34,
       "canali": 10,
-      "rapporto": 0.93,
+      "rapporto": 0.91,
       "misurati": 30
      },
      "en": {
       "video": 9,
       "canali": 3,
-      "rapporto": 1.24,
-      "misurati": 9
+      "rapporto": 1.73,
+      "misurati": 8
      },
      "de": {
       "video": 7,
@@ -9302,7 +9302,7 @@
    "lungo": {
     "video": 136,
     "canali": 25,
-    "rapporto": 1.0,
+    "rapporto": 1.01,
     "misurati": 127,
     "lingue": {
      "it": {
@@ -9334,7 +9334,7 @@
    "short": {
     "video": 54,
     "canali": 14,
-    "rapporto": 0.96,
+    "rapporto": 0.95,
     "misurati": 53,
     "lingue": {
      "it": {
@@ -9346,7 +9346,7 @@
      "es": {
       "video": 35,
       "canali": 8,
-      "rapporto": 0.94,
+      "rapporto": 0.93,
       "misurati": 35
      },
      "en": {
@@ -9404,8 +9404,8 @@
    "lungo": {
     "video": 29,
     "canali": 11,
-    "rapporto": 1.05,
-    "misurati": 25,
+    "rapporto": 1.09,
+    "misurati": 26,
     "lingue": {
      "it": {
       "video": 2,
@@ -9416,8 +9416,8 @@
      "es": {
       "video": 23,
       "canali": 8,
-      "rapporto": 1.16,
-      "misurati": 19
+      "rapporto": 1.18,
+      "misurati": 20
      },
      "en": {
       "video": 3,
@@ -9448,7 +9448,7 @@
      "es": {
       "video": 17,
       "canali": 5,
-      "rapporto": 1.29,
+      "rapporto": 1.3,
       "misurati": 15
      },
      "en": {
@@ -9538,7 +9538,7 @@
    "short": {
     "video": 47,
     "canali": 12,
-    "rapporto": 0.9,
+    "rapporto": 0.89,
     "misurati": 39,
     "lingue": {
      "it": {
@@ -9550,7 +9550,7 @@
      "es": {
       "video": 35,
       "canali": 8,
-      "rapporto": 0.89,
+      "rapporto": 0.88,
       "misurati": 31
      },
      "en": {
@@ -9606,7 +9606,7 @@
    "it": "Feste e stagioni",
    "es": "Fiestas y estaciones",
    "lungo": {
-    "video": 84,
+    "video": 85,
     "canali": 25,
     "rapporto": 0.82,
     "misurati": 77,
@@ -9614,11 +9614,11 @@
      "it": {
       "video": 18,
       "canali": 6,
-      "rapporto": 0.78,
+      "rapporto": 0.77,
       "misurati": 18
      },
      "es": {
-      "video": 33,
+      "video": 34,
       "canali": 11,
       "rapporto": 0.85,
       "misurati": 31
@@ -9742,7 +9742,7 @@
    "short": {
     "video": 29,
     "canali": 5,
-    "rapporto": 0.8,
+    "rapporto": 0.79,
     "misurati": 24,
     "lingue": {
      "it": {
@@ -9754,13 +9754,13 @@
      "es": {
       "video": 6,
       "canali": 3,
-      "rapporto": 1.28,
+      "rapporto": 1.27,
       "misurati": 5
      },
      "en": {
       "video": 23,
       "canali": 2,
-      "rapporto": 0.78,
+      "rapporto": 0.77,
       "misurati": 19
      },
      "de": {
@@ -9806,8 +9806,8 @@
   }
  ],
  "titoli_senza_tema": {
-  "lungo": 262,
-  "short": 957,
+  "lungo": 263,
+  "short": 956,
   "live": 53
  }
 }
