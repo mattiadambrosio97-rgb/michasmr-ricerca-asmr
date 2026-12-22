@@ -1,10 +1,10 @@
 {
- "ultima_lettura": "2026-12-21T12:30+0100",
+ "ultima_lettura": "2026-12-22T11:59+0100",
  "prima_fotografia": "2026-12-08",
  "periodo": {
   "dal": "2026-12-08",
-  "al": "2026-12-21",
-  "giorni": 13
+  "al": "2026-12-22",
+  "giorni": 14
  },
  "canali": [
   {
@@ -15,25 +15,25 @@
    "mercato": "Italia",
    "gruppo": "mich",
    "approfondire": "no",
-   "iscritti": "21900",
+   "iscritti": "22200",
    "video_formato": {
-    "lungo": 108,
+    "lungo": 109,
     "short": 91,
     "live": 0
    },
    "periodo": {
-    "lungo": 87222,
-    "short": 495614,
+    "lungo": 95135,
+    "short": 558497,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 105503,
-     "video": 8
+     "views": 110942,
+     "video": 9
     },
     "short": {
-     "views": 605708,
-     "video": 9
+     "views": 461064,
+     "video": 8
     },
     "live": {
      "views": 0,
@@ -41,7 +41,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 14656,
+    "mediana": 14680.5,
     "n": 0,
     "top": null
    },
@@ -57,22 +57,22 @@
    "approfondire": "sì",
    "iscritti": "1290000",
    "video_formato": {
-    "lungo": 1077,
+    "lungo": 1078,
     "short": 182,
     "live": 33
    },
    "periodo": {
-    "lungo": 1252795,
-    "short": 566841,
-    "live": 717
+    "lungo": 1369455,
+    "short": 609019,
+    "live": 761
    },
    "usciti_30": {
     "lungo": {
-     "views": 817140,
-     "video": 4
+     "views": 871131,
+     "video": 5
     },
     "short": {
-     "views": 160831,
+     "views": 163832,
      "video": 1
     },
     "live": {
@@ -81,14 +81,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 245839,
+    "mediana": 245958,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 2637,
-    "medio": 5274,
-    "alto": 7911
+    "basso": 2917,
+    "medio": 5834,
+    "alto": 8750
    }
   },
   {
@@ -106,13 +106,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 178323,
-    "short": 2332,
+    "lungo": 189934,
+    "short": 2532,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 96990,
+     "views": 98806,
      "video": 8
     },
     "short": {
@@ -125,7 +125,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 12957.5,
+    "mediana": 12963.5,
     "n": 2,
     "top": {
      "video": "d5lgtKmozS8",
@@ -134,9 +134,9 @@
     }
    },
    "guadagni": {
-    "basso": 362,
-    "medio": 725,
-    "alto": 1087
+    "basso": 387,
+    "medio": 774,
+    "alto": 1160
    }
   },
   {
@@ -154,13 +154,13 @@
     "live": 5
    },
    "periodo": {
-    "lungo": 61582,
-    "short": 6611,
-    "live": 230
+    "lungo": 65980,
+    "short": 7082,
+    "live": 261
    },
    "usciti_30": {
     "lungo": {
-     "views": 56800,
+     "views": 57677,
      "video": 3
     },
     "short": {
@@ -173,14 +173,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 25961.5,
+    "mediana": 26018.0,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 103,
-    "medio": 206,
-    "alto": 309
+    "basso": 110,
+    "medio": 220,
+    "alto": 331
    }
   },
   {
@@ -193,22 +193,22 @@
    "approfondire": "no",
    "iscritti": "109000",
    "video_formato": {
-    "lungo": 756,
+    "lungo": 757,
     "short": 365,
     "live": 0
    },
    "periodo": {
-    "lungo": 472733,
-    "short": 180799,
+    "lungo": 516278,
+    "short": 194822,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 497685,
-     "video": 16
+     "views": 528294,
+     "video": 17
     },
     "short": {
-     "views": 28561,
+     "views": 29084,
      "video": 1
     },
     "live": {
@@ -217,7 +217,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 28748.5,
+    "mediana": 28968.0,
     "n": 10,
     "top": {
      "video": "X4trgFGt-hM",
@@ -226,9 +226,9 @@
     }
    },
    "guadagni": {
-    "basso": 886,
-    "medio": 1772,
-    "alto": 2658
+    "basso": 973,
+    "medio": 1945,
+    "alto": 2918
    }
   },
   {
@@ -246,17 +246,17 @@
     "live": 1
    },
    "periodo": {
-    "lungo": 261523,
-    "short": 7929,
-    "live": 71
+    "lungo": 283806,
+    "short": 8444,
+    "live": 74
    },
    "usciti_30": {
     "lungo": {
-     "views": 238989,
+     "views": 250866,
      "video": 9
     },
     "short": {
-     "views": 18884,
+     "views": 18962,
      "video": 3
     },
     "live": {
@@ -265,7 +265,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 28398,
+    "mediana": 28449,
     "n": 1,
     "top": {
      "video": "bjByXvdx59U",
@@ -274,9 +274,9 @@
     }
    },
    "guadagni": {
-    "basso": 533,
-    "medio": 1065,
-    "alto": 1598
+    "basso": 585,
+    "medio": 1169,
+    "alto": 1754
    }
   },
   {
@@ -294,8 +294,8 @@
     "live": 1
    },
    "periodo": {
-    "lungo": 50312,
-    "short": 56619,
+    "lungo": 54251,
+    "short": 60327,
     "live": 0
    },
    "usciti_30": {
@@ -313,14 +313,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 22731,
+    "mediana": 22763,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 104,
-    "medio": 209,
-    "alto": 313
+    "basso": 113,
+    "medio": 225,
+    "alto": 338
    }
   },
   {
@@ -331,24 +331,24 @@
    "mercato": "Italia",
    "gruppo": "principale",
    "approfondire": "sì",
-   "iscritti": "50000",
+   "iscritti": "50100",
    "video_formato": {
-    "lungo": 27,
+    "lungo": 28,
     "short": 139,
     "live": 0
    },
    "periodo": {
-    "lungo": 53467,
-    "short": 1821900,
+    "lungo": 61635,
+    "short": 1910165,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 68638,
-     "video": 2
+     "views": 75136,
+     "video": 3
     },
     "short": {
-     "views": 2574591,
+     "views": 2630427,
      "video": 15
     },
     "live": {
@@ -357,14 +357,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 34588.5,
+    "mediana": 34676.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 90,
-    "medio": 180,
-    "alto": 270
+    "basso": 104,
+    "medio": 207,
+    "alto": 311
    }
   },
   {
@@ -377,22 +377,22 @@
    "approfondire": "sì",
    "iscritti": "38800",
    "video_formato": {
-    "lungo": 490,
+    "lungo": 491,
     "short": 147,
     "live": 3
    },
    "periodo": {
-    "lungo": 41466,
-    "short": 9891,
-    "live": 11
+    "lungo": 45536,
+    "short": 10163,
+    "live": 13
    },
    "usciti_30": {
     "lungo": {
-     "views": 43755,
-     "video": 8
+     "views": 46350,
+     "video": 9
     },
     "short": {
-     "views": 6397,
+     "views": 6465,
      "video": 3
     },
     "live": {
@@ -401,7 +401,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 5147,
+    "mediana": 5159,
     "n": 7,
     "top": {
      "video": "ZOgLG8Xzihg",
@@ -410,9 +410,9 @@
     }
    },
    "guadagni": {
-    "basso": 92,
-    "medio": 184,
-    "alto": 276
+    "basso": 103,
+    "medio": 205,
+    "alto": 308
    }
   },
   {
@@ -430,13 +430,13 @@
     "live": 13
    },
    "periodo": {
-    "lungo": 82530,
-    "short": 3652,
-    "live": 37
+    "lungo": 90143,
+    "short": 3900,
+    "live": 38
    },
    "usciti_30": {
     "lungo": {
-     "views": 81333,
+     "views": 86078,
      "video": 6
     },
     "short": {
@@ -449,14 +449,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 11255,
+    "mediana": 11299,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 134,
-    "medio": 269,
-    "alto": 403
+    "basso": 147,
+    "medio": 294,
+    "alto": 441
    }
   },
   {
@@ -469,22 +469,22 @@
    "approfondire": "no",
    "iscritti": "49500",
    "video_formato": {
-    "lungo": 639,
+    "lungo": 640,
     "short": 97,
     "live": 158
    },
    "periodo": {
-    "lungo": 86936,
-    "short": 40060,
-    "live": 119
+    "lungo": 97149,
+    "short": 42953,
+    "live": 130
    },
    "usciti_30": {
     "lungo": {
-     "views": 90985,
-     "video": 7
+     "views": 98452,
+     "video": 8
     },
     "short": {
-     "views": 34875,
+     "views": 35860,
      "video": 4
     },
     "live": {
@@ -493,7 +493,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 10151,
+    "mediana": 10159,
     "n": 1,
     "top": {
      "video": "XmpNS6siJCw",
@@ -502,9 +502,9 @@
     }
    },
    "guadagni": {
-    "basso": 146,
-    "medio": 292,
-    "alto": 439
+    "basso": 169,
+    "medio": 337,
+    "alto": 506
    }
   },
   {
@@ -522,13 +522,13 @@
     "live": 1
    },
    "periodo": {
-    "lungo": 39521,
+    "lungo": 42770,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 54141,
+     "views": 56395,
      "video": 12
     },
     "short": {
@@ -541,18 +541,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 4803.5,
+    "mediana": 4857,
     "n": 1,
     "top": {
      "video": "ywYdyKd7qoE",
      "titolo": "ASMR TUTTA LA VERITÀ SULLA MIA RELAZIONE 👩🏻‍❤️‍👨🏻| CAR VLOG",
-     "volte": 3.1
+     "volte": 3.0
     }
    },
    "guadagni": {
-    "basso": 64,
-    "medio": 128,
-    "alto": 193
+    "basso": 70,
+    "medio": 139,
+    "alto": 209
    }
   },
   {
@@ -566,22 +566,22 @@
    "iscritti": "14300",
    "video_formato": {
     "lungo": 175,
-    "short": 142,
+    "short": 148,
     "live": 0
    },
    "periodo": {
-    "lungo": 44757,
-    "short": 52274,
+    "lungo": 47161,
+    "short": 59117,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 65929,
+     "views": 67490,
      "video": 13
     },
     "short": {
-     "views": 50119,
-     "video": 43
+     "views": 56618,
+     "video": 49
     },
     "live": {
      "views": 0,
@@ -589,7 +589,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 3912.0,
+    "mediana": 3901,
     "n": 5,
     "top": {
      "video": "6d-A6O6cLrs",
@@ -598,9 +598,9 @@
     }
    },
    "guadagni": {
-    "basso": 73,
-    "medio": 145,
-    "alto": 218
+    "basso": 76,
+    "medio": 153,
+    "alto": 229
    }
   },
   {
@@ -614,22 +614,22 @@
    "iscritti": "6760000",
    "video_formato": {
     "lungo": 1119,
-    "short": 785,
+    "short": 786,
     "live": 104
    },
    "periodo": {
-    "lungo": 3043051,
-    "short": 21273171,
-    "live": 18920
+    "lungo": 3297946,
+    "short": 23041620,
+    "live": 20333
    },
    "usciti_30": {
     "lungo": {
-     "views": 1254344,
+     "views": 1327384,
      "video": 7
     },
     "short": {
-     "views": 7646197,
-     "video": 13
+     "views": 8129135,
+     "video": 14
     },
     "live": {
      "views": 0,
@@ -637,7 +637,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 259708,
+    "mediana": 259798,
     "n": 6,
     "top": {
      "video": "lAGZ9Dmx7F0",
@@ -646,9 +646,9 @@
     }
    },
    "guadagni": {
-    "basso": 1953,
-    "medio": 3907,
-    "alto": 5860
+    "basso": 2117,
+    "medio": 4234,
+    "alto": 6351
    }
   },
   {
@@ -662,21 +662,21 @@
    "iscritti": "2290000",
    "video_formato": {
     "lungo": 764,
-    "short": 565,
+    "short": 566,
     "live": 181
    },
    "periodo": {
-    "lungo": 1505485,
-    "short": 6971982,
-    "live": 2458
+    "lungo": 1613590,
+    "short": 7552945,
+    "live": 2583
    },
    "usciti_30": {
     "lungo": {
-     "views": 1027078,
+     "views": 1073972,
      "video": 6
     },
     "short": {
-     "views": 5369982,
+     "views": 2504499,
      "video": 13
     },
     "live": {
@@ -685,7 +685,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 164362.0,
+    "mediana": 164710.5,
     "n": 1,
     "top": {
      "video": "yIwFf8r8pBA",
@@ -694,9 +694,9 @@
     }
    },
    "guadagni": {
-    "basso": 830,
-    "medio": 1661,
-    "alto": 2491
+    "basso": 891,
+    "medio": 1782,
+    "alto": 2673
    }
   },
   {
@@ -710,22 +710,22 @@
    "iscritti": "1850000",
    "video_formato": {
     "lungo": 781,
-    "short": 107,
+    "short": 108,
     "live": 3
    },
    "periodo": {
-    "lungo": 2856394,
-    "short": 3297659,
-    "live": 2038
+    "lungo": 3055648,
+    "short": 3467657,
+    "live": 2281
    },
    "usciti_30": {
     "lungo": {
-     "views": 2317139,
+     "views": 2390504,
      "video": 11
     },
     "short": {
-     "views": 6022548,
-     "video": 11
+     "views": 6100460,
+     "video": 12
     },
     "live": {
      "views": 0,
@@ -733,7 +733,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 231688,
+    "mediana": 231752,
     "n": 4,
     "top": {
      "video": "FbLDdAJpcXY",
@@ -742,9 +742,9 @@
     }
    },
    "guadagni": {
-    "basso": 1502,
-    "medio": 3005,
-    "alto": 4507
+    "basso": 1605,
+    "medio": 3210,
+    "alto": 4815
    }
   },
   {
@@ -755,25 +755,25 @@
    "mercato": "LATAM",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "1600000",
+   "iscritti": "1610000",
    "video_formato": {
     "lungo": 952,
     "short": 910,
     "live": 19
    },
    "periodo": {
-    "lungo": 1398649,
-    "short": 3860193,
-    "live": 1965
+    "lungo": 1506634,
+    "short": 4135703,
+    "live": 2138
    },
    "usciti_30": {
     "lungo": {
-     "views": 461954,
-     "video": 8
+     "views": 295524,
+     "video": 7
     },
     "short": {
-     "views": 922796,
-     "video": 9
+     "views": 719390,
+     "video": 8
     },
     "live": {
      "views": 0,
@@ -781,18 +781,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 60624,
-    "n": 17,
+    "mediana": 60653,
+    "n": 18,
     "top": {
      "video": "28X40kDOuKw",
      "titolo": "ASMR REALISTA 🌙 TU ROOMIE te HACE DE TODO para DORMIR 💗 I Skincare, Cabello, Masaje",
-     "volte": 12.3
+     "volte": 12.4
     }
    },
    "guadagni": {
-    "basso": 754,
-    "medio": 1509,
-    "alto": 2263
+    "basso": 814,
+    "medio": 1628,
+    "alto": 2443
    }
   },
   {
@@ -806,22 +806,22 @@
    "iscritti": "873000",
    "video_formato": {
     "lungo": 800,
-    "short": 318,
+    "short": 319,
     "live": 18
    },
    "periodo": {
-    "lungo": 444986,
-    "short": 566056,
-    "live": 194
+    "lungo": 474259,
+    "short": 600092,
+    "live": 214
    },
    "usciti_30": {
     "lungo": {
-     "views": 274987,
-     "video": 6
+     "views": 240787,
+     "video": 5
     },
     "short": {
-     "views": 186188,
-     "video": 5
+     "views": 193659,
+     "video": 6
     },
     "live": {
      "views": 0,
@@ -829,7 +829,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 55581,
+    "mediana": 55641,
     "n": 1,
     "top": {
      "video": "74DZ5wvrc7k",
@@ -838,9 +838,9 @@
     }
    },
    "guadagni": {
-    "basso": 252,
-    "medio": 505,
-    "alto": 757
+    "basso": 269,
+    "medio": 538,
+    "alto": 806
    }
   },
   {
@@ -851,24 +851,24 @@
    "mercato": "LATAM",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "797000",
+   "iscritti": "798000",
    "video_formato": {
     "lungo": 709,
-    "short": 933,
+    "short": 934,
     "live": 22
    },
    "periodo": {
-    "lungo": 1662712,
-    "short": 2255375,
-    "live": 3283
+    "lungo": 1784119,
+    "short": 2392400,
+    "live": 3502
    },
    "usciti_30": {
     "lungo": {
-     "views": 1136079,
+     "views": 1181144,
      "video": 8
     },
     "short": {
-     "views": 2412506,
+     "views": 2356431,
      "video": 14
     },
     "live": {
@@ -877,7 +877,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 196648.0,
+    "mediana": 196883.0,
     "n": 1,
     "top": {
      "video": "p2BtxXA-85I",
@@ -886,9 +886,9 @@
     }
    },
    "guadagni": {
-    "basso": 1079,
-    "medio": 2158,
-    "alto": 3237
+    "basso": 1153,
+    "medio": 2306,
+    "alto": 3459
    }
   },
   {
@@ -906,17 +906,17 @@
     "live": 4
    },
    "periodo": {
-    "lungo": 1132626,
-    "short": 1325146,
-    "live": 479
+    "lungo": 1218472,
+    "short": 1402361,
+    "live": 519
    },
    "usciti_30": {
     "lungo": {
-     "views": 649241,
+     "views": 676533,
      "video": 6
     },
     "short": {
-     "views": 450107,
+     "views": 459644,
      "video": 4
     },
     "live": {
@@ -925,7 +925,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 115688.0,
+    "mediana": 115892.0,
     "n": 5,
     "top": {
      "video": "5GPSeoWguo0",
@@ -934,9 +934,9 @@
     }
    },
    "guadagni": {
-    "basso": 532,
-    "medio": 1063,
-    "alto": 1595
+    "basso": 572,
+    "medio": 1144,
+    "alto": 1716
    }
   },
   {
@@ -954,17 +954,17 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 832292,
-    "short": 1215217,
+    "lungo": 880639,
+    "short": 1306741,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 680836,
+     "views": 698956,
      "video": 6
     },
     "short": {
-     "views": 656863,
+     "views": 681162,
      "video": 2
     },
     "live": {
@@ -973,7 +973,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 141056.0,
+    "mediana": 141227.0,
     "n": 4,
     "top": {
      "video": "tU-hZLL61gI",
@@ -982,9 +982,9 @@
     }
    },
    "guadagni": {
-    "basso": 452,
-    "medio": 904,
-    "alto": 1355
+    "basso": 478,
+    "medio": 957,
+    "alto": 1435
    }
   },
   {
@@ -995,25 +995,25 @@
    "mercato": "LATAM",
    "gruppo": "principale",
    "approfondire": "sì",
-   "iscritti": "237000",
+   "iscritti": "238000",
    "video_formato": {
     "lungo": 369,
-    "short": 414,
+    "short": 415,
     "live": 18
    },
    "periodo": {
-    "lungo": 484677,
-    "short": 3599366,
-    "live": 480
+    "lungo": 521614,
+    "short": 3859462,
+    "live": 508
    },
    "usciti_30": {
     "lungo": {
-     "views": 498632,
-     "video": 10
+     "views": 469943,
+     "video": 9
     },
     "short": {
-     "views": 1690289,
-     "video": 17
+     "views": 1776461,
+     "video": 18
     },
     "live": {
      "views": 0,
@@ -1021,7 +1021,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 45465.5,
+    "mediana": 45471,
     "n": 6,
     "top": {
      "video": "47Eg--12L4U",
@@ -1030,9 +1030,9 @@
     }
    },
    "guadagni": {
-    "basso": 227,
-    "medio": 454,
-    "alto": 681
+    "basso": 244,
+    "medio": 488,
+    "alto": 732
    }
   },
   {
@@ -1050,13 +1050,13 @@
     "live": 5
    },
    "periodo": {
-    "lungo": 180687,
-    "short": 22672,
-    "live": 32
+    "lungo": 196331,
+    "short": 24231,
+    "live": 34
    },
    "usciti_30": {
     "lungo": {
-     "views": 63693,
+     "views": 70401,
      "video": 2
     },
     "short": {
@@ -1069,18 +1069,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 22754,
+    "mediana": 22762,
     "n": 2,
     "top": {
      "video": "cG-bsp-DQ2o",
      "titolo": "ASMR +2 HORAS DE LIMPIEZA FACIAL RELAJANTE / MASAJES FACIALES / DUERME PROFUNDO",
-     "volte": 5.4
+     "volte": 5.5
     }
    },
    "guadagni": {
-    "basso": 124,
-    "medio": 247,
-    "alto": 371
+    "basso": 135,
+    "medio": 269,
+    "alto": 404
    }
   },
   {
@@ -1098,13 +1098,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 304332,
+    "lungo": 330419,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 87789,
+     "views": 97569,
      "video": 2
     },
     "short": {
@@ -1117,7 +1117,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 131245.0,
+    "mediana": 131377.0,
     "n": 5,
     "top": {
      "video": "j_FQMl3isoU",
@@ -1126,9 +1126,9 @@
     }
    },
    "guadagni": {
-    "basso": 156,
-    "medio": 312,
-    "alto": 468
+    "basso": 169,
+    "medio": 339,
+    "alto": 508
    }
   },
   {
@@ -1139,25 +1139,25 @@
    "mercato": "LATAM",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "99200",
+   "iscritti": "99400",
    "video_formato": {
     "lungo": 26,
-    "short": 17,
+    "short": 18,
     "live": 0
    },
    "periodo": {
-    "lungo": 266451,
-    "short": 172599,
+    "lungo": 311498,
+    "short": 201715,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 124991,
+     "views": 151814,
      "video": 2
     },
     "short": {
-     "views": 182129,
-     "video": 4
+     "views": 204713,
+     "video": 5
     },
     "live": {
      "views": 0,
@@ -1165,7 +1165,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 168080.0,
+    "mediana": 168881.0,
     "n": 1,
     "top": {
      "video": "nMc30HIcLQQ",
@@ -1174,9 +1174,9 @@
     }
    },
    "guadagni": {
-    "basso": 114,
-    "medio": 229,
-    "alto": 343
+    "basso": 134,
+    "medio": 267,
+    "alto": 401
    }
   },
   {
@@ -1194,17 +1194,17 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 147514,
-    "short": 4943,
+    "lungo": 156231,
+    "short": 5302,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 18921,
+     "views": 19116,
      "video": 2
     },
     "short": {
-     "views": 1079,
+     "views": 1101,
      "video": 1
     },
     "live": {
@@ -1213,18 +1213,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 26933.5,
+    "mediana": 26791,
     "n": 12,
     "top": {
      "video": "z9Gy9S7VNTg",
      "titolo": "ASMR Mouth Sounds e Inaudible para DORMIR 💤",
-     "volte": 20.9
+     "volte": 21.0
     }
    },
    "guadagni": {
-    "basso": 70,
-    "medio": 140,
-    "alto": 209
+    "basso": 74,
+    "medio": 148,
+    "alto": 222
    }
   },
   {
@@ -1242,13 +1242,13 @@
     "live": 92
    },
    "periodo": {
-    "lungo": 120468,
-    "short": 29508,
-    "live": 1530
+    "lungo": 128422,
+    "short": 31763,
+    "live": 1604
    },
    "usciti_30": {
     "lungo": {
-     "views": 84919,
+     "views": 86084,
      "video": 1
     },
     "short": {
@@ -1261,14 +1261,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 76015,
+    "mediana": 76134,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 80,
-    "medio": 161,
-    "alto": 241
+    "basso": 86,
+    "medio": 171,
+    "alto": 257
    }
   },
   {
@@ -1286,13 +1286,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 375046,
+    "lungo": 406932,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 464116,
+     "views": 480469,
      "video": 4
     },
     "short": {
@@ -1305,14 +1305,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 127031.0,
+    "mediana": 127274.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 162,
-    "medio": 324,
-    "alto": 486
+    "basso": 176,
+    "medio": 352,
+    "alto": 528
    }
   },
   {
@@ -1325,31 +1325,31 @@
    "approfondire": "no",
    "iscritti": "135000",
    "video_formato": {
-    "lungo": 541,
+    "lungo": 542,
     "short": 142,
-    "live": 280
+    "live": 281
    },
    "periodo": {
-    "lungo": 339611,
-    "short": 20584,
-    "live": 13816
+    "lungo": 379955,
+    "short": 22668,
+    "live": 14138
    },
    "usciti_30": {
     "lungo": {
-     "views": 267348,
-     "video": 7
+     "views": 290891,
+     "video": 8
     },
     "short": {
      "views": 0,
      "video": 0
     },
     "live": {
-     "views": 36670,
-     "video": 10
+     "views": 31286,
+     "video": 9
     }
    },
    "fuori_scala": {
-    "mediana": 27605,
+    "mediana": 27761.5,
     "n": 16,
     "top": {
      "video": "FRjK_0EL1yw",
@@ -1358,9 +1358,9 @@
     }
    },
    "guadagni": {
-    "basso": 152,
-    "medio": 305,
-    "alto": 457
+    "basso": 170,
+    "medio": 340,
+    "alto": 510
    }
   },
   {
@@ -1373,31 +1373,31 @@
    "approfondire": "no",
    "iscritti": "132000",
    "video_formato": {
-    "lungo": 585,
-    "short": 437,
-    "live": 214
+    "lungo": 586,
+    "short": 438,
+    "live": 215
    },
    "periodo": {
-    "lungo": 75666,
-    "short": 806034,
-    "live": 16779
+    "lungo": 81838,
+    "short": 916569,
+    "live": 26582
    },
    "usciti_30": {
     "lungo": {
-     "views": 78598,
+     "views": 76683,
      "video": 9
     },
     "short": {
-     "views": 878997,
-     "video": 26
+     "views": 982528,
+     "video": 27
     },
     "live": {
-     "views": 23739,
-     "video": 14
+     "views": 33523,
+     "video": 15
     }
    },
    "fuori_scala": {
-    "mediana": 12662,
+    "mediana": 12691,
     "n": 5,
     "top": {
      "video": "Opy4-qfqG7c",
@@ -1406,9 +1406,9 @@
     }
    },
    "guadagni": {
-    "basso": 41,
-    "medio": 81,
-    "alto": 122
+    "basso": 44,
+    "medio": 87,
+    "alto": 131
    }
   },
   {
@@ -1419,20 +1419,20 @@
    "mercato": "LATAM",
    "gruppo": "riserva",
    "approfondire": "no",
-   "iscritti": "58100",
+   "iscritti": "58200",
    "video_formato": {
     "lungo": 80,
     "short": 1,
     "live": 1
    },
    "periodo": {
-    "lungo": 141948,
-    "short": 180,
-    "live": 32
+    "lungo": 151553,
+    "short": 197,
+    "live": 34
    },
    "usciti_30": {
     "lungo": {
-     "views": 10746,
+     "views": 11310,
      "video": 1
     },
     "short": {
@@ -1445,7 +1445,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 33918,
+    "mediana": 33977,
     "n": 5,
     "top": {
      "video": "dV52Uykme_Q",
@@ -1454,9 +1454,9 @@
     }
    },
    "guadagni": {
-    "basso": 64,
-    "medio": 128,
-    "alto": 192
+    "basso": 68,
+    "medio": 136,
+    "alto": 205
    }
   },
   {
@@ -1474,17 +1474,17 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 1255932,
-    "short": 699152,
+    "lungo": 1352145,
+    "short": 749688,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 626170,
+     "views": 661959,
      "video": 4
     },
     "short": {
-     "views": 40298,
+     "views": 41407,
      "video": 1
     },
     "live": {
@@ -1493,7 +1493,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 273365.5,
+    "mediana": 273489.0,
     "n": 1,
     "top": {
      "video": "FEcQSb6jwX0",
@@ -1502,9 +1502,9 @@
     }
    },
    "guadagni": {
-    "basso": 3182,
-    "medio": 6363,
-    "alto": 9545
+    "basso": 3427,
+    "medio": 6854,
+    "alto": 10281
    }
   },
   {
@@ -1515,24 +1515,24 @@
    "mercato": "Spagna",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "174000",
+   "iscritti": "175000",
    "video_formato": {
     "lungo": 39,
     "short": 48,
     "live": 0
    },
    "periodo": {
-    "lungo": 604732,
-    "short": 4443292,
+    "lungo": 658577,
+    "short": 4731409,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 335292,
+     "views": 357315,
      "video": 3
     },
     "short": {
-     "views": 824894,
+     "views": 882967,
      "video": 4
     },
     "live": {
@@ -1541,14 +1541,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 198366.0,
+    "mediana": 199149.0,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 992,
-    "medio": 1984,
-    "alto": 2977
+    "basso": 1081,
+    "medio": 2162,
+    "alto": 3243
    }
   },
   {
@@ -1562,21 +1562,21 @@
    "iscritti": "5220000",
    "video_formato": {
     "lungo": 1235,
-    "short": 814,
+    "short": 815,
     "live": 25
    },
    "periodo": {
-    "lungo": 3125723,
-    "short": 2603435,
-    "live": 4168
+    "lungo": 3350651,
+    "short": 2818608,
+    "live": 4511
    },
    "usciti_30": {
     "lungo": {
-     "views": 1173694,
+     "views": 1192119,
      "video": 4
     },
     "short": {
-     "views": 2642679,
+     "views": 2695758,
      "video": 29
     },
     "live": {
@@ -1585,14 +1585,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 436372.0,
+    "mediana": 436735.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 13143,
-    "medio": 26251,
-    "alto": 39394
+    "basso": 14082,
+    "medio": 28128,
+    "alto": 42210
    }
   },
   {
@@ -1605,19 +1605,19 @@
    "approfondire": "no",
    "iscritti": "2450000",
    "video_formato": {
-    "lungo": 860,
+    "lungo": 861,
     "short": 17,
     "live": 1
    },
    "periodo": {
-    "lungo": 3268438,
-    "short": 38362,
-    "live": 180
+    "lungo": 3597643,
+    "short": 41633,
+    "live": 188
    },
    "usciti_30": {
     "lungo": {
-     "views": 1914002,
-     "video": 5
+     "views": 2059656,
+     "video": 6
     },
     "short": {
      "views": 0,
@@ -1629,14 +1629,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 549761,
+    "mediana": 550175,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 15321,
-    "medio": 30602,
-    "alto": 45923
+    "basso": 16739,
+    "medio": 33434,
+    "alto": 50174
    }
   },
   {
@@ -1647,25 +1647,25 @@
    "mercato": "USA",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "778000",
+   "iscritti": "779000",
    "video_formato": {
     "lungo": 230,
-    "short": 102,
+    "short": 103,
     "live": 0
    },
    "periodo": {
-    "lungo": 442779,
-    "short": 1192087,
+    "lungo": 493979,
+    "short": 1315964,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 332969,
+     "views": 367018,
      "video": 2
     },
     "short": {
-     "views": 218069,
-     "video": 1
+     "views": 248863,
+     "video": 2
     },
     "live": {
      "views": 0,
@@ -1673,14 +1673,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 188572,
+    "mediana": 188798,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 1645,
-    "medio": 3285,
-    "alto": 4929
+    "basso": 1834,
+    "medio": 3664,
+    "alto": 5499
    }
   },
   {
@@ -1694,21 +1694,21 @@
    "iscritti": "686000",
    "video_formato": {
     "lungo": 786,
-    "short": 680,
+    "short": 681,
     "live": 1
    },
    "periodo": {
-    "lungo": 2595945,
-    "short": 2358847,
-    "live": 182
+    "lungo": 2809502,
+    "short": 2540069,
+    "live": 187
    },
    "usciti_30": {
     "lungo": {
-     "views": 1776825,
+     "views": 1851424,
      "video": 9
     },
     "short": {
-     "views": 2281351,
+     "views": 2217009,
      "video": 20
     },
     "live": {
@@ -1717,7 +1717,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 240422.5,
+    "mediana": 240620.5,
     "n": 3,
     "top": {
      "video": "HEB44D2_AG0",
@@ -1726,9 +1726,9 @@
     }
    },
    "guadagni": {
-    "basso": 15300,
-    "medio": 30559,
-    "alto": 45859
+    "basso": 16510,
+    "medio": 32976,
+    "alto": 49486
    }
   },
   {
@@ -1739,21 +1739,21 @@
    "mercato": "USA",
    "gruppo": "principale",
    "approfondire": "no",
-   "iscritti": "26800",
+   "iscritti": "26900",
    "video_formato": {
-    "lungo": 112,
+    "lungo": 113,
     "short": 0,
     "live": 0
    },
    "periodo": {
-    "lungo": 577408,
+    "lungo": 599868,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 171630,
-     "video": 17
+     "views": 175966,
+     "video": 18
     },
     "short": {
      "views": 0,
@@ -1765,18 +1765,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 7786,
+    "mediana": 7790,
     "n": 24,
     "top": {
      "video": "vLqmCeJSDQU",
      "titolo": "ASMR 99.9% of You Will Sleep in 5 Minutes 😴 | Ultra Relaxing Triggers",
-     "volte": 116.8
+     "volte": 117.9
     }
    },
    "guadagni": {
-    "basso": 3711,
-    "medio": 7412,
-    "alto": 11123
+    "basso": 3855,
+    "medio": 7701,
+    "alto": 11556
    }
   },
   {
@@ -1794,17 +1794,17 @@
     "live": 2
    },
    "periodo": {
-    "lungo": 3732995,
-    "short": 10200422,
-    "live": 2366
+    "lungo": 4034091,
+    "short": 11062785,
+    "live": 2548
    },
    "usciti_30": {
     "lungo": {
-     "views": 2463510,
+     "views": 2559802,
      "video": 4
     },
     "short": {
-     "views": 7891438,
+     "views": 8348411,
      "video": 12
     },
     "live": {
@@ -1813,18 +1813,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 719189.0,
+    "mediana": 708663,
     "n": 4,
     "top": {
      "video": "M8-IDn7PcaE",
      "titolo": "99.99% of YOU will sleep to this ASMR ($100,000 microphone)",
-     "volte": 5.9
+     "volte": 6.0
     }
    },
    "guadagni": {
-    "basso": 20454,
-    "medio": 40855,
-    "alto": 61308
+    "basso": 21975,
+    "medio": 43893,
+    "alto": 65869
    }
   },
   {
@@ -1842,33 +1842,33 @@
     "live": 174
    },
    "periodo": {
-    "lungo": 1846690,
-    "short": 458532,
-    "live": 75553
+    "lungo": 1975839,
+    "short": 488383,
+    "live": 83296
    },
    "usciti_30": {
     "lungo": {
-     "views": 1207432,
+     "views": 1239107,
      "video": 7
     },
     "short": {
-     "views": 46244,
+     "views": 47272,
      "video": 2
     },
     "live": {
-     "views": 164298,
+     "views": 171371,
      "video": 5
     }
    },
    "fuori_scala": {
-    "mediana": 210463.5,
+    "mediana": 210675.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 7683,
-    "medio": 15345,
-    "alto": 23028
+    "basso": 8210,
+    "medio": 16400,
+    "alto": 24610
    }
   },
   {
@@ -1879,25 +1879,25 @@
    "mercato": "USA",
    "gruppo": "riserva",
    "approfondire": "no",
-   "iscritti": "77100",
+   "iscritti": "77400",
    "video_formato": {
     "lungo": 88,
     "short": 5,
     "live": 0
    },
    "periodo": {
-    "lungo": 862502,
-    "short": 82495,
+    "lungo": 942102,
+    "short": 87089,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 1077703,
+     "views": 1130798,
      "video": 9
     },
     "short": {
-     "views": 23598,
-     "video": 2
+     "views": 4018,
+     "video": 1
     },
     "live": {
      "views": 0,
@@ -1905,7 +1905,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 56431,
+    "mediana": 56602,
     "n": 16,
     "top": {
      "video": "EzQJEArBYMY",
@@ -1914,9 +1914,9 @@
     }
    },
    "guadagni": {
-    "basso": 3064,
-    "medio": 6120,
-    "alto": 9185
+    "basso": 3354,
+    "medio": 6699,
+    "alto": 10052
    }
   },
   {
@@ -1934,13 +1934,13 @@
     "live": 3
    },
    "periodo": {
-    "lungo": 1017269,
-    "short": 17757,
-    "live": 115
+    "lungo": 1099704,
+    "short": 18898,
+    "live": 127
    },
    "usciti_30": {
     "lungo": {
-     "views": 659415,
+     "views": 687950,
      "video": 5
     },
     "short": {
@@ -1953,7 +1953,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 134759.5,
+    "mediana": 134921.0,
     "n": 2,
     "top": {
      "video": "g0cQZMgYA0I",
@@ -1962,9 +1962,9 @@
     }
    },
    "guadagni": {
-    "basso": 4396,
-    "medio": 8778,
-    "alto": 13174
+    "basso": 4793,
+    "medio": 9572,
+    "alto": 14365
    }
   },
   {
@@ -1982,13 +1982,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 291880,
-    "short": 3038,
+    "lungo": 311498,
+    "short": 3290,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 38116,
+     "views": 38617,
      "video": 1
     },
     "short": {
@@ -2001,14 +2001,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 53972.0,
+    "mediana": 54006.0,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 1046,
-    "medio": 2088,
-    "alto": 3134
+    "basso": 1116,
+    "medio": 2229,
+    "alto": 3346
    }
   },
   {
@@ -2022,21 +2022,21 @@
    "iscritti": "369000",
    "video_formato": {
     "lungo": 249,
-    "short": 218,
+    "short": 219,
     "live": 0
    },
    "periodo": {
-    "lungo": 2000660,
-    "short": 564879,
+    "lungo": 2136840,
+    "short": 610712,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 1563364,
+     "views": 1600702,
      "video": 7
     },
     "short": {
-     "views": 729961,
+     "views": 736853,
      "video": 16
     },
     "live": {
@@ -2045,14 +2045,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 350085.5,
+    "mediana": 339685.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 8499,
-    "medio": 16972,
-    "alto": 25471
+    "basso": 9098,
+    "medio": 18169,
+    "alto": 27267
    }
   },
   {
@@ -2070,13 +2070,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 340854,
+    "lungo": 366138,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 244454,
+     "views": 257735,
      "video": 6
     },
     "short": {
@@ -2089,7 +2089,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 43470,
+    "mediana": 43523,
     "n": 3,
     "top": {
      "video": "-VGZx4WndWs",
@@ -2098,9 +2098,9 @@
     }
    },
    "guadagni": {
-    "basso": 1157,
-    "medio": 2310,
-    "alto": 3467
+    "basso": 1243,
+    "medio": 2482,
+    "alto": 3725
    }
   },
   {
@@ -2111,24 +2111,24 @@
    "mercato": "Regno Unito",
    "gruppo": "principale",
    "approfondire": "sì",
-   "iscritti": "66500",
+   "iscritti": "66700",
    "video_formato": {
-    "lungo": 255,
+    "lungo": 256,
     "short": 45,
     "live": 0
    },
    "periodo": {
-    "lungo": 698262,
-    "short": 20762,
+    "lungo": 785393,
+    "short": 23956,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 834150,
+     "views": 709934,
      "video": 13
     },
     "short": {
-     "views": 8764,
+     "views": 10591,
      "video": 2
     },
     "live": {
@@ -2137,18 +2137,18 @@
     }
    },
    "fuori_scala": {
-    "mediana": 30572,
+    "mediana": 30613,
     "n": 20,
     "top": {
      "video": "CNpKDa4EWxY",
      "titolo": "Sometimes ASMR Is Better With Your Eyes Closed (Irish Accent)",
-     "volte": 22.8
+     "volte": 22.9
     }
    },
    "guadagni": {
-    "basso": 3958,
-    "medio": 7905,
-    "alto": 11863
+    "basso": 4454,
+    "medio": 8895,
+    "alto": 13349
    }
   },
   {
@@ -2166,13 +2166,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 156821,
-    "short": 21136,
+    "lungo": 167165,
+    "short": 22270,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 203100,
+     "views": 207580,
      "video": 2
     },
     "short": {
@@ -2185,7 +2185,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 43959,
+    "mediana": 44105,
     "n": 4,
     "top": {
      "video": "-XICz_QSWIg",
@@ -2194,9 +2194,9 @@
     }
    },
    "guadagni": {
-    "basso": 538,
-    "medio": 1074,
-    "alto": 1612
+    "basso": 574,
+    "medio": 1146,
+    "alto": 1719
    }
   },
   {
@@ -2214,13 +2214,13 @@
     "live": 0
    },
    "periodo": {
-    "lungo": 113606,
+    "lungo": 119921,
     "short": 0,
     "live": 0
    },
    "usciti_30": {
     "lungo": {
-     "views": 58689,
+     "views": 59523,
      "video": 2
     },
     "short": {
@@ -2233,7 +2233,7 @@
     }
    },
    "fuori_scala": {
-    "mediana": 25608,
+    "mediana": 25754.5,
     "n": 2,
     "top": {
      "video": "pN-DGqZA5Ww",
@@ -2242,9 +2242,9 @@
     }
    },
    "guadagni": {
-    "basso": 408,
-    "medio": 814,
-    "alto": 1222
+    "basso": 431,
+    "medio": 860,
+    "alto": 1291
    }
   },
   {
@@ -2262,17 +2262,17 @@
     "live": 19
    },
    "periodo": {
-    "lungo": 384864,
-    "short": 817358,
-    "live": 490
+    "lungo": 411853,
+    "short": 864056,
+    "live": 526
    },
    "usciti_30": {
     "lungo": {
-     "views": 405821,
+     "views": 414858,
      "video": 3
     },
     "short": {
-     "views": 515571,
+     "views": 537011,
      "video": 4
     },
     "live": {
@@ -2281,14 +2281,14 @@
     }
    },
    "fuori_scala": {
-    "mediana": 168268,
+    "mediana": 162565.5,
     "n": 0,
     "top": null
    },
    "guadagni": {
-    "basso": 951,
-    "medio": 1899,
-    "alto": 2851
+    "basso": 1019,
+    "medio": 2034,
+    "alto": 3053
    }
   },
   {
@@ -2306,26 +2306,26 @@
     "live": 178
    },
    "periodo": {
-    "lungo": 747175,
-    "short": 1921670,
-    "live": 146396
+    "lungo": 800095,
+    "short": 2059301,
+    "live": 148827
    },
    "usciti_30": {
     "lungo": {
-     "views": 702072,
+     "views": 726985,
      "video": 9
     },
     "short": {
-     "views": 1633553,
-     "video": 11
+     "views": 1478651,
+     "video": 10
     },
     "live": {
-     "views": 140031,
+     "views": 141984,
      "video": 1
     }
    },
    "fuori_scala": {
-    "mediana": 113718,
+    "mediana": 113830.5,
     "n": 3,
     "top": {
      "video": "jf2WO5tVccw",
@@ -2334,9 +2334,9 @@
     }
    },
    "guadagni": {
-    "basso": 1985,
-    "medio": 3963,
-    "alto": 5948
+    "basso": 2127,
+    "medio": 4246,
+    "alto": 6373
    }
   },
   {
@@ -2354,37 +2354,37 @@
     "live": 39
    },
    "periodo": {
-    "lungo": 320261,
-    "short": 2050414,
-    "live": 79312
+    "lungo": 341949,
+    "short": 2208629,
+    "live": 80118
    },
    "usciti_30": {
     "lungo": {
-     "views": 332121,
+     "views": 344147,
      "video": 4
     },
     "short": {
-     "views": 2085386,
+     "views": 2173466,
      "video": 8
     },
     "live": {
-     "views": 75906,
+     "views": 76454,
      "video": 2
     }
    },
    "fuori_scala": {
-    "mediana": 48959,
+    "mediana": 51278.0,
     "n": 5,
     "top": {
      "video": "ouQKzaEZqOE",
      "titolo": "ASMR für alle, die HEUTE NACHT wirklich Schlaf brauchen",
-     "volte": 5.3
+     "volte": 5.1
     }
    },
    "guadagni": {
-    "basso": 1119,
-    "medio": 2234,
-    "alto": 3353
+    "basso": 1187,
+    "medio": 2369,
+    "alto": 3556
    }
   }
  ],
